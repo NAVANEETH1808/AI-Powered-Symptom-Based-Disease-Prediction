@@ -1,0 +1,28 @@
+================================================================================
+PHASE 6B: HYBRID PROBABILISTIC CLINICAL REASONING ARCHITECTURE REPORT
+================================================================================
+
+1. OBJECTIVE & METHODOLOGY
+-----------------------------------
+This report documents the mathematical clinical ranking engine designed for MEDICOVER.
+The engine combines semantic normalization, weighted symptom matching, bounded risk-factor
+amplification, strict demographic hard-stops, and calibrated confidence band matching.
+This transitions our system from a logical symptom lookup to a safe differential reasoning engine.
+
+2. MATHEMATICAL WEIGHTS AND SCORING RULES
+---------------------------------------------
+  - Primary Symptoms Match  : +10.0 points
+  - Secondary Symptoms Match: +4.0 points
+  - Red Flags Match         : +15.0 points
+  - Age Alignment Bonus     : +3.0 points
+  - Chronicity Alignment    : +2.0 points
+  - Capped Risk Factor Boost: Diminishing returns scaling up to 1.35x maximum boost (1.15x, 1.25x, 1.32x, 1.35x).
+  - Safe Emergency Triage   : +12.0 points applied to critical emergency profiles when red flags match and there is supporting primary evidence.
+
+3. STRICT SEX COMPATIBILITY HARD-STOPS
+----------------------------------------
+Strict absolute hard-stops (No soft exceptions) are enforced to protect clinical integrity:
+  - Female Pathologies: PCOS, Ovarian Cyst, Ectopic Pregnancy, Uterine Fibroids, PID, Endometriosis.
+    -> Automatically drops raw score to 0.0 if patient sex is Male.
+  - Male Pathologies  : Benign Prostatic Hyperplasia (BPH), Testicular Torsion.
+    -> Automatically drops raw score to 0.0 if patient sex is Female.

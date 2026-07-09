@@ -1,0 +1,82 @@
+================================================================================
+PHASE 6A: DISEASE PROFILE CLINICAL SUMMARY REPORT
+================================================================================
+
+Total Disease Profiles: 64
+Unique Specialists: 18
+Average Primary Symptoms per Profile: 2.56
+Average Secondary Symptoms per Profile: 4.38
+
+System-by-System / Specialist Distribution:
+--------------------------------------------------
+Specialist: Dermatologist
+  - Count of Diseases: 10
+  - Profiled Diseases: Contact dermatitis, Eczema, Psoriasis, Scabies, Urticaria, Dry skin, Stevens-Johnson syndrome, Polymorphic light eruption, Viral exanthem, Drug reaction
+
+Specialist: Orthopedic Specialist
+  - Count of Diseases: 7
+  - Profiled Diseases: Septic arthritis, Meniscus tear, ACL tear, Bursitis, Sciatica, Lumbar disc bulge, Vertebral fracture
+
+Specialist: Gynecologist
+  - Count of Diseases: 6
+  - Profiled Diseases: PCOS, Endometriosis, Ectopic pregnancy, Ovarian cyst, Uterine fibroids, Pelvic inflammatory disease
+
+Specialist: General Physician
+  - Count of Diseases: 4
+  - Profiled Diseases: Costochondritis, Common cold, Muscle strain, Postural strain
+
+Specialist: ENT Specialist
+  - Count of Diseases: 4
+  - Profiled Diseases: Sinusitis, Chronic sinusitis, Otitis media, Tonsillitis
+
+Specialist: General Surgeon
+  - Count of Diseases: 4
+  - Profiled Diseases: Acute appendicitis, Appendicitis (early), Ruptured appendix, Intestinal obstruction
+
+Specialist: Urologist
+  - Count of Diseases: 4
+  - Profiled Diseases: Urinary tract infection, Kidney stones, Benign prostatic hyperplasia, Testicular torsion
+
+Specialist: Cardiologist
+  - Count of Diseases: 3
+  - Profiled Diseases: Myocardial infarction, Stable angina, Unstable angina
+
+Specialist: Neurologist
+  - Count of Diseases: 3
+  - Profiled Diseases: Migraine without aura, Migraine with aura, Tension headache
+
+Specialist: Gastroenterologist
+  - Count of Diseases: 3
+  - Profiled Diseases: Gastritis, Diverticulitis, Cholestasis
+
+Specialist: Rheumatologist
+  - Count of Diseases: 3
+  - Profiled Diseases: Osteoarthritis, Rheumatoid arthritis, Ankylosing spondylitis
+
+Specialist: Endocrinologist
+  - Count of Diseases: 3
+  - Profiled Diseases: Diabetes mellitus, Hypothyroidism, Hyperthyroidism
+
+Specialist: Ophthalmologist
+  - Count of Diseases: 3
+  - Profiled Diseases: Acute glaucoma, Retinal detachment, Optic neuritis
+
+Specialist: Allergist
+  - Count of Diseases: 2
+  - Profiled Diseases: Allergic rhinitis, Allergic reaction
+
+Specialist: Neurosurgeon
+  - Count of Diseases: 2
+  - Profiled Diseases: Subarachnoid hemorrhage, Epidural abscess
+
+Specialist: Pulmonologist
+  - Count of Diseases: 1
+  - Profiled Diseases: Pulmonary embolism
+
+Specialist: Infectious Disease Specialist
+  - Count of Diseases: 1
+  - Profiled Diseases: Meningococcemia
+
+Specialist: Spine Surgeon
+  - Count of Diseases: 1
+  - Profiled Diseases: Cauda equina syndrome

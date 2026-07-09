@@ -1,0 +1,38 @@
+================================================================================
+PHASE 7A: SCIKIT-LEARN RANDOM FOREST FEATURE IMPORTANCE ANALYSIS
+================================================================================
+
+1. CLINICAL FEATURE IMPORTANCE RANKINGS
+----------------------------------------
+Top 25 Preprocessed Columns by Random Forest Feature Gini Importance:
+  1. high_ord__Associated_Symptoms: 0.1173
+  2. high_ord__Time_Pattern: 0.0918
+  3. low_onehot__Duration_<5 days: 0.0617
+  4. low_onehot__Duration_<3 days: 0.0586
+  5. low_onehot__Duration_<1 day: 0.0572
+  6. high_ord__Exact_Location: 0.0362
+  7. low_onehot__Acute_Chronic_Chronic: 0.0307
+  8. low_onehot__Acute_Chronic_Acute: 0.0276
+  9. low_onehot__Frequency_Frequent: 0.0268
+  10. low_onehot__Pain_Severity_Moderate: 0.0257
+  11. low_onehot__Frequency_Occasional: 0.0248
+  12. low_onehot__Pain_Severity_Mild: 0.0246
+  13. low_onehot__Red_Flag_Yes: 0.0190
+  14. low_onehot__Pain_Severity_Severe: 0.0186
+  15. low_onehot__Frequency_Constant: 0.0177
+  16. low_onehot__Red_Flag_No: 0.0177
+  17. low_onehot__Symptom_Normalized_rash: 0.0173
+  18. low_onehot__Symptom_Normalized_itching: 0.0160
+  19. low_onehot__Main_Body_Part_Head: 0.0120
+  20. low_onehot__Organ_Eyes: 0.0117
+  21. low_onehot__Symptom_Normalized_blurred vision: 0.0117
+  22. num__Pain_Score: 0.0115
+  23. low_onehot__Main_Body_Part_Back: 0.0115
+  24. low_onehot__Symptom_Normalized_knee pain: 0.0113
+  25. low_onehot__Main_Body_Part_Legs: 0.0109
+
+2. BASES OF NEUTRAL VITAL BASELINES
+-----------------------------------
+  - Heart_Rate (75), O2_Saturation (98%), BP (120/80), Temp (36.8), Resp_Rate (16) are fed as neutral baselines.
+  - These prevent scikit-learn from throwing shape errors, but due to Gini feature splits, they are mathematically
+    neutralized and do not artificially amplify any specific disease profile, preserving clinical safety.

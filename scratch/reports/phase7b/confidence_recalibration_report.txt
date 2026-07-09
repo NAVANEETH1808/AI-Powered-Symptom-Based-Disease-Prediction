@@ -1,0 +1,24 @@
+================================================================================
+PHASE 7B CLINICAL REPORT: HYBRID CONFIDENCE RE-CALIBRATION AUDIT
+================================================================================
+
+1. CALIBRATED CONFIDENCE BANDS AND LIMITS
+------------------------------------------
+Relative scores are mapped to clinical bands based on strict evidence thresholds (Condition 6):
+  - High Confidence     : Score >= 24.0 (Rare: >=28.0) AND >= 2 primary symptoms or high-specificity red flag.
+  - Moderate Confidence : Score >= 10.0 OR (Score >= 8.0 and >= 1 primary symptom).
+  - Low Confidence      : Below moderate thresholds.
+
+2. CRITICAL LIMITATION CAPS
+------------------------------
+  - Absolute Ceiling: No disease or blended score can EVER exceed a 90.0% confidence value (Condition 6).
+  - Single-symptom cap: Vague, single-symptom queries are hard-capped at 65.0% (Moderate Confidence) to prevent overclaiming.
+
+Case 3 Audit: Common Cold (High-density matched common disease)
+  - Query               : 'runny nose. mild runny nose and a bit of sneezing'
+  - Match Suggestion    : 'Common cold'
+  - Blended Score       : 43.6%
+  - Band Assigned       : Moderate Confidence
+  - Rationale           : 79.0% confidence (High Confidence) [Weight 65% = 51.4%]
+
+[VERIFIED] Strict 90% confidence ceiling and single-symptom caps are programmatically active and validated.

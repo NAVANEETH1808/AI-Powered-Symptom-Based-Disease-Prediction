@@ -1,0 +1,68 @@
+============================================================
+SAFE REBALANCING RECOMMENDATIONS
+============================================================
+
+The dataset has a 36:1 class imbalance ratio.
+Aggressive resampling is NOT recommended at this stage.
+
+── Strategy A: Capped Down‑Sampling (safest) ──
+  Cap over‑represented classes at 978 samples (2× ideal).
+  This preserves diversity while reducing dominance.
+  Affected classes:
+    Common cold: 4500 → 978
+    Migraine without aura: 3750 → 978
+    Tension headache: 3750 → 978
+    Gastritis: 3375 → 978
+
+── Strategy B: Weighted Loss Function (no data change) ──
+  Use class_weight='balanced' in the ML model.
+  This mathematically corrects for imbalance without altering the dataset.
+  RECOMMENDED as first approach.
+
+── Strategy C: SMOTE / Augmentation (future phase) ──
+  For under‑represented classes (<200 samples),
+  consider SMOTE or targeted synthetic generation.
+  DO NOT apply until baseline model is evaluated.
+
+── Classes needing attention ──
+  △ Vertebral fracture: only 125 samples
+  △ IT band syndrome: only 125 samples
+  △ Meningococcemia: only 125 samples
+  △ Costochondritis: only 125 samples
+  △ Allergic reaction: only 125 samples
+  △ Postural strain: only 125 samples
+  △ Ruptured appendix: only 125 samples
+  △ Rheumatoid arthritis: only 125 samples
+  △ MUS pain: only 125 samples
+  △ Septic arthritis: only 125 samples
+  △ Cauda equina syndrome: only 125 samples
+  △ Patellofemoral pain: only 125 samples
+  △ Acute glaucoma: only 125 samples
+  △ Psoriasis: only 125 samples
+  △ Patellar dislocation: only 125 samples
+  △ Myocardial infarction: only 125 samples
+  △ Viral exanthem: only 125 samples
+  △ Lumbar disc bulge: only 125 samples
+  △ Diverticulitis: only 125 samples
+  △ Optic neuritis: only 125 samples
+  △ Retinal detachment: only 125 samples
+  △ Musculoskeletal pain: only 125 samples
+  △ Meniscus tear: only 125 samples
+  △ Pulmonary embolism: only 125 samples
+  △ Unstable angina: only 125 samples
+  △ Drug reaction: only 125 samples
+  △ Cholestasis: only 125 samples
+  △ Stevens-Johnson syndrome: only 125 samples
+  △ Chronic sinusitis: only 125 samples
+  △ Bursitis: only 125 samples
+  △ Diabetic retinopathy: only 125 samples
+  △ Eczema: only 125 samples
+  △ Intestinal obstruction: only 125 samples
+  △ Contact dermatitis: only 125 samples
+  △ Pruritus ani: only 125 samples
+  △ Osteoarthritis: only 125 samples
+  △ Polymorphic light eruption: only 125 samples
+  △ ACL tear: only 125 samples
+  △ Sciatica: only 125 samples
+  △ Ankylosing spondylitis: only 125 samples
+  △ Epidural abscess: only 125 samples

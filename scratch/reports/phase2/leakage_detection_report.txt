@@ -1,0 +1,34 @@
+============================================================
+LEAKAGE DETECTION REPORT
+============================================================
+
+── DEFINITE leakage (directly encode disease label) ──
+  🔴 Possible_Disease  (nunique=57)
+  🔴 Possible_Disease_Normalized  (nunique=57)
+  🔴 Disease_Probability  (nunique=34)
+  🔴 ICD10_Code  (nunique=55)
+  🔴 Specialist  (nunique=19)
+  🔴 Confidence_Hint  (nunique=15)
+  🔴 Clinical_Confidence_Score  (nunique=46)
+  🔴 AI_Reasoning_Summary  (nunique=1)
+  🔴 Treatment_Suggestion  (nunique=1)
+  🔴 Follow_Up_Advice  (nunique=1)
+  🔴 NLP_Synonyms  (nunique=45)
+
+── LIKELY leakage (strongly correlated with label) ──
+  🟡 Emergency_Level  (nunique=4)
+  🟡 Emergency_Triage_Action  (nunique=2)
+  🟡 Hospitalization_Needed  (nunique=3)
+  🟡 Ambulance_Required  (nunique=2)
+  🟡 ICU_Risk  (nunique=3)
+  🟡 Disease_Progression  (nunique=5)
+  🟡 Symptom_Combination  (nunique=3796)
+  🟡 Patient_Natural_Input  (nunique=45)
+
+── META / ID columns (no predictive value) ──
+  ⚪ S_No  (nunique=81)
+  ⚪ Doctor_Validation_Status  (nunique=1)
+  ⚪ Dataset_Source_Type  (nunique=1)
+
+ACTION: All columns above are EXCLUDED from training features.
+        Only Possible_Disease_Normalized is kept as the TARGET label.

@@ -1,0 +1,387 @@
+{
+  "Myocardial infarction": {
+    "primary": "Cardiologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Stable angina": {
+    "primary": "Cardiologist",
+    "secondary": "Internal Medicine",
+    "urgency": "urgent"
+  },
+  "Unstable angina": {
+    "primary": "Cardiologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Pulmonary embolism": {
+    "primary": "Pulmonologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Costochondritis": {
+    "primary": "Cardiologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Common cold": {
+    "primary": "General Physician",
+    "secondary": "ENT Specialist",
+    "urgency": "routine"
+  },
+  "Allergic rhinitis": {
+    "primary": "Allergist",
+    "secondary": "ENT Specialist",
+    "urgency": "routine"
+  },
+  "Sinusitis": {
+    "primary": "ENT Specialist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Chronic sinusitis": {
+    "primary": "ENT Specialist",
+    "secondary": "Allergist",
+    "urgency": "routine"
+  },
+  "Allergic reaction": {
+    "primary": "Allergist",
+    "secondary": "Emergency Medicine",
+    "urgency": "urgent"
+  },
+  "Migraine without aura": {
+    "primary": "Neurologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Migraine with aura": {
+    "primary": "Neurologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Tension headache": {
+    "primary": "General Physician",
+    "secondary": "Neurologist",
+    "urgency": "routine"
+  },
+  "Subarachnoid hemorrhage": {
+    "primary": "Neurosurgeon",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Meningococcemia": {
+    "primary": "Infectious Disease Specialist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Osteoarthritis": {
+    "primary": "Rheumatologist",
+    "secondary": "Orthopedic Specialist",
+    "urgency": "routine"
+  },
+  "Septic arthritis": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Infectious Disease Specialist",
+    "urgency": "emergency"
+  },
+  "ACL tear": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Sports Medicine Specialist",
+    "urgency": "routine"
+  },
+  "Sciatica": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Neurologist",
+    "urgency": "routine"
+  },
+  "Cauda equina syndrome": {
+    "primary": "Spine Surgeon",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Contact dermatitis": {
+    "primary": "Dermatologist",
+    "secondary": "Allergist",
+    "urgency": "routine"
+  },
+  "Eczema": {
+    "primary": "Dermatologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Stevens-Johnson syndrome": {
+    "primary": "Dermatologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Pelvic inflammatory disease": {
+    "primary": "Gynecologist",
+    "secondary": "Infectious Disease Specialist",
+    "urgency": "urgent"
+  },
+  "Endometriosis": {
+    "primary": "Gynecologist",
+    "secondary": "General Surgeon",
+    "urgency": "routine"
+  },
+  "Acute appendicitis": {
+    "primary": "General Surgeon",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Appendicitis (early)": {
+    "primary": "General Surgeon",
+    "secondary": "Gastroenterologist",
+    "urgency": "urgent"
+  },
+  "Ruptured appendix": {
+    "primary": "General Surgeon",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Gastritis": {
+    "primary": "Gastroenterologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Intestinal obstruction": {
+    "primary": "General Surgeon",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Diverticulitis": {
+    "primary": "Gastroenterologist",
+    "secondary": "General Surgeon",
+    "urgency": "urgent"
+  },
+  "Cholestasis": {
+    "primary": "Gastroenterologist",
+    "secondary": "Hepatologist",
+    "urgency": "urgent"
+  },
+  "Otitis media": {
+    "primary": "ENT Specialist",
+    "secondary": "Pediatrician",
+    "urgency": "routine"
+  },
+  "Tonsillitis": {
+    "primary": "ENT Specialist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Pharyngitis": {
+    "primary": "ENT Specialist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Laryngitis": {
+    "primary": "ENT Specialist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Acute glaucoma": {
+    "primary": "Ophthalmologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Retinal detachment": {
+    "primary": "Ophthalmologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Urinary tract infection": {
+    "primary": "Urologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Kidney stones": {
+    "primary": "Urologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "urgent"
+  },
+  "PCOS": {
+    "primary": "Gynecologist",
+    "secondary": "Endocrinologist",
+    "urgency": "routine"
+  },
+  "Ectopic pregnancy": {
+    "primary": "Gynecologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Ovarian cyst": {
+    "primary": "Gynecologist",
+    "secondary": "General Surgeon",
+    "urgency": "urgent"
+  },
+  "Uterine fibroids": {
+    "primary": "Gynecologist",
+    "secondary": "General Surgeon",
+    "urgency": "routine"
+  },
+  "Dysmenorrhea": {
+    "primary": "Gynecologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Menorrhagia": {
+    "primary": "Gynecologist",
+    "secondary": "Hematologist",
+    "urgency": "routine"
+  },
+  "Benign prostatic hyperplasia": {
+    "primary": "Urologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Bladder infection": {
+    "primary": "Urologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Testicular torsion": {
+    "primary": "Urologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Diabetes mellitus": {
+    "primary": "Endocrinologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Hypothyroidism": {
+    "primary": "Endocrinologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Hyperthyroidism": {
+    "primary": "Endocrinologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Adrenal insufficiency": {
+    "primary": "Endocrinologist",
+    "secondary": "Emergency Medicine",
+    "urgency": "urgent"
+  },
+  "Psoriasis": {
+    "primary": "Dermatologist",
+    "secondary": "Rheumatologist",
+    "urgency": "routine"
+  },
+  "Scabies": {
+    "primary": "Dermatologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Urticaria": {
+    "primary": "Dermatologist",
+    "secondary": "Allergist",
+    "urgency": "routine"
+  },
+  "Dry skin": {
+    "primary": "Dermatologist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Polymorphic light eruption": {
+    "primary": "Dermatologist",
+    "secondary": "Allergist",
+    "urgency": "routine"
+  },
+  "Viral exanthem": {
+    "primary": "Dermatologist",
+    "secondary": "Pediatrician",
+    "urgency": "routine"
+  },
+  "Drug reaction": {
+    "primary": "Dermatologist",
+    "secondary": "Allergist",
+    "urgency": "urgent"
+  },
+  "Rheumatoid arthritis": {
+    "primary": "Rheumatologist",
+    "secondary": "Orthopedic Specialist",
+    "urgency": "routine"
+  },
+  "Meniscus tear": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Sports Medicine Specialist",
+    "urgency": "routine"
+  },
+  "Patellar dislocation": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Emergency Medicine",
+    "urgency": "urgent"
+  },
+  "Patellofemoral pain": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Physiotherapist",
+    "urgency": "routine"
+  },
+  "IT band syndrome": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Physiotherapist",
+    "urgency": "routine"
+  },
+  "Bursitis": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Rheumatologist",
+    "urgency": "routine"
+  },
+  "Lumbar disc bulge": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Physiotherapist",
+    "urgency": "routine"
+  },
+  "Vertebral fracture": {
+    "primary": "Orthopedic Specialist",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Ankylosing spondylitis": {
+    "primary": "Rheumatologist",
+    "secondary": "Orthopedic Specialist",
+    "urgency": "routine"
+  },
+  "Epidural abscess": {
+    "primary": "Neurosurgeon",
+    "secondary": "Emergency Medicine",
+    "urgency": "emergency"
+  },
+  "Muscle strain": {
+    "primary": "General Physician",
+    "secondary": "Physiotherapist",
+    "urgency": "routine"
+  },
+  "Musculoskeletal pain": {
+    "primary": "General Physician",
+    "secondary": "Physiotherapist",
+    "urgency": "routine"
+  },
+  "Postural strain": {
+    "primary": "Physiotherapist",
+    "secondary": "General Physician",
+    "urgency": "routine"
+  },
+  "Diabetic retinopathy": {
+    "primary": "Ophthalmologist",
+    "secondary": "Endocrinologist",
+    "urgency": "routine"
+  },
+  "Optic neuritis": {
+    "primary": "Ophthalmologist",
+    "secondary": "Neurologist",
+    "urgency": "urgent"
+  },
+  "Refractive error": {
+    "primary": "Ophthalmologist",
+    "secondary": "Optometrist",
+    "urgency": "routine"
+  },
+  "MUS pain": {
+    "primary": "General Physician",
+    "secondary": "Psychiatrist",
+    "urgency": "routine"
+  }
+}

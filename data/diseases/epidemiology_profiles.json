@@ -1,0 +1,1139 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "total_profiles": 64
+  },
+  "profiles": [
+    {
+      "disease": "Myocardial infarction",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.65,
+        "female": 0.35
+      },
+      "risk_prevalence": {
+        "smoking": 0.8,
+        "hypertension": 0.85,
+        "diabetes mellitus": 0.7,
+        "coronary artery disease": 0.9
+      },
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Stable angina",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.65,
+        "female": 0.35
+      },
+      "risk_prevalence": {
+        "smoking": 0.8,
+        "hypertension": 0.85,
+        "diabetes mellitus": 0.7,
+        "coronary artery disease": 0.9
+      },
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Unstable angina",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.65,
+        "female": 0.35
+      },
+      "risk_prevalence": {
+        "smoking": 0.8,
+        "hypertension": 0.85,
+        "diabetes mellitus": 0.7,
+        "coronary artery disease": 0.9
+      },
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Pulmonary embolism",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "smoking": 0.8,
+        "hypertension": 0.85,
+        "diabetes mellitus": 0.7,
+        "coronary artery disease": 0.9
+      },
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Costochondritis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Common cold",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.6,
+        "adult": 0.3,
+        "elderly": 0.1
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": "winter",
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Allergic rhinitis",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "family history of allergies": 0.7
+      },
+      "seasonality": "spring/summer",
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Sinusitis",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": "winter",
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Chronic sinusitis",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Allergic reaction",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "family history of allergies": 0.7
+      },
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Migraine without aura",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.25,
+        "female": 0.75
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Migraine with aura",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.25,
+        "female": 0.75
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Tension headache",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Subarachnoid hemorrhage",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Meningococcemia",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Acute appendicitis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Appendicitis (early)",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Ruptured appendix",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Gastritis",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Intestinal obstruction",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Diverticulitis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Cholestasis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Contact dermatitis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Eczema",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "family history of allergies": 0.7
+      },
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Psoriasis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Scabies",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Urticaria",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Dry skin",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Stevens-Johnson syndrome",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Polymorphic light eruption",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": "spring/summer",
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Viral exanthem",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.6,
+        "adult": 0.3,
+        "elderly": 0.1
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Drug reaction",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Osteoarthritis",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.0,
+        "adult": 0.2,
+        "elderly": 0.8
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "obesity": 0.6,
+        "aging": 0.9
+      },
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.25,
+        "female": 0.75
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Septic arthritis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Meniscus tear",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "ACL tear",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Bursitis",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Sciatica",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "obesity": 0.5,
+        "heavy manual labor": 0.7
+      },
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Lumbar disc bulge",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "obesity": 0.5,
+        "heavy manual labor": 0.7
+      },
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Vertebral fracture",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.0,
+        "adult": 0.2,
+        "elderly": 0.8
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "osteoporosis": 0.9
+      },
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Ankylosing spondylitis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.65,
+        "female": 0.35
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Cauda equina syndrome",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Epidural abscess",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Muscle strain",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Postural strain",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "PCOS",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "risk_prevalence": {
+        "obesity": 0.75,
+        "insulin resistance": 0.8
+      },
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Endometriosis",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Ectopic pregnancy",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Ovarian cyst",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Uterine fibroids",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Pelvic inflammatory disease",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.0,
+        "female": 1.0
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Urinary tract infection",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Kidney stones",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Benign prostatic hyperplasia",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.0,
+        "adult": 0.2,
+        "elderly": 0.8
+      },
+      "sex_prevalence": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Testicular torsion",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 1.0,
+        "female": 0.0
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Diabetes mellitus",
+      "prevalence": "common",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {
+        "obesity": 0.8,
+        "family history": 0.6
+      },
+      "seasonality": null,
+      "commonality_weight": 0.9,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Hypothyroidism",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.25,
+        "female": 0.75
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Hyperthyroidism",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Otitis media",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.6,
+        "adult": 0.3,
+        "elderly": 0.1
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": "winter",
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Tonsillitis",
+      "prevalence": "moderate",
+      "age_prevalence": {
+        "child": 0.6,
+        "adult": 0.3,
+        "elderly": 0.1
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.55,
+      "false_positive_risk": "medium"
+    },
+    {
+      "disease": "Acute glaucoma",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.0,
+        "adult": 0.2,
+        "elderly": 0.8
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "high"
+    },
+    {
+      "disease": "Retinal detachment",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.0,
+        "adult": 0.2,
+        "elderly": 0.8
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    },
+    {
+      "disease": "Optic neuritis",
+      "prevalence": "rare",
+      "age_prevalence": {
+        "child": 0.1,
+        "adult": 0.65,
+        "elderly": 0.25
+      },
+      "sex_prevalence": {
+        "male": 0.5,
+        "female": 0.5
+      },
+      "risk_prevalence": {},
+      "seasonality": null,
+      "commonality_weight": 0.08,
+      "false_positive_risk": "low"
+    }
+  ]
+}

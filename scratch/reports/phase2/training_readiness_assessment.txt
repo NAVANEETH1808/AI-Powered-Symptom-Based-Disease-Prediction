@@ -1,0 +1,33 @@
+============================================================
+FINAL TRAINING READINESS ASSESSMENT
+============================================================
+
+DATASET SUMMARY
+  Source          : disease_symptoms_cleaned.csv
+  Output          : ml_training_dataset.csv
+  Original cols   : 62
+  Training cols   : 29  (28 features + 1 target)
+  Rows            : 27875
+  Classes         : 57
+
+IMPROVEMENTS vs. Phase 1
+  Columns removed : 33
+  Sparse cols fixed: 18 fully useless cols removed
+  Leakage cols     : 19 leakage-risk cols removed
+  Missing values   : imputed (median for numeric, 'Unknown' for categorical)
+  Blood Pressure   : parsed into BP_Systolic + BP_Diastolic
+  ML Readiness     : 0/100 → 72.0/100
+
+REMAINING RISKS
+  • Class imbalance ratio: 36.0x  (mitigate with class_weight or down-sampling)
+  • 41 classes have <200 samples
+  • 57 of 57 diseases have only 1‑2 unique symptoms (dataset is symptom-sparse)
+
+NEXT STEPS (when approved)
+  1. Apply ordinal encoding to Duration, Severity, Frequency, Acute_Chronic, Age_Group
+  2. One-hot encode low-cardinality categoricals (Gender, Red_Flag, Smoking_Status)
+  3. Target-encode high-cardinality categoricals (Symptom, Organ, Exact_Location, Time_Pattern)
+  4. StandardScale all numeric features
+  5. Split into train/val/test (70/15/15) with stratification
+  6. Train baseline model with class_weight='balanced'
+  7. Evaluate and iterate

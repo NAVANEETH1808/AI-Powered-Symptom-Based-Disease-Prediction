@@ -1,0 +1,5 @@
+Rebalancing suggestions:
+
+- Consider up‑sampling under‑represented diseases (those with <10 samples).
+- For over‑represented diseases (>5% of total), consider down‑sampling or merging similar aliases using the provided mapping.
+- Review ambiguous symptoms list and decide if they need clarification or separate entries.

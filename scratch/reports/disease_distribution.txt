@@ -1,0 +1,22 @@
+Disease distribution (top 20)
+Possible_Disease_Normalized
+Common cold                4500
+Migraine without aura      3750
+Tension headache           3750
+Gastritis                  3375
+Muscle strain              2000
+Stable angina              1875
+Appendicitis (early)        750
+Refractive error            375
+Dry skin                    375
+Subarachnoid hemorrhage     375
+Allergic rhinitis           375
+Scabies                     250
+Urticaria                   250
+Migraine with aura          250
+Sinusitis                   250
+Acute appendicitis          250
+Vertebral fracture          125
+IT band syndrome            125
+Meningococcemia             125
+Costochondritis             125

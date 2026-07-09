@@ -1,0 +1,38 @@
+# ML Evaluation Report – RandomForest (Phase 3)
+
+**Top‑1 accuracy** : 1.0000
+**Top‑3 accuracy** : 1.0000
+
+## Confusion Matrix (truncated)
+                        ACL tear  Acute appendicitis  Acute glaucoma  Allergic reaction  Allergic rhinitis  Ankylosing spondylitis  Appendicitis (early)  Bursitis  Cauda equina syndrome  Cholestasis
+ACL tear                      25                   0               0                  0                  0                       0                     0         0                      0            0
+Acute appendicitis             0                  50               0                  0                  0                       0                     0         0                      0            0
+Acute glaucoma                 0                   0              25                  0                  0                       0                     0         0                      0            0
+Allergic reaction              0                   0               0                 25                  0                       0                     0         0                      0            0
+Allergic rhinitis              0                   0               0                  0                 75                       0                     0         0                      0            0
+Ankylosing spondylitis         0                   0               0                  0                  0                      25                     0         0                      0            0
+Appendicitis (early)           0                   0               0                  0                  0                       0                   150         0                      0            0
+Bursitis                       0                   0               0                  0                  0                       0                     0        25                      0            0
+Cauda equina syndrome          0                   0               0                  0                  0                       0                     0         0                     25            0
+Cholestasis                    0                   0               0                  0                  0                       0                     0         0                      0           25
+
+## Classification Report (summary)
+macro avg: precision=1.000, recall=1.000, f1-score=1.000
+weighted avg: precision=1.000, recall=1.000, f1-score=1.000
+
+## Top 10 Feature Importances
+high_ord__Associated_Symptoms: 0.1173
+high_ord__Time_Pattern: 0.0918
+low_onehot__Duration_<5 days: 0.0617
+low_onehot__Duration_<3 days: 0.0586
+low_onehot__Duration_<1 day: 0.0572
+high_ord__Exact_Location: 0.0362
+low_onehot__Acute_Chronic_Chronic: 0.0307
+low_onehot__Acute_Chronic_Acute: 0.0276
+low_onehot__Frequency_Frequent: 0.0268
+low_onehot__Pain_Severity_Moderate: 0.0257
+
+## Sample Failure Cases (first 5)
+
+---
+**Note:** Model saved as `ml_random_forest.pkl`. No deployment performed; this is a prototype for evaluation only.

@@ -1,0 +1,63 @@
+================================================================================
+PHASE 7A: HYBRID DIFFERENTIAL DIAGNOSIS REFINEMENT AND RE-ORDERING AUDIT
+================================================================================
+
+1. DIFFERENTIAL RE-ORDERING AUDIT LOG
+-----------------------------------
+Case 1: Cardiac Emergency
+  - Clinical Differential Differential: ['Myocardial infarction', 'Unstable angina', 'Stable angina']
+  - Hybrid Blended Differential      : ['Myocardial infarction', 'Unstable angina', 'Stable angina']
+  - Differential Re-ordered         : NO
+
+Case 2: Stroke Emergency
+  - Clinical Differential Differential: ['Subarachnoid hemorrhage', 'Migraine with aura', 'Cauda equina syndrome']
+  - Hybrid Blended Differential      : ['Subarachnoid hemorrhage', 'Epidural abscess', 'Myocardial infarction']
+  - Differential Re-ordered         : YES
+
+Case 3: Osteoarthritis
+  - Clinical Differential Differential: ['Osteoarthritis', 'Bursitis', 'ACL tear']
+  - Hybrid Blended Differential      : ['Osteoarthritis', 'Bursitis', 'Rheumatoid arthritis']
+  - Differential Re-ordered         : YES
+
+Case 4: PCOS Gynecology
+  - Clinical Differential Differential: ['Endometriosis', 'Ovarian cyst', 'PCOS']
+  - Hybrid Blended Differential      : ['Endometriosis', 'Ovarian cyst', 'PCOS']
+  - Differential Re-ordered         : NO
+
+Case 5: Respiratory Distress
+  - Clinical Differential Differential: ['Common cold', 'Allergic rhinitis', 'Allergic reaction']
+  - Hybrid Blended Differential      : ['Common cold', 'Allergic rhinitis', 'Chronic sinusitis']
+  - Differential Re-ordered         : YES
+
+Case 6: Vague Toe Discomfort
+  - Clinical Differential Differential: ['General constitutional discomfort']
+  - Hybrid Blended Differential      : ['General constitutional discomfort']
+  - Differential Re-ordered         : NO
+
+Case 7: PCOS Male Hard-Stop Check
+  - Clinical Differential Differential: ['Diverticulitis', 'Appendicitis (early)', 'Gastritis']
+  - Hybrid Blended Differential      : ['Diverticulitis', 'Gastritis', 'Intestinal obstruction']
+  - Differential Re-ordered         : YES
+
+Case 8: GERD vs MI Chest Pain
+  - Clinical Differential Differential: ['Gastritis', 'Myocardial infarction', 'Unstable angina']
+  - Hybrid Blended Differential      : ['Gastritis', 'Myocardial infarction', 'Pulmonary embolism']
+  - Differential Re-ordered         : YES
+
+Case 9: Migraine vs Stroke Headache
+  - Clinical Differential Differential: ['Migraine without aura', 'Subarachnoid hemorrhage', 'Migraine with aura']
+  - Hybrid Blended Differential      : ['Migraine without aura', 'Migraine with aura', 'Subarachnoid hemorrhage']
+  - Differential Re-ordered         : YES
+
+Case 10: Knee Injury Twist vs Arthritis
+  - Clinical Differential Differential: ['ACL tear', 'Meniscus tear', 'Bursitis']
+  - Hybrid Blended Differential      : ['ACL tear', 'Bursitis', 'Meniscus tear']
+  - Differential Re-ordered         : YES
+
+Case 11: ML Failure & Safety Override
+  - Clinical Differential Differential: ['Subarachnoid hemorrhage', 'Migraine without aura', 'Meningococcemia']
+  - Hybrid Blended Differential      : ['Subarachnoid hemorrhage', 'Meningococcemia', 'Migraine without aura']
+  - Differential Re-ordered         : YES
+
+
+[CONCLUSION] Supportive ML safely re-orders closely matched differentials to improve pattern-recognition realism, while avoiding single-disease overconfidence.

@@ -1,0 +1,41 @@
+======================================================================
+MEDICOVER TRAINING QUALITY & DIVERSITY REPORT (Phase 8B)
+======================================================================
+
+-- GENERAL METRICS --
+Total rows in dataset            : 25600
+Unique main symptoms generated   : 793
+Average associated symptoms/case : 2.08
+
+-- CHRONICITY & TEMPORAL PATTERNS --
+  - Acute           : 18713 cases (73.10%)
+  - Chronic         :  4800 cases (18.75%)
+  - Subacute        :  2087 cases (8.15%)
+
+-- EMERGENCY REPRESENTATION --
+Safely distributes emergency levels across the ML training dataset:
+  - low             :  9200 cases (35.94%)
+  - critical        :  6400 cases (25.00%)
+  - moderate        :  6400 cases (25.00%)
+  - high            :  3600 cases (14.06%)
+
+-- SEMANTIC NOISE & TYPO INJECTION COVERAGE --
+Spelling noise injection percentage: 58.24%
+Rows with patient spelling typos   : 14909 of 25600
+
+* Note: Noise injection carefully preserves all critical red flags,
+  emergency keywords, and sex-specific indicators (Condition 3).
+
+-- HARD CLINICAL DIFFERENTIAL CASES (Task 2 & Condition 2) --
+The dataset successfully incorporates the following balanced overlaps:
+  1. Gastroesophageal Reflux (GERD) vs. Myocardial Infarction (MI)
+  2. Ischemic/Hemorrhagic Stroke vs. Severe Aura Migraine
+  3. Bronchial Asthma vs. Hyperventilation Panic/Anxiety
+  4. Chronic Knee Rheumatoid Arthritis vs. Acute Traumatic Muscle Strain
+  5. Simple Self-Limiting Viral Fever vs. Severe Systemic Sepsis Shock
+  6. Nephrolithiasis Kidney Stones vs. Acute Epigastric Appendicitis
+
+Each differential boundary features distinct physiological vitals (BP, SpO2, HR, RR, Temp) 
+and clinical risk factor criteria to ensure classification complexity is not oversimplified.
+======================================================================
+Report compiled successfully. Ensures dataset realism and clinical believability.

@@ -1,0 +1,2711 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "total_profiles": 64
+  },
+  "profiles": [
+    {
+      "disease": "Myocardial infarction",
+      "primary_symptoms": [
+        "chest pain",
+        "shortness of breath",
+        "chest pressure"
+      ],
+      "secondary_symptoms": [
+        "sweating",
+        "nausea",
+        "dizziness",
+        "palpitations",
+        "cold sweats",
+        "rapid heart rate"
+      ],
+      "red_flags": [
+        "chest pressure",
+        "cold sweats",
+        "fainting",
+        "sudden weakness",
+        "confusion"
+      ],
+      "risk_factors": [
+        "hypertension",
+        "smoking",
+        "diabetes mellitus",
+        "hyperlipidemia",
+        "family history"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Cardiologist",
+      "similar_conditions": [
+        "Stable angina",
+        "Unstable angina",
+        "Costochondritis",
+        "Gastritis",
+        "Pulmonary embolism"
+      ]
+    },
+    {
+      "disease": "Stable angina",
+      "primary_symptoms": [
+        "chest pain",
+        "chest tightness"
+      ],
+      "secondary_symptoms": [
+        "shortness of breath",
+        "fatigue",
+        "sweating"
+      ],
+      "red_flags": [
+        "chest pressure",
+        "rapid breathing"
+      ],
+      "risk_factors": [
+        "hypertension",
+        "hyperlipidemia",
+        "smoking",
+        "diabetes mellitus"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "episodic",
+      "typical_frequency": "intermittent",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Cardiologist",
+      "similar_conditions": [
+        "Myocardial infarction",
+        "Unstable angina",
+        "Costochondritis",
+        "Gastritis"
+      ]
+    },
+    {
+      "disease": "Unstable angina",
+      "primary_symptoms": [
+        "chest pain",
+        "chest pressure",
+        "shortness of breath"
+      ],
+      "secondary_symptoms": [
+        "sweating",
+        "palpitations",
+        "dizziness",
+        "cold sweats"
+      ],
+      "red_flags": [
+        "chest pressure",
+        "fainting",
+        "cold sweats"
+      ],
+      "risk_factors": [
+        "hypertension",
+        "smoking",
+        "diabetes mellitus",
+        "coronary artery disease"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "Cardiologist",
+      "similar_conditions": [
+        "Myocardial infarction",
+        "Stable angina",
+        "Costochondritis",
+        "Pulmonary embolism"
+      ]
+    },
+    {
+      "disease": "Pulmonary embolism",
+      "primary_symptoms": [
+        "shortness of breath",
+        "chest pain",
+        "rapid breathing"
+      ],
+      "secondary_symptoms": [
+        "coughing blood",
+        "palpitations",
+        "sweating",
+        "dizziness",
+        "chills"
+      ],
+      "red_flags": [
+        "coughing blood",
+        "fainting",
+        "severe dehydration",
+        "confusion"
+      ],
+      "risk_factors": [
+        "recent surgery",
+        "prolonged immobility",
+        "cancer",
+        "deep vein thrombosis",
+        "smoking"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Pulmonologist",
+      "similar_conditions": [
+        "Myocardial infarction",
+        "Unstable angina",
+        "Allergic reaction",
+        "Sinusitis"
+      ]
+    },
+    {
+      "disease": "Costochondritis",
+      "primary_symptoms": [
+        "chest pain"
+      ],
+      "secondary_symptoms": [
+        "chest tightness",
+        "painful urination",
+        "fatigue"
+      ],
+      "red_flags": [
+        "chest pressure"
+      ],
+      "risk_factors": [
+        "physical strain",
+        "coughing fits",
+        "minor trauma"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "General Physician",
+      "similar_conditions": [
+        "Stable angina",
+        "Myocardial infarction",
+        "Unstable angina"
+      ]
+    },
+    {
+      "disease": "Common cold",
+      "primary_symptoms": [
+        "runny nose",
+        "cough",
+        "sneezing",
+        "sore throat"
+      ],
+      "secondary_symptoms": [
+        "fever",
+        "fatigue",
+        "nasal congestion",
+        "body aches",
+        "chills"
+      ],
+      "red_flags": [
+        "shortness of breath",
+        "wheezing"
+      ],
+      "risk_factors": [
+        "weakened immune system",
+        "close contact with infected",
+        "cold weather"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "General Physician",
+      "similar_conditions": [
+        "Allergic rhinitis",
+        "Sinusitis",
+        "Pharyngitis",
+        "Laryngitis"
+      ]
+    },
+    {
+      "disease": "Allergic rhinitis",
+      "primary_symptoms": [
+        "runny nose",
+        "sneezing",
+        "itching",
+        "nasal congestion"
+      ],
+      "secondary_symptoms": [
+        "sore throat",
+        "eye pain",
+        "fatigue",
+        "dry eyes",
+        "sensitivity to light"
+      ],
+      "red_flags": [
+        "wheezing",
+        "shortness of breath"
+      ],
+      "risk_factors": [
+        "family history of allergies",
+        "exposure to pollen",
+        "dust mites",
+        "pet dander"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "chronic",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "Allergist",
+      "similar_conditions": [
+        "Common cold",
+        "Sinusitis",
+        "Chronic sinusitis"
+      ]
+    },
+    {
+      "disease": "Sinusitis",
+      "primary_symptoms": [
+        "sinus pressure",
+        "nasal congestion",
+        "headache"
+      ],
+      "secondary_symptoms": [
+        "runny nose",
+        "cough",
+        "fever",
+        "sore throat",
+        "fatigue",
+        "nasal discharge"
+      ],
+      "red_flags": [
+        "blurred vision",
+        "double vision",
+        "neck stiffness"
+      ],
+      "risk_factors": [
+        "recent common cold",
+        "nasal polyps",
+        "deviated septum",
+        "smoking"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "ENT Specialist",
+      "similar_conditions": [
+        "Common cold",
+        "Allergic rhinitis",
+        "Chronic sinusitis",
+        "Tension headache"
+      ]
+    },
+    {
+      "disease": "Chronic sinusitis",
+      "primary_symptoms": [
+        "sinus pressure",
+        "nasal congestion",
+        "nasal discharge"
+      ],
+      "secondary_symptoms": [
+        "headache",
+        "cough",
+        "fatigue",
+        "runny nose",
+        "hearing loss"
+      ],
+      "red_flags": [
+        "blurred vision",
+        "double vision",
+        "neck stiffness",
+        "confusion"
+      ],
+      "risk_factors": [
+        "chronic allergies",
+        "asthma",
+        "recurrent viral infections",
+        "nasal polyps"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "ENT Specialist",
+      "similar_conditions": [
+        "Sinusitis",
+        "Allergic rhinitis",
+        "Tension headache"
+      ]
+    },
+    {
+      "disease": "Allergic reaction",
+      "primary_symptoms": [
+        "hives",
+        "itching",
+        "rash"
+      ],
+      "secondary_symptoms": [
+        "shortness of breath",
+        "wheezing",
+        "dizziness",
+        "vomiting",
+        "nausea"
+      ],
+      "red_flags": [
+        "shortness of breath",
+        "wheezing",
+        "stridor",
+        "fainting",
+        "sudden weakness"
+      ],
+      "risk_factors": [
+        "food allergies",
+        "insect stings",
+        "medication allergies",
+        "family history"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Allergist",
+      "similar_conditions": [
+        "Urticaria",
+        "Contact dermatitis",
+        "Drug reaction",
+        "Stevens-Johnson syndrome"
+      ]
+    },
+    {
+      "disease": "Migraine without aura",
+      "primary_symptoms": [
+        "headache",
+        "nausea"
+      ],
+      "secondary_symptoms": [
+        "dizziness",
+        "sensitivity to light",
+        "fatigue",
+        "vomiting",
+        "blurred vision"
+      ],
+      "red_flags": [
+        "facial drooping",
+        "slurred speech",
+        "seizures",
+        "fainting",
+        "neck stiffness"
+      ],
+      "risk_factors": [
+        "family history",
+        "stress",
+        "sleep deprivation",
+        "caffeine withdrawal"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "episodic",
+      "typical_frequency": "recurrent",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Neurologist",
+      "similar_conditions": [
+        "Migraine with aura",
+        "Tension headache",
+        "Subarachnoid hemorrhage"
+      ]
+    },
+    {
+      "disease": "Migraine with aura",
+      "primary_symptoms": [
+        "headache",
+        "blurred vision",
+        "numbness"
+      ],
+      "secondary_symptoms": [
+        "dizziness",
+        "sensitivity to light",
+        "double vision",
+        "tingling sensation",
+        "nausea"
+      ],
+      "red_flags": [
+        "facial drooping",
+        "slurred speech",
+        "seizures",
+        "fainting",
+        "sudden weakness"
+      ],
+      "risk_factors": [
+        "family history",
+        "estrogen fluctuations",
+        "stress",
+        "sleep pattern changes"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "episodic",
+      "typical_frequency": "recurrent",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Neurologist",
+      "similar_conditions": [
+        "Migraine without aura",
+        "Stroke",
+        "Tension headache",
+        "Subarachnoid hemorrhage"
+      ]
+    },
+    {
+      "disease": "Tension headache",
+      "primary_symptoms": [
+        "headache"
+      ],
+      "secondary_symptoms": [
+        "neck pain",
+        "fatigue",
+        "dizziness",
+        "sleep disturbance",
+        "back pain"
+      ],
+      "red_flags": [
+        "neck stiffness",
+        "confusion",
+        "slurred speech"
+      ],
+      "risk_factors": [
+        "stress",
+        "poor posture",
+        "eyestrain",
+        "jaw clenching"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "episodic",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "Neurologist",
+      "similar_conditions": [
+        "Migraine without aura",
+        "Sinusitis",
+        "Postural strain"
+      ]
+    },
+    {
+      "disease": "Subarachnoid hemorrhage",
+      "primary_symptoms": [
+        "headache",
+        "neck stiffness",
+        "vomiting"
+      ],
+      "secondary_symptoms": [
+        "dizziness",
+        "confusion",
+        "blurred vision",
+        "double vision",
+        "seizures",
+        "fainting"
+      ],
+      "red_flags": [
+        "neck stiffness",
+        "confusion",
+        "seizures",
+        "fainting",
+        "facial drooping",
+        "slurred speech"
+      ],
+      "risk_factors": [
+        "brain aneurysm",
+        "hypertension",
+        "smoking",
+        "excessive alcohol use",
+        "cocaine use"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Neurosurgeon",
+      "similar_conditions": [
+        "Migraine with aura",
+        "Meningococcemia",
+        "Epidural abscess"
+      ]
+    },
+    {
+      "disease": "Meningococcemia",
+      "primary_symptoms": [
+        "fever",
+        "rash",
+        "neck stiffness"
+      ],
+      "secondary_symptoms": [
+        "headache",
+        "vomiting",
+        "nausea",
+        "chills",
+        "body aches",
+        "severe dehydration"
+      ],
+      "red_flags": [
+        "neck stiffness",
+        "confusion",
+        "seizures",
+        "fainting",
+        "black stool"
+      ],
+      "risk_factors": [
+        "crowded living conditions",
+        "complement deficiency",
+        "asplenia",
+        "travel to endemic zones"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Infectious Disease Specialist",
+      "similar_conditions": [
+        "Subarachnoid hemorrhage",
+        "Allergic reaction",
+        "Epidural abscess",
+        "Viral exanthem"
+      ]
+    },
+    {
+      "disease": "Acute appendicitis",
+      "primary_symptoms": [
+        "abdominal pain",
+        "nausea",
+        "vomiting"
+      ],
+      "secondary_symptoms": [
+        "fever",
+        "loss of appetite",
+        "constipation",
+        "diarrhea"
+      ],
+      "red_flags": [
+        "black stool",
+        "blood in stool",
+        "fever",
+        "severe dehydration"
+      ],
+      "risk_factors": [
+        "family history",
+        "cystic fibrosis",
+        "low fiber diet"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "General Surgeon",
+      "similar_conditions": [
+        "Appendicitis (early)",
+        "Ruptured appendix",
+        "Gastritis",
+        "Diverticulitis"
+      ]
+    },
+    {
+      "disease": "Appendicitis (early)",
+      "primary_symptoms": [
+        "abdominal pain",
+        "loss of appetite"
+      ],
+      "secondary_symptoms": [
+        "nausea",
+        "indigestion",
+        "bloating",
+        "constipation"
+      ],
+      "red_flags": [
+        "vomiting",
+        "fever",
+        "black stool"
+      ],
+      "risk_factors": [
+        "low fiber diet",
+        "fecalith obstruction"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "General Surgeon",
+      "similar_conditions": [
+        "Acute appendicitis",
+        "Gastritis",
+        "Indigestion"
+      ]
+    },
+    {
+      "disease": "Ruptured appendix",
+      "primary_symptoms": [
+        "abdominal pain",
+        "fever",
+        "vomiting"
+      ],
+      "secondary_symptoms": [
+        "nausea",
+        "diarrhea",
+        "severe dehydration",
+        "chills",
+        "loss of appetite"
+      ],
+      "red_flags": [
+        "black stool",
+        "blood in stool",
+        "severe dehydration",
+        "confusion"
+      ],
+      "risk_factors": [
+        "delayed treatment of appendicitis",
+        "extreme age (very young or elderly)"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "General Surgeon",
+      "similar_conditions": [
+        "Acute appendicitis",
+        "Diverticulitis",
+        "Intestinal obstruction"
+      ]
+    },
+    {
+      "disease": "Gastritis",
+      "primary_symptoms": [
+        "abdominal pain",
+        "nausea",
+        "heartburn"
+      ],
+      "secondary_symptoms": [
+        "vomiting",
+        "indigestion",
+        "bloating",
+        "loss of appetite"
+      ],
+      "red_flags": [
+        "black stool",
+        "blood in stool"
+      ],
+      "risk_factors": [
+        "nsaid overuse",
+        "h pylori infection",
+        "heavy alcohol use",
+        "extreme stress"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Gastroenterologist",
+      "similar_conditions": [
+        "Acute appendicitis",
+        "Diverticulitis",
+        "Stable angina"
+      ]
+    },
+    {
+      "disease": "Intestinal obstruction",
+      "primary_symptoms": [
+        "abdominal pain",
+        "vomiting",
+        "constipation"
+      ],
+      "secondary_symptoms": [
+        "bloating",
+        "nausea",
+        "loss of appetite",
+        "indigestion",
+        "severe dehydration"
+      ],
+      "red_flags": [
+        "black stool",
+        "blood in stool",
+        "inability to urinate",
+        "severe dehydration"
+      ],
+      "risk_factors": [
+        "previous abdominal surgery",
+        "crohn's disease",
+        "colon cancer",
+        "hernias"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "General Surgeon",
+      "similar_conditions": [
+        "Ruptured appendix",
+        "Diverticulitis",
+        "Acute appendicitis"
+      ]
+    },
+    {
+      "disease": "Diverticulitis",
+      "primary_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "secondary_symptoms": [
+        "nausea",
+        "vomiting",
+        "constipation",
+        "diarrhea",
+        "bloating"
+      ],
+      "red_flags": [
+        "blood in stool",
+        "black stool",
+        "severe dehydration"
+      ],
+      "risk_factors": [
+        "aging",
+        "obesity",
+        "smoking",
+        "low fiber diet",
+        "lack of exercise"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "Gastroenterologist",
+      "similar_conditions": [
+        "Acute appendicitis",
+        "Gastritis",
+        "Ruptured appendix",
+        "Intestinal obstruction"
+      ]
+    },
+    {
+      "disease": "Cholestasis",
+      "primary_symptoms": [
+        "itching",
+        "yellow skin or eyes"
+      ],
+      "secondary_symptoms": [
+        "abdominal pain",
+        "nausea",
+        "loss of appetite",
+        "fatigue",
+        "cloudy urine"
+      ],
+      "red_flags": [
+        "black stool",
+        "blood in stool"
+      ],
+      "risk_factors": [
+        "pregnancy",
+        "gallstones",
+        "liver tumors",
+        "medication side effects"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "progressive",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Gastroenterologist",
+      "similar_conditions": [
+        "Endometriosis",
+        "Ovarian cyst",
+        "Pelvic inflammatory disease"
+      ]
+    },
+    {
+      "disease": "Contact dermatitis",
+      "primary_symptoms": [
+        "itching",
+        "rash",
+        "redness of skin"
+      ],
+      "secondary_symptoms": [
+        "dry skin",
+        "blisters",
+        "skin peeling"
+      ],
+      "red_flags": [
+        "blisters",
+        "fever"
+      ],
+      "risk_factors": [
+        "occupational chemical exposure",
+        "cosmetics",
+        "poison ivy",
+        "nickel jewelry"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Eczema",
+        "Urticaria",
+        "Scabies",
+        "Psoriasis"
+      ]
+    },
+    {
+      "disease": "Eczema",
+      "primary_symptoms": [
+        "itching",
+        "rash",
+        "dry skin"
+      ],
+      "secondary_symptoms": [
+        "redness of skin",
+        "skin peeling",
+        "blisters"
+      ],
+      "red_flags": [
+        "fever"
+      ],
+      "risk_factors": [
+        "family history of atopy",
+        "asthma",
+        "allergic rhinitis",
+        "harsh soaps"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "recurrent",
+      "emergency_level": "low",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Contact dermatitis",
+        "Psoriasis",
+        "Dry skin"
+      ]
+    },
+    {
+      "disease": "Psoriasis",
+      "primary_symptoms": [
+        "rash",
+        "dry skin",
+        "skin peeling"
+      ],
+      "secondary_symptoms": [
+        "itching",
+        "redness of skin",
+        "joint stiffness",
+        "nail changes"
+      ],
+      "red_flags": [
+        "joint swelling",
+        "limited range of motion"
+      ],
+      "risk_factors": [
+        "family history",
+        "strep infections",
+        "stress",
+        "obesity",
+        "smoking"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "recurrent",
+      "emergency_level": "low",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Eczema",
+        "Contact dermatitis",
+        "Rheumatoid arthritis"
+      ]
+    },
+    {
+      "disease": "Scabies",
+      "primary_symptoms": [
+        "itching",
+        "rash"
+      ],
+      "secondary_symptoms": [
+        "redness of skin",
+        "blisters",
+        "dry skin"
+      ],
+      "red_flags": [
+        "fever"
+      ],
+      "risk_factors": [
+        "crowded conditions",
+        "nursing homes",
+        "prisons",
+        "direct skin contact"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Contact dermatitis",
+        "Eczema",
+        "Urticaria"
+      ]
+    },
+    {
+      "disease": "Urticaria",
+      "primary_symptoms": [
+        "hives",
+        "itching"
+      ],
+      "secondary_symptoms": [
+        "redness of skin",
+        "rash"
+      ],
+      "red_flags": [
+        "shortness of breath",
+        "wheezing",
+        "stridor"
+      ],
+      "risk_factors": [
+        "insect bites",
+        "food allergies",
+        "medications",
+        "extreme cold or heat"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Allergic reaction",
+        "Contact dermatitis",
+        "Viral exanthem"
+      ]
+    },
+    {
+      "disease": "Dry skin",
+      "primary_symptoms": [
+        "dry skin",
+        "itching"
+      ],
+      "secondary_symptoms": [
+        "skin peeling",
+        "redness of skin",
+        "rash"
+      ],
+      "red_flags": [],
+      "risk_factors": [
+        "low humidity",
+        "frequent bathing",
+        "harsh soaps",
+        "aging"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "chronic",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Eczema",
+        "Psoriasis",
+        "Contact dermatitis"
+      ]
+    },
+    {
+      "disease": "Stevens-Johnson syndrome",
+      "primary_symptoms": [
+        "fever",
+        "blisters",
+        "rash"
+      ],
+      "secondary_symptoms": [
+        "sore throat",
+        "cough",
+        "eye pain",
+        "skin peeling",
+        "painful urination"
+      ],
+      "red_flags": [
+        "blisters",
+        "skin peeling",
+        "severe dehydration",
+        "difficulty swallowing",
+        "loss of vision"
+      ],
+      "risk_factors": [
+        "certain medications (sulfonamides, anticonvulsants)",
+        "weakened immune system",
+        "mycoplasma infection"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Drug reaction",
+        "Allergic reaction",
+        "Viral exanthem",
+        "Contact dermatitis"
+      ]
+    },
+    {
+      "disease": "Polymorphic light eruption",
+      "primary_symptoms": [
+        "rash",
+        "itching"
+      ],
+      "secondary_symptoms": [
+        "redness of skin",
+        "blisters",
+        "chills",
+        "fever",
+        "headache"
+      ],
+      "red_flags": [
+        "fever",
+        "severe dehydration"
+      ],
+      "risk_factors": [
+        "first spring sun exposure",
+        "female gender",
+        "fair skin",
+        "family history"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "episodic",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Contact dermatitis",
+        "Urticaria",
+        "Viral exanthem"
+      ]
+    },
+    {
+      "disease": "Viral exanthem",
+      "primary_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "secondary_symptoms": [
+        "runny nose",
+        "cough",
+        "sore throat",
+        "fatigue",
+        "body aches",
+        "itching"
+      ],
+      "red_flags": [
+        "shortness of breath",
+        "confusion",
+        "seizures",
+        "neck stiffness"
+      ],
+      "risk_factors": [
+        "viral exposures",
+        "incomplete vaccinations",
+        "close contact settings"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Stevens-Johnson syndrome",
+        "Contact dermatitis",
+        "Allergic reaction",
+        "Drug reaction"
+      ]
+    },
+    {
+      "disease": "Drug reaction",
+      "primary_symptoms": [
+        "rash",
+        "itching"
+      ],
+      "secondary_symptoms": [
+        "fever",
+        "hives",
+        "blisters",
+        "skin peeling",
+        "joint stiffness"
+      ],
+      "red_flags": [
+        "blisters",
+        "skin peeling",
+        "difficulty swallowing",
+        "shortness of breath",
+        "fainting"
+      ],
+      "risk_factors": [
+        "newly introduced medications",
+        "history of drug allergies",
+        "older age"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "Dermatologist",
+      "similar_conditions": [
+        "Stevens-Johnson syndrome",
+        "Allergic reaction",
+        "Viral exanthem",
+        "Contact dermatitis"
+      ]
+    },
+    {
+      "disease": "Osteoarthritis",
+      "primary_symptoms": [
+        "knee pain",
+        "joint stiffness"
+      ],
+      "secondary_symptoms": [
+        "limited range of motion",
+        "joint swelling",
+        "muscle weakness"
+      ],
+      "red_flags": [
+        "joint swelling"
+      ],
+      "risk_factors": [
+        "aging",
+        "obesity",
+        "joint injury history",
+        "repetitive strain"
+      ],
+      "common_age_groups": [
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "progressive",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "Rheumatologist",
+      "similar_conditions": [
+        "Rheumatoid arthritis",
+        "Bursitis",
+        "Septic arthritis"
+      ]
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "primary_symptoms": [
+        "joint stiffness",
+        "joint swelling",
+        "fatigue"
+      ],
+      "secondary_symptoms": [
+        "knee pain",
+        "limited range of motion",
+        "fever",
+        "weight changes"
+      ],
+      "red_flags": [
+        "fever",
+        "weight changes",
+        "numbness"
+      ],
+      "risk_factors": [
+        "female gender",
+        "family history of autoimmunity",
+        "smoking",
+        "middle age"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "recurrent",
+      "emergency_level": "low",
+      "recommended_specialist": "Rheumatologist",
+      "similar_conditions": [
+        "Osteoarthritis",
+        "Ankylosing spondylitis",
+        "Psoriasis"
+      ]
+    },
+    {
+      "disease": "Septic arthritis",
+      "primary_symptoms": [
+        "knee pain",
+        "joint swelling",
+        "fever"
+      ],
+      "secondary_symptoms": [
+        "joint stiffness",
+        "limited range of motion",
+        "chills",
+        "sweating",
+        "fatigue"
+      ],
+      "red_flags": [
+        "fever",
+        "chills",
+        "severe dehydration",
+        "confusion"
+      ],
+      "risk_factors": [
+        "joint surgery history",
+        "rheumatoid arthritis",
+        "diabetes mellitus",
+        "intravenous drug use"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Orthopedic Specialist",
+      "similar_conditions": [
+        "Osteoarthritis",
+        "Rheumatoid arthritis",
+        "Bursitis"
+      ]
+    },
+    {
+      "disease": "Meniscus tear",
+      "primary_symptoms": [
+        "knee pain",
+        "joint swelling"
+      ],
+      "secondary_symptoms": [
+        "joint stiffness",
+        "limited range of motion",
+        "muscle weakness"
+      ],
+      "red_flags": [
+        "limited range of motion"
+      ],
+      "risk_factors": [
+        "sports twists",
+        "squatting",
+        "degenerative knees in older age"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "Orthopedic Specialist",
+      "similar_conditions": [
+        "ACL tear",
+        "Osteoarthritis",
+        "Bursitis",
+        "Patellar dislocation"
+      ]
+    },
+    {
+      "disease": "ACL tear",
+      "primary_symptoms": [
+        "knee pain",
+        "joint swelling"
+      ],
+      "secondary_symptoms": [
+        "limited range of motion",
+        "joint stiffness",
+        "muscle weakness"
+      ],
+      "red_flags": [
+        "joint swelling",
+        "limited range of motion"
+      ],
+      "risk_factors": [
+        "pivoting sports",
+        "sudden deceleration",
+        "female soccer/basketball players"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Orthopedic Specialist",
+      "similar_conditions": [
+        "Meniscus tear",
+        "Patellar dislocation",
+        "Bursitis"
+      ]
+    },
+    {
+      "disease": "Bursitis",
+      "primary_symptoms": [
+        "knee pain",
+        "joint swelling"
+      ],
+      "secondary_symptoms": [
+        "joint stiffness",
+        "limited range of motion",
+        "redness of skin"
+      ],
+      "red_flags": [
+        "joint swelling"
+      ],
+      "risk_factors": [
+        "prolonged kneeling",
+        "repetitive knee bending",
+        "direct blow to knee"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "Orthopedic Specialist",
+      "similar_conditions": [
+        "Osteoarthritis",
+        "Meniscus tear",
+        "ACL tear",
+        "Septic arthritis"
+      ]
+    },
+    {
+      "disease": "Sciatica",
+      "primary_symptoms": [
+        "back pain",
+        "numbness"
+      ],
+      "secondary_symptoms": [
+        "tingling sensation",
+        "muscle weakness",
+        "knee pain"
+      ],
+      "red_flags": [
+        "numbness",
+        "muscle weakness",
+        "inability to urinate"
+      ],
+      "risk_factors": [
+        "obesity",
+        "sedentary lifestyle",
+        "heavy lifting",
+        "diabetes mellitus",
+        "lumbar disc herniation"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Orthopedic Specialist",
+      "similar_conditions": [
+        "Lumbar disc bulge",
+        "Muscle strain",
+        "Ankylosing spondylitis"
+      ]
+    },
+    {
+      "disease": "Lumbar disc bulge",
+      "primary_symptoms": [
+        "back pain",
+        "numbness"
+      ],
+      "secondary_symptoms": [
+        "tingling sensation",
+        "muscle weakness",
+        "joint stiffness",
+        "limited range of motion"
+      ],
+      "red_flags": [
+        "numbness",
+        "muscle weakness",
+        "inability to urinate",
+        "sudden weakness"
+      ],
+      "risk_factors": [
+        "heavy manual labor",
+        "poor posture",
+        "smoking",
+        "aging",
+        "obesity"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Orthopedic Specialist",
+      "similar_conditions": [
+        "Sciatica",
+        "Ankylosing spondylitis",
+        "Postural strain",
+        "Muscle strain"
+      ]
+    },
+    {
+      "disease": "Vertebral fracture",
+      "primary_symptoms": [
+        "back pain",
+        "limited range of motion"
+      ],
+      "secondary_symptoms": [
+        "numbness",
+        "tingling sensation",
+        "muscle weakness",
+        "generalized weakness"
+      ],
+      "red_flags": [
+        "sudden weakness",
+        "numbness",
+        "inability to urinate"
+      ],
+      "risk_factors": [
+        "osteoporosis",
+        "severe trauma",
+        "long-term corticosteroid use",
+        "elderly age"
+      ],
+      "common_age_groups": [
+        "elderly"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "Orthopedic Specialist",
+      "similar_conditions": [
+        "Lumbar disc bulge",
+        "Ankylosing spondylitis",
+        "Postural strain"
+      ]
+    },
+    {
+      "disease": "Ankylosing spondylitis",
+      "primary_symptoms": [
+        "back pain",
+        "joint stiffness"
+      ],
+      "secondary_symptoms": [
+        "fatigue",
+        "limited range of motion",
+        "neck pain",
+        "fever",
+        "weight changes"
+      ],
+      "red_flags": [
+        "fever",
+        "blurred vision",
+        "eye pain"
+      ],
+      "risk_factors": [
+        "hla-b27 genetic marker",
+        "family history",
+        "male gender",
+        "young adulthood"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "male"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "progressive",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "Rheumatologist",
+      "similar_conditions": [
+        "Lumbar disc bulge",
+        "Rheumatoid arthritis",
+        "Sciatica"
+      ]
+    },
+    {
+      "disease": "Cauda equina syndrome",
+      "primary_symptoms": [
+        "back pain",
+        "numbness",
+        "inability to urinate"
+      ],
+      "secondary_symptoms": [
+        "muscle weakness",
+        "tingling sensation",
+        "pelvic pain",
+        "weak urine flow"
+      ],
+      "red_flags": [
+        "numbness",
+        "inability to urinate",
+        "sudden weakness",
+        "slurred speech"
+      ],
+      "risk_factors": [
+        "severe lumbar disc herniation",
+        "spinal stenosis",
+        "spinal tumors",
+        "trauma"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Spine Surgeon",
+      "similar_conditions": [
+        "Lumbar disc bulge",
+        "Epidural abscess",
+        "Sciatica"
+      ]
+    },
+    {
+      "disease": "Epidural abscess",
+      "primary_symptoms": [
+        "back pain",
+        "fever",
+        "numbness"
+      ],
+      "secondary_symptoms": [
+        "muscle weakness",
+        "tingling sensation",
+        "chills",
+        "neck pain",
+        "sweating"
+      ],
+      "red_flags": [
+        "neck stiffness",
+        "sudden weakness",
+        "confusion",
+        "fever"
+      ],
+      "risk_factors": [
+        "diabetes mellitus",
+        "intravenous drug use",
+        "chronic kidney disease",
+        "recent spinal surgery"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Neurosurgeon",
+      "similar_conditions": [
+        "Subarachnoid hemorrhage",
+        "Meningococcemia",
+        "Cauda equina syndrome"
+      ]
+    },
+    {
+      "disease": "Muscle strain",
+      "primary_symptoms": [
+        "back pain",
+        "limited range of motion"
+      ],
+      "secondary_symptoms": [
+        "muscle aches",
+        "joint stiffness",
+        "fatigue"
+      ],
+      "red_flags": [
+        "numbness"
+      ],
+      "risk_factors": [
+        "heavy lifting",
+        "sudden twisting",
+        "lack of core fitness",
+        "poor posture"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "General Physician",
+      "similar_conditions": [
+        "Postural strain",
+        "Lumbar disc bulge",
+        "Sciatica"
+      ]
+    },
+    {
+      "disease": "Postural strain",
+      "primary_symptoms": [
+        "back pain",
+        "neck pain"
+      ],
+      "secondary_symptoms": [
+        "muscle aches",
+        "joint stiffness",
+        "fatigue",
+        "headache"
+      ],
+      "red_flags": [
+        "numbness"
+      ],
+      "risk_factors": [
+        "desk jobs",
+        "sedentary habits",
+        "poor ergonomics",
+        "chronic stress"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "chronic",
+      "typical_frequency": "intermittent",
+      "emergency_level": "low",
+      "recommended_specialist": "General Physician",
+      "similar_conditions": [
+        "Muscle strain",
+        "Tension headache",
+        "Lumbar disc bulge"
+      ]
+    },
+    {
+      "disease": "PCOS",
+      "primary_symptoms": [
+        "menstrual irregularity",
+        "weight changes"
+      ],
+      "secondary_symptoms": [
+        "pelvic pain",
+        "fatigue",
+        "hair loss",
+        "missed period",
+        "breast tenderness"
+      ],
+      "red_flags": [
+        "pelvic pain"
+      ],
+      "risk_factors": [
+        "obesity",
+        "insulin resistance",
+        "family history of pcos",
+        "type 2 diabetes"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "mild",
+      "typical_duration": "chronic",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "Gynecologist",
+      "similar_conditions": [
+        "Endometriosis",
+        "Ovarian cyst",
+        "Uterine fibroids"
+      ]
+    },
+    {
+      "disease": "Endometriosis",
+      "primary_symptoms": [
+        "pelvic pain",
+        "severe menstrual cramps",
+        "painful intercourse"
+      ],
+      "secondary_symptoms": [
+        "heavy menstrual bleeding",
+        "menstrual irregularity",
+        "back pain",
+        "fatigue",
+        "bloating"
+      ],
+      "red_flags": [
+        "severe menstrual cramps"
+      ],
+      "risk_factors": [
+        "family history",
+        "early menarche",
+        "short menstrual cycles",
+        "never giving birth"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "recurrent",
+      "emergency_level": "low",
+      "recommended_specialist": "Gynecologist",
+      "similar_conditions": [
+        "PCOS",
+        "Ovarian cyst",
+        "Pelvic inflammatory disease"
+      ]
+    },
+    {
+      "disease": "Ectopic pregnancy",
+      "primary_symptoms": [
+        "pelvic pain",
+        "missed period"
+      ],
+      "secondary_symptoms": [
+        "vaginal discharge",
+        "nausea",
+        "dizziness",
+        "shoulder pain",
+        "back pain"
+      ],
+      "red_flags": [
+        "fainting",
+        "sudden weakness",
+        "severe dehydration",
+        "shoulder pain"
+      ],
+      "risk_factors": [
+        "previous ectopic pregnancy",
+        "history of pelvic inflammatory disease",
+        "tubal surgery",
+        " smoking"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Gynecologist",
+      "similar_conditions": [
+        "Ovarian cyst",
+        "Pelvic inflammatory disease",
+        "Acute appendicitis"
+      ]
+    },
+    {
+      "disease": "Ovarian cyst",
+      "primary_symptoms": [
+        "pelvic pain",
+        "bloating"
+      ],
+      "secondary_symptoms": [
+        "menstrual irregularity",
+        "missed period",
+        "painful intercourse",
+        "nausea"
+      ],
+      "red_flags": [
+        "fainting",
+        "vomiting",
+        "pelvic pain"
+      ],
+      "risk_factors": [
+        "hormonal fluctuations",
+        "pregnancy",
+        "endometriosis",
+        "severe pelvic infections"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Gynecologist",
+      "similar_conditions": [
+        "Ectopic pregnancy",
+        "Pelvic inflammatory disease",
+        "PCOS"
+      ]
+    },
+    {
+      "disease": "Uterine fibroids",
+      "primary_symptoms": [
+        "heavy menstrual bleeding",
+        "pelvic pain",
+        "back pain"
+      ],
+      "secondary_symptoms": [
+        "menstrual irregularity",
+        "painful urination",
+        "painful intercourse",
+        "frequent urination"
+      ],
+      "red_flags": [
+        "heavy menstrual bleeding",
+        "inability to urinate"
+      ],
+      "risk_factors": [
+        "family history",
+        "african ancestry",
+        "obesity",
+        "nulliparity"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "Gynecologist",
+      "similar_conditions": [
+        "PCOS",
+        "Endometriosis",
+        "Pelvic inflammatory disease"
+      ]
+    },
+    {
+      "disease": "Pelvic inflammatory disease",
+      "primary_symptoms": [
+        "pelvic pain",
+        "fever",
+        "vaginal discharge"
+      ],
+      "secondary_symptoms": [
+        "painful urination",
+        "painful intercourse",
+        "nausea",
+        "vomiting",
+        "menstrual irregularity"
+      ],
+      "red_flags": [
+        "fever",
+        "vomiting",
+        "severe dehydration"
+      ],
+      "risk_factors": [
+        "multiple sexual partners",
+        "history of sexually transmitted infections",
+        "recent iud insertion"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "Gynecologist",
+      "similar_conditions": [
+        "Ectopic pregnancy",
+        "Ovarian cyst",
+        "Acute appendicitis"
+      ]
+    },
+    {
+      "disease": "Urinary tract infection",
+      "primary_symptoms": [
+        "painful urination",
+        "frequent urination",
+        "urinary urgency"
+      ],
+      "secondary_symptoms": [
+        "fever",
+        "blood in urine",
+        "cloudy urine",
+        "pelvic pain",
+        "flank pain"
+      ],
+      "red_flags": [
+        "blood in urine",
+        "fever",
+        "confusion"
+      ],
+      "risk_factors": [
+        "female anatomy",
+        "sexual activity",
+        "urinary catheters",
+        "weakened immune system"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Urologist",
+      "similar_conditions": [
+        "Bladder infection",
+        "Kidney stones",
+        "Benign prostatic hyperplasia"
+      ]
+    },
+    {
+      "disease": "Kidney stones",
+      "primary_symptoms": [
+        "flank pain",
+        "painful urination",
+        "blood in urine"
+      ],
+      "secondary_symptoms": [
+        "nausea",
+        "vomiting",
+        "frequent urination",
+        "urinary urgency",
+        "fever"
+      ],
+      "red_flags": [
+        "blood in urine",
+        "fever",
+        "inability to urinate",
+        "severe dehydration"
+      ],
+      "risk_factors": [
+        "dehydration",
+        "diet high in protein/sodium",
+        "obesity",
+        "hyperparathyroidism",
+        "family history"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "intermittent",
+      "emergency_level": "high",
+      "recommended_specialist": "Urologist",
+      "similar_conditions": [
+        "Urinary tract infection",
+        "Bladder infection",
+        "Testicular torsion"
+      ]
+    },
+    {
+      "disease": "Benign prostatic hyperplasia",
+      "primary_symptoms": [
+        "frequent urination",
+        "weak urine flow"
+      ],
+      "secondary_symptoms": [
+        "urinary urgency",
+        "inability to urinate",
+        "bedwetting",
+        "cloudy urine"
+      ],
+      "red_flags": [
+        "inability to urinate",
+        "blood in urine"
+      ],
+      "risk_factors": [
+        "aging",
+        "family history",
+        "diabetes mellitus",
+        "obesity"
+      ],
+      "common_age_groups": [
+        "elderly"
+      ],
+      "common_sex": [
+        "male"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "progressive",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Urologist",
+      "similar_conditions": [
+        "Urinary tract infection",
+        "Bladder infection",
+        "Kidney stones"
+      ]
+    },
+    {
+      "disease": "Testicular torsion",
+      "primary_symptoms": [
+        "testicular pain",
+        "nausea",
+        "vomiting"
+      ],
+      "secondary_symptoms": [
+        "pelvic pain",
+        "frequent urination",
+        "fever"
+      ],
+      "red_flags": [
+        "testicular pain",
+        "vomiting"
+      ],
+      "risk_factors": [
+        "bell clapper deformity",
+        "trauma during sleep",
+        "cold temperatures"
+      ],
+      "common_age_groups": [
+        "child",
+        "adult"
+      ],
+      "common_sex": [
+        "male"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Urologist",
+      "similar_conditions": [
+        "Urinary tract infection",
+        "Kidney stones"
+      ]
+    },
+    {
+      "disease": "Diabetes mellitus",
+      "primary_symptoms": [
+        "excessive thirst",
+        "excessive hunger",
+        "frequent urination"
+      ],
+      "secondary_symptoms": [
+        "fatigue",
+        "weight changes",
+        "blurred vision",
+        "frequent infections"
+      ],
+      "red_flags": [
+        "confusion",
+        "severe dehydration",
+        "numbness"
+      ],
+      "risk_factors": [
+        "family history",
+        "obesity",
+        "lack of physical activity",
+        "older age",
+        "gestational history"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "chronic",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "Endocrinologist",
+      "similar_conditions": [
+        "Hypothyroidism",
+        "Hyperthyroidism"
+      ]
+    },
+    {
+      "disease": "Hypothyroidism",
+      "primary_symptoms": [
+        "fatigue",
+        "weight changes",
+        "cold intolerance"
+      ],
+      "secondary_symptoms": [
+        "dry skin",
+        "joint stiffness",
+        "muscle weakness",
+        "hair loss",
+        "nail changes"
+      ],
+      "red_flags": [
+        "generalized weakness"
+      ],
+      "risk_factors": [
+        "female gender",
+        "middle/older age",
+        "family history of thyroid disorders",
+        "autoimmunity"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "progressive",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "Endocrinologist",
+      "similar_conditions": [
+        "Diabetes mellitus",
+        "Hyperthyroidism"
+      ]
+    },
+    {
+      "disease": "Hyperthyroidism",
+      "primary_symptoms": [
+        "weight changes",
+        "heat intolerance",
+        "palpitations"
+      ],
+      "secondary_symptoms": [
+        "sweating",
+        "tremor",
+        "fatigue",
+        "sleep disturbance",
+        "diarrhea"
+      ],
+      "red_flags": [
+        "rapid heart rate",
+        "seizures",
+        "confusion"
+      ],
+      "risk_factors": [
+        "graves' disease",
+        "family history",
+        "female gender",
+        "recent pregnancy"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "progressive",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "Endocrinologist",
+      "similar_conditions": [
+        "Diabetes mellitus",
+        "Hypothyroidism",
+        "Migraine without aura"
+      ]
+    },
+    {
+      "disease": "Otitis media",
+      "primary_symptoms": [
+        "ear pain",
+        "hearing loss",
+        "fever"
+      ],
+      "secondary_symptoms": [
+        "ringing in ears",
+        "sore throat",
+        "runny nose",
+        "cough",
+        "dizziness"
+      ],
+      "red_flags": [
+        "fever",
+        "neck stiffness"
+      ],
+      "risk_factors": [
+        "young age",
+        "bottle feeding lying down",
+        "exposure to secondhand smoke",
+        "daycare attendance"
+      ],
+      "common_age_groups": [
+        "child"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "moderate",
+      "recommended_specialist": "ENT Specialist",
+      "similar_conditions": [
+        "Tonsillitis",
+        "Sinusitis"
+      ]
+    },
+    {
+      "disease": "Tonsillitis",
+      "primary_symptoms": [
+        "sore throat",
+        "fever",
+        "difficulty swallowing"
+      ],
+      "secondary_symptoms": [
+        "cough",
+        "runny nose",
+        "ear pain",
+        "difficulty speaking",
+        "hoarse voice"
+      ],
+      "red_flags": [
+        "difficulty swallowing",
+        "stridor"
+      ],
+      "risk_factors": [
+        "young age",
+        "school settings",
+        "viral/bacterial exposure"
+      ],
+      "common_age_groups": [
+        "child"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "moderate",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "low",
+      "recommended_specialist": "ENT Specialist",
+      "similar_conditions": [
+        "Otitis media",
+        "Sinusitis",
+        "Common cold"
+      ]
+    },
+    {
+      "disease": "Acute glaucoma",
+      "primary_symptoms": [
+        "eye pain",
+        "blurred vision",
+        "red eyes"
+      ],
+      "secondary_symptoms": [
+        "headache",
+        "nausea",
+        "vomiting",
+        "sensitivity to light",
+        "double vision"
+      ],
+      "red_flags": [
+        "loss of vision",
+        "eye pain"
+      ],
+      "risk_factors": [
+        "older age",
+        "hyperopia",
+        "family history of glaucoma",
+        "asian ancestry"
+      ],
+      "common_age_groups": [
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Ophthalmologist",
+      "similar_conditions": [
+        "Retinal detachment",
+        "Optic neuritis",
+        "Migraine with aura"
+      ]
+    },
+    {
+      "disease": "Retinal detachment",
+      "primary_symptoms": [
+        "loss of vision",
+        "blurred vision"
+      ],
+      "secondary_symptoms": [
+        "double vision",
+        "eye pain",
+        "sensitivity to light",
+        "headache"
+      ],
+      "red_flags": [
+        "loss of vision"
+      ],
+      "risk_factors": [
+        "severe myopia",
+        "previous cataract surgery",
+        "eye trauma",
+        "family history"
+      ],
+      "common_age_groups": [
+        "adult",
+        "elderly"
+      ],
+      "common_sex": [
+        "male",
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "critical",
+      "recommended_specialist": "Ophthalmologist",
+      "similar_conditions": [
+        "Acute glaucoma",
+        "Optic neuritis"
+      ]
+    },
+    {
+      "disease": "Optic neuritis",
+      "primary_symptoms": [
+        "eye pain",
+        "loss of vision",
+        "blurred vision"
+      ],
+      "secondary_symptoms": [
+        "sensitivity to light",
+        "double vision",
+        "headache",
+        "red eyes"
+      ],
+      "red_flags": [
+        "loss of vision"
+      ],
+      "risk_factors": [
+        "multiple sclerosis risk",
+        "autoimmunity",
+        "female gender",
+        "young adulthood"
+      ],
+      "common_age_groups": [
+        "adult"
+      ],
+      "common_sex": [
+        "female"
+      ],
+      "severity_pattern": "severe",
+      "typical_duration": "acute",
+      "typical_frequency": "constant",
+      "emergency_level": "high",
+      "recommended_specialist": "Ophthalmologist",
+      "similar_conditions": [
+        "Acute glaucoma",
+        "Retinal detachment",
+        "Migraine with aura"
+      ]
+    }
+  ]
+}

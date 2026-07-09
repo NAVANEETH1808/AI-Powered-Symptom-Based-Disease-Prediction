@@ -1,0 +1,45 @@
+============================================================
+SPARSE COLUMN REPORT
+============================================================
+
+Total columns: 62
+Total rows   : 27875
+
+── Fully empty columns (100% missing) ──
+  ✗ MRI_Required  (100.0% missing)
+  ✗ Pregnancy_Status  (100.0% missing)
+  ✗ Seasonal_Risk  (100.0% missing)
+  ✗ Geographic_Risk  (100.0% missing)
+
+── Severely sparse columns (≥80% missing) ──
+  ⚠ ECG_Required  (99.55% missing)
+
+── Moderately sparse columns (50‑80% missing) ──
+  △ Patient_History  (61.88% missing)
+  △ Lab_Test_Recommended  (61.88% missing)
+  △ CT_Scan_Required  (73.09% missing)
+
+── Mildly sparse columns (<50% missing) ──
+  ○ Associated_Symptoms  (4.93% missing)
+  ○ Alcohol_Consumption  (31.37% missing)
+  ○ Family_History  (31.91% missing)
+  ○ Chronic_Conditions  (14.88% missing)
+  ○ Current_Medications  (35.33% missing)
+
+── Constant‑value columns (nunique ≤ 1 — zero information) ──
+  ✗ Patient_History  (value: Diabetes/Hypertension risk evaluation needed)
+  ✗ Lab_Test_Recommended  (value: Basic Blood Test)
+  ✗ ECG_Required  (value: Yes)
+  ✗ CT_Scan_Required  (value: No)
+  ✗ MRI_Required  (value: <all NaN>)
+  ✗ Pregnancy_Status  (value: <all NaN>)
+  ✗ Seasonal_Risk  (value: <all NaN>)
+  ✗ Geographic_Risk  (value: <all NaN>)
+  ✗ Follow_Up_Advice  (value: Follow-up in 24-48 hours)
+  ✗ Treatment_Suggestion  (value: Initial supportive care and specialist consultation)
+  ✗ Doctor_Validation_Status  (value: Pending)
+  ✗ Dataset_Source_Type  (value: Synthetic + Structured)
+  ✗ AI_Reasoning_Summary  (value: Prediction influenced by symptom severity, associated symptoms, vitals, and patient history.)
+
+RECOMMENDATION: Remove all fully‑empty, ≥80%‑missing, and constant‑value
+columns from the training dataset. They carry zero predictive signal.

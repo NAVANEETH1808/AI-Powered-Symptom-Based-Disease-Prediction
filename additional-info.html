@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Additional Health Information - AI Healthcare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="additional-info.css">
+</head>
+<body>
+
+    <div class="container animate-fade-in">
+        <!-- TOP SECTION -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-hand-holding-medical"></i>
+            </div>
+            <h1>AI Healthcare Symptom Checker</h1>
+            <div class="step-indicator">Step 5 — Additional Health Information</div>
+        </header>
+
+        <!-- MAIN SECTION -->
+        <main class="selection-section glass-morphism main-card-padded">
+            <div class="selection-header">
+                <h2 class="main-heading">Additional Health Information</h2>
+                <p class="subtitle">Provide a few more details to improve prediction accuracy</p>
+            </div>
+
+            <!-- FORM SECTIONS -->
+            <form id="health-info-form">
+                
+                <!-- SEVERITY SECTION -->
+                <div class="section-group">
+                    <h3><span class="step-num">1</span>How severe is it? <span class="required-star">*</span></h3>
+                    <div class="option-grid" id="severity-grid">
+                        <button type="button" class="btn-option" data-value="Mild">
+                            <span class="indicator-dot mild"></span>Mild
+                        </button>
+                        <button type="button" class="btn-option" data-value="Moderate">
+                            <span class="indicator-dot moderate"></span>Moderate
+                        </button>
+                        <button type="button" class="btn-option" data-value="Severe">
+                            <span class="indicator-dot severe"></span>Severe
+                        </button>
+                        <button type="button" class="btn-option" data-value="Very Severe">
+                            <span class="indicator-dot very-severe"></span>Very Severe
+                        </button>
+                    </div>
+                </div>
+
+                <!-- FREQUENCY SECTION -->
+                <div class="section-group">
+                    <h3><span class="step-num">2</span>How often does it happen? <span class="required-star">*</span></h3>
+                    <div class="option-grid" id="frequency-grid">
+                        <button type="button" class="btn-option" data-value="Constant">Constant</button>
+                        <button type="button" class="btn-option" data-value="Frequently">Frequently</button>
+                        <button type="button" class="btn-option" data-value="Sometimes">Sometimes</button>
+                        <button type="button" class="btn-option" data-value="Rarely">Rarely</button>
+                        <button type="button" class="btn-option" data-value="Only During Activity">Only During Activity</button>
+                        <button type="button" class="btn-option" data-value="Comes and Goes">Comes and Goes</button>
+                    </div>
+                </div>
+
+                <!-- DURATION SECTION -->
+                <div class="section-group">
+                    <h3><span class="step-num">3</span>How long have you had this? <span class="required-star">*</span></h3>
+                    <div class="option-grid" id="duration-grid">
+                        <button type="button" class="btn-option" data-value="Few Hours">Few Hours</button>
+                        <button type="button" class="btn-option" data-value="1 Day">1 Day</button>
+                        <button type="button" class="btn-option" data-value="2–3 Days">2–3 Days</button>
+                        <button type="button" class="btn-option" data-value="1 Week">1 Week</button>
+                        <button type="button" class="btn-option" data-value="Few Weeks">Few Weeks</button>
+                        <button type="button" class="btn-option" data-value="More Than 1 Month">More Than 1 Month</button>
+                        <button type="button" class="btn-option" data-value="Long Term / Chronic">Long Term / Chronic</button>
+                    </div>
+                </div>
+
+                <!-- MEDICAL HISTORY SECTION -->
+                <div class="section-group">
+                    <h3><span class="step-num">4</span>Do you have any medical conditions? <span class="optional-tag">(Select all that apply)</span></h3>
+                    <div class="option-grid multiselect" id="history-grid">
+                        <button type="button" class="btn-option chip-option" data-value="Diabetes">Diabetes</button>
+                        <button type="button" class="btn-option chip-option" data-value="High Blood Pressure">High Blood Pressure</button>
+                        <button type="button" class="btn-option chip-option" data-value="Thyroid Disorder">Thyroid Disorder</button>
+                        <button type="button" class="btn-option chip-option" data-value="Asthma">Asthma</button>
+                        <button type="button" class="btn-option chip-option" data-value="Heart Disease">Heart Disease</button>
+                        <button type="button" class="btn-option chip-option" data-value="Kidney Disease">Kidney Disease</button>
+                        <button type="button" class="btn-option chip-option" data-value="Liver Disease">Liver Disease</button>
+                        <button type="button" class="btn-option chip-option" data-value="PCOD/PCOS">PCOD/PCOS</button>
+                        <button type="button" class="btn-option chip-option" data-value="Arthritis">Arthritis</button>
+                        <button type="button" class="btn-option chip-option" data-value="Migraine">Migraine</button>
+                        <button type="button" class="btn-option chip-option" data-value="Allergy">Allergy</button>
+                        <button type="button" class="btn-option chip-option" data-value="Depression/Anxiety">Depression/Anxiety</button>
+                        <button type="button" class="btn-option chip-option" data-value="Recent Surgery">Recent Surgery</button>
+                        <button type="button" class="btn-option chip-option none-option" data-value="None">None</button>
+                    </div>
+                </div>
+
+                <!-- ADDITIONAL NOTES SECTION -->
+                <div class="section-group">
+                    <h3><span class="step-num">5</span>Describe your problem in detail <span class="optional-tag">(Optional)</span></h3>
+                    <div class="textarea-wrapper">
+                        <textarea id="additional-notes" placeholder="Example: When I walk for long time the pain increases and sometimes burns near the hip area." maxlength="1000"></textarea>
+                        <div class="char-counter"><span id="char-count">0</span> / 1000</div>
+                    </div>
+                </div>
+
+                <!-- ACTION FOOTER -->
+                <div class="action-footer">
+                    <button type="button" id="back-btn" class="back-btn">
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button type="submit" id="submit-btn" class="continue-btn" disabled>
+                        Get Analysis <i class="fas fa-arrow-right" style="margin-left: 10px;"></i>
+                    </button>
+                </div>
+            </form>
+
+            <!-- SECURE INFO CARD -->
+            <div class="info-card glass-morphism">
+                <i class="fas fa-shield-halved secure-icon"></i>
+                <span>Your data is secure and confidential</span>
+            </div>
+
+            <!-- DISCLAIMER SECTION -->
+            <div class="disclaimer-box">
+                <p><strong>Disclaimer:</strong> This tool provides symptom guidance only and is not a substitute for professional medical advice.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script -->
+    <script src="additional-info.js"></script>
+</body>
+</html>

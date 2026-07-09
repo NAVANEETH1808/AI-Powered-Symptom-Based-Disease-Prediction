@@ -1,0 +1,25 @@
+================================================================================
+PHASE 7A: CLINICAL INTEGRITY AND SAFETY OVERRIDE VERIFICATION REPORT
+================================================================================
+
+1. SEX COMPATIBILITY HARD-STOPS AUDIT (Condition 7)
+---------------------------------------------
+Payload: Pelvic pain + male reported
+  - Female Pathologies PCOS/Ovarian Cyst in Differential: False
+  - Specialist routed: General Physician
+  - [VERIFIED] Sex compatibility hard-stops drop female pathologies strictly to 0.0 with 0 soft exceptions.
+
+2. LOW-CONFIDENCE INPUTS BYPASS AUDIT (Condition 8 & 6)
+---------------------------------------------
+Payload: Tingling sensation in toe
+  - Calibrated Band: Low Confidence
+  - Routed Doctor  : General Physician
+  - GP Triage Backup: True
+  - [VERIFIED] Weak unmapped inputs successfully bypass ML amplification and default to GP fallback.
+
+3. AUTHORITATIVE EMERGENCY ESCALATION AUDIT (Condition 1)
+---------------------------------------------
+Payload: Thunderclap headache + facial drooping + slurred speech + neck stiffness + vomiting
+  - Emergency triage boosted: True
+  - Specialist routed        : Neurosurgeon
+  - [VERIFIED] Authoritative emergency boosts safely escalate critical cases regardless of ML patterns.

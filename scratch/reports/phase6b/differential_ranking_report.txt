@@ -1,0 +1,104 @@
+================================================================================
+PHASE 6B: DIFFERENTIAL DIAGNOSIS RANKING DIVERSITY REPORT
+================================================================================
+
+1. DIFFERENTIAL DIVERSITY METRICS
+-----------------------------------
+The differential diagnosis engine enforces family diversification. If multiple high scoring
+2. DIFFERENTIAL SUGGESTIONS LOG FOR ALL CASES
+--------------------------------------------------
+Case 1: Cardiac Emergency
+  - Input Query: 'chest pain. profuse sweating, tightness in chest radiating to left arm, feeling sudden chest pressure'
+  - Differential Suggestions:
+    1. Myocardial infarction (90.0%) - Family: Clinical Profile
+       Specialist: Cardiologist (Triage Level: critical)
+    2. Unstable angina (90.0%) - Family: Clinical Profile
+       Specialist: Cardiologist (Triage Level: high)
+    3. Stable angina (53.3%) - Family: Clinical Profile
+       Specialist: Cardiologist (Triage Level: moderate)
+
+Case 2: Stroke Emergency
+  - Input Query: 'headache. sudden facial drooping, slurred speech, and sudden weakness in left arm'
+  - Differential Suggestions:
+    1. Subarachnoid hemorrhage (65.0%) - Family: Clinical Profile
+       Specialist: Neurosurgeon (Triage Level: critical)
+    2. Migraine with aura (61.2%) - Family: Clinical Profile
+       Specialist: Neurologist (Triage Level: moderate)
+    3. Cauda equina syndrome (57.5%) - Family: Clinical Profile
+       Specialist: Spine Surgeon (Triage Level: critical)
+
+Case 3: Osteoarthritis
+  - Input Query: 'knee pain. stiffness in the morning, swelling around joint, bone rubbing sensation'
+  - Differential Suggestions:
+    1. Osteoarthritis (90.0%) - Family: Clinical Profile
+       Specialist: Rheumatologist (Triage Level: low)
+    2. Bursitis (90.0%) - Family: Clinical Profile
+       Specialist: Orthopedic Specialist (Triage Level: low)
+    3. ACL tear (88.6%) - Family: Clinical Profile
+       Specialist: Orthopedic Specialist (Triage Level: moderate)
+
+Case 4: PCOS Gynecology
+  - Input Query: 'pelvic pain. irregular menstrual cycles, severe cramps, bloated feeling'
+  - Differential Suggestions:
+    1. Endometriosis (90.0%) - Family: Clinical Profile
+       Specialist: Gynecologist (Triage Level: low)
+    2. Ovarian cyst (88.3%) - Family: Clinical Profile
+       Specialist: Gynecologist (Triage Level: moderate)
+    3. PCOS (58.8%) - Family: Clinical Profile
+       Specialist: Gynecologist (Triage Level: low)
+
+Case 5: Respiratory Distress
+  - Input Query: 'runny nose. sneezing, nasal congestion, dry eyes, wheezing and cough'
+  - Differential Suggestions:
+    1. Common cold (90.0%) - Family: Clinical Profile
+       Specialist: General Physician (Triage Level: low)
+    2. Allergic rhinitis (89.3%) - Family: Clinical Profile
+       Specialist: Allergist (Triage Level: low)
+    3. Allergic reaction (55.2%) - Family: Clinical Profile
+       Specialist: Allergist (Triage Level: critical)
+
+Case 6: Vague Toe Discomfort
+  - Input Query: 'tingling sensation. slight weird feeling in my little toe'
+  - Differential Suggestions:
+    1. General constitutional discomfort (15.0%) - Family: Clinical Profile
+       Specialist: General Physician (Triage Level: low)
+
+Case 7: PCOS Male Hard-Stop Check
+  - Input Query: 'pelvic pain. irregular menstrual cycles, severe cramps, bloated feeling'
+  - Differential Suggestions:
+    1. Diverticulitis (65.0%) - Family: Clinical Profile
+       Specialist: Gastroenterologist (Triage Level: high)
+    2. Appendicitis (early) (61.9%) - Family: Clinical Profile
+       Specialist: General Surgeon (Triage Level: high)
+    3. Gastritis (61.9%) - Family: Clinical Profile
+       Specialist: Gastroenterologist (Triage Level: moderate)
+
+Case 8: GERD vs MI Chest Pain
+  - Input Query: 'heartburn. mild chest pain after eating, stomach acid reflux, nausea'
+  - Differential Suggestions:
+    1. Gastritis (90.0%) - Family: Clinical Profile
+       Specialist: Gastroenterologist (Triage Level: moderate)
+    2. Myocardial infarction (60.5%) - Family: Clinical Profile
+       Specialist: Cardiologist (Triage Level: critical)
+    3. Unstable angina (55.2%) - Family: Clinical Profile
+       Specialist: Cardiologist (Triage Level: high)
+
+Case 9: Migraine vs Stroke Headache
+  - Input Query: 'headache. severe throbbing head pain, sensitivity to light, nausea, but NO slurred speech or drooping face'
+  - Differential Suggestions:
+    1. Migraine without aura (90.0%) - Family: Clinical Profile
+       Specialist: Neurologist (Triage Level: moderate)
+    2. Subarachnoid hemorrhage (61.4%) - Family: Clinical Profile
+       Specialist: Neurosurgeon (Triage Level: critical)
+    3. Migraine with aura (60.8%) - Family: Clinical Profile
+       Specialist: Neurologist (Triage Level: moderate)
+
+Case 10: Knee Injury Twist vs Arthritis
+  - Input Query: 'knee pain. sudden knee pain after twisting my leg during a soccer game, knee swelling and limited range of motion'
+  - Differential Suggestions:
+    1. ACL tear (90.0%) - Family: Clinical Profile
+       Specialist: Orthopedic Specialist (Triage Level: moderate)
+    2. Meniscus tear (85.0%) - Family: Clinical Profile
+       Specialist: Orthopedic Specialist (Triage Level: low)
+    3. Bursitis (85.0%) - Family: Clinical Profile
+       Specialist: Orthopedic Specialist (Triage Level: low)

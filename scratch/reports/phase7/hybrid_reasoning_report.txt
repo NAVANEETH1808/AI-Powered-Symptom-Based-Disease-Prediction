@@ -1,0 +1,20 @@
+================================================================================
+PHASE 7A: HYBRID ML + CLINICAL INTELLIGENCE ARCHITECTURE REPORT
+================================================================================
+
+1. FUSION ALGORITHM MATHEMATICS
+-----------------------------------
+The hybrid clinical reasoning engine operates on a supportive weighted score blending:
+  FinalScore = ClinicalReasoningScore * 0.65 + MLRankingScore * 0.35
+
+Where:
+  - ClinicalReasoningScore: Calibrated relative confidence value (0.0 to 90.0) from the rule engine.
+  - MLRankingScore: RandomForest raw predicted class probability * 100 (0.0 to 100.0).
+  - Emergency priority boosts (+8.0 on blended score) are applied to critical cases to preserve triage safety.
+
+2. STRUCTURAL CHARACTERISTICS
+------------------------------
+  - ML is ASSISTIVE, not authoritative. The clinical rule engine acts as the primary safety anchor.
+  - Emergency escalations, sex hard-stops, and low-confidence fallbacks cannot be bypassed by ML.
+  - Features are mapped dynamically to the 28 columns fitted by RandomForest Classifier.
+  - Vitals are mapped to clinical neutral baselines to prevent artificial disease amplification.

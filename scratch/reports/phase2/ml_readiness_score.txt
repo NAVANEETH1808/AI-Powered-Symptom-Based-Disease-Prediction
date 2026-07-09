@@ -1,0 +1,13 @@
+============================================================
+ML READINESS SCORE (UPDATED — Phase 2)
+============================================================
+
+  A. Sparsity reduction    :  20.0 / 20   (remaining missing: 0 cells, 0.00%)
+  B. Leakage safety        :  20.0 / 20   (leaked cols in training: 0)
+  C. Feature quality       :  20.0 / 20   (useful features: 26)
+  D. Class balance         :   2.0 / 20   (imbalance ratio: 36.0x)
+  E. Data volume           :  10.0 / 20   (min class: 125 samples)
+  ──────────────────────────────────────────────────
+  TOTAL ML READINESS SCORE :  72.0 / 100
+
+  VERDICT: ⚠ CONDITIONALLY READY — apply rebalancing first.

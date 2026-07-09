@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Symptoms - AI Healthcare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="symptoms.css">
+</head>
+<body>
+
+    <div class="container animate-fade-in">
+        <!-- TOP SECTION -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-hand-holding-medical"></i>
+            </div>
+            <h1>AI Healthcare Symptom Checker</h1>
+            <div class="step-indicator">Step 4 — Select Symptoms</div>
+        </header>
+
+        <!-- MAIN SECTION -->
+        <main class="selection-section">
+            <div class="selection-header">
+                <div class="path-indicator">
+                    <span id="main-part-label">Body Part</span> 
+                    <i class="fas fa-chevron-right"></i> 
+                    <span id="sub-part-label">Area</span>
+                </div>
+                <h2 class="main-heading">Select Symptoms</h2>
+                <p class="subtitle">Choose all symptoms you are experiencing in this area</p>
+            </div>
+
+            <!-- SYMPTOMS LIST -->
+            <div class="symptoms-grid" id="symptoms-container">
+                <!-- Checkboxes injected by JS -->
+            </div>
+
+            <!-- ACTION BUTTONS -->
+            <div class="action-footer">
+                <div class="counter-badge">
+                    Selected: <span id="symptom-count">0</span>
+                </div>
+                <button id="continue-btn" class="continue-btn" disabled>
+                    Continue to Analysis <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- SECURE INFO CARD -->
+            <div class="info-card glass-morphism">
+                <i class="fas fa-shield-halved secure-icon"></i>
+                <span>Your data is secure and confidential</span>
+            </div>
+
+            <!-- DISCLAIMER SECTION -->
+            <div class="disclaimer-box">
+                <p><strong>Disclaimer:</strong> This tool provides symptom guidance only and is not a substitute for professional medical advice.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Data and Script -->
+    <script src="symptoms-data.js"></script>
+    <script src="symptoms.js"></script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+================================================================================
+PHASE 6A: CLINICALLY PLAUSIBLE DIFFERENTIAL DIAGNOSIS REPORT
+================================================================================
+
+Average Mimics per Profile: 3.22
+Max Mimics in a Profile: 5
+Min Mimics in a Profile: 2
+
+Medically Plausible Mimic Mappings:
+--------------------------------------------------
+Disease: Myocardial infarction
+  - Recommended Specialist: Cardiologist
+  - Clinical Mimics: Stable angina, Unstable angina, Costochondritis, Gastritis, Pulmonary embolism
+
+Disease: Stable angina
+  - Recommended Specialist: Cardiologist
+  - Clinical Mimics: Myocardial infarction, Unstable angina, Costochondritis, Gastritis
+
+Disease: Unstable angina
+  - Recommended Specialist: Cardiologist
+  - Clinical Mimics: Myocardial infarction, Stable angina, Costochondritis, Pulmonary embolism
+
+Disease: Pulmonary embolism
+  - Recommended Specialist: Pulmonologist
+  - Clinical Mimics: Myocardial infarction, Unstable angina, Allergic reaction, Sinusitis
+
+Disease: Costochondritis
+  - Recommended Specialist: General Physician
+  - Clinical Mimics: Stable angina, Myocardial infarction, Unstable angina
+
+Disease: Common cold
+  - Recommended Specialist: General Physician
+  - Clinical Mimics: Allergic rhinitis, Sinusitis, Pharyngitis, Laryngitis
+
+Disease: Allergic rhinitis
+  - Recommended Specialist: Allergist
+  - Clinical Mimics: Common cold, Sinusitis, Chronic sinusitis
+
+Disease: Sinusitis
+  - Recommended Specialist: ENT Specialist
+  - Clinical Mimics: Common cold, Allergic rhinitis, Chronic sinusitis, Tension headache
+
+Disease: Chronic sinusitis
+  - Recommended Specialist: ENT Specialist
+  - Clinical Mimics: Sinusitis, Allergic rhinitis, Tension headache
+
+Disease: Allergic reaction
+  - Recommended Specialist: Allergist
+  - Clinical Mimics: Urticaria, Contact dermatitis, Drug reaction, Stevens-Johnson syndrome
+
+Disease: Migraine without aura
+  - Recommended Specialist: Neurologist
+  - Clinical Mimics: Migraine with aura, Tension headache, Subarachnoid hemorrhage
+
+Disease: Migraine with aura
+  - Recommended Specialist: Neurologist
+  - Clinical Mimics: Migraine without aura, Stroke, Tension headache, Subarachnoid hemorrhage
+
+Disease: Tension headache
+  - Recommended Specialist: Neurologist
+  - Clinical Mimics: Migraine without aura, Sinusitis, Postural strain
+
+Disease: Subarachnoid hemorrhage
+  - Recommended Specialist: Neurosurgeon
+  - Clinical Mimics: Migraine with aura, Meningococcemia, Epidural abscess
+
+Disease: Meningococcemia
+  - Recommended Specialist: Infectious Disease Specialist
+  - Clinical Mimics: Subarachnoid hemorrhage, Allergic reaction, Epidural abscess, Viral exanthem
+
+Disease: Acute appendicitis
+  - Recommended Specialist: General Surgeon
+  - Clinical Mimics: Appendicitis (early), Ruptured appendix, Gastritis, Diverticulitis
+
+Disease: Appendicitis (early)
+  - Recommended Specialist: General Surgeon
+  - Clinical Mimics: Acute appendicitis, Gastritis, Indigestion
+
+Disease: Ruptured appendix
+  - Recommended Specialist: General Surgeon
+  - Clinical Mimics: Acute appendicitis, Diverticulitis, Intestinal obstruction
+
+Disease: Gastritis
+  - Recommended Specialist: Gastroenterologist
+  - Clinical Mimics: Acute appendicitis, Diverticulitis, Stable angina
+
+Disease: Intestinal obstruction
+  - Recommended Specialist: General Surgeon
+  - Clinical Mimics: Ruptured appendix, Diverticulitis, Acute appendicitis
+
+Disease: Diverticulitis
+  - Recommended Specialist: Gastroenterologist
+  - Clinical Mimics: Acute appendicitis, Gastritis, Ruptured appendix, Intestinal obstruction
+
+Disease: Cholestasis
+  - Recommended Specialist: Gastroenterologist
+  - Clinical Mimics: Endometriosis, Ovarian cyst, Pelvic inflammatory disease
+
+Disease: Contact dermatitis
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Eczema, Urticaria, Scabies, Psoriasis
+
+Disease: Eczema
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Contact dermatitis, Psoriasis, Dry skin
+
+Disease: Psoriasis
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Eczema, Contact dermatitis, Rheumatoid arthritis
+
+Disease: Scabies
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Contact dermatitis, Eczema, Urticaria
+
+Disease: Urticaria
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Allergic reaction, Contact dermatitis, Viral exanthem
+
+Disease: Dry skin
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Eczema, Psoriasis, Contact dermatitis
+
+Disease: Stevens-Johnson syndrome
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Drug reaction, Allergic reaction, Viral exanthem, Contact dermatitis
+
+Disease: Polymorphic light eruption
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Contact dermatitis, Urticaria, Viral exanthem
+
+Disease: Viral exanthem
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Stevens-Johnson syndrome, Contact dermatitis, Allergic reaction, Drug reaction
+
+Disease: Drug reaction
+  - Recommended Specialist: Dermatologist
+  - Clinical Mimics: Stevens-Johnson syndrome, Allergic reaction, Viral exanthem, Contact dermatitis
+
+Disease: Osteoarthritis
+  - Recommended Specialist: Rheumatologist
+  - Clinical Mimics: Rheumatoid arthritis, Bursitis, Septic arthritis
+
+Disease: Rheumatoid arthritis
+  - Recommended Specialist: Rheumatologist
+  - Clinical Mimics: Osteoarthritis, Ankylosing spondylitis, Psoriasis
+
+Disease: Septic arthritis
+  - Recommended Specialist: Orthopedic Specialist
+  - Clinical Mimics: Osteoarthritis, Rheumatoid arthritis, Bursitis
+
+Disease: Meniscus tear
+  - Recommended Specialist: Orthopedic Specialist
+  - Clinical Mimics: ACL tear, Osteoarthritis, Bursitis, Patellar dislocation
+
+Disease: ACL tear
+  - Recommended Specialist: Orthopedic Specialist
+  - Clinical Mimics: Meniscus tear, Patellar dislocation, Bursitis
+
+Disease: Bursitis
+  - Recommended Specialist: Orthopedic Specialist
+  - Clinical Mimics: Osteoarthritis, Meniscus tear, ACL tear, Septic arthritis
+
+Disease: Sciatica
+  - Recommended Specialist: Orthopedic Specialist
+  - Clinical Mimics: Lumbar disc bulge, Muscle strain, Ankylosing spondylitis
+
+Disease: Lumbar disc bulge
+  - Recommended Specialist: Orthopedic Specialist
+  - Clinical Mimics: Sciatica, Ankylosing spondylitis, Postural strain, Muscle strain
+
+Disease: Vertebral fracture
+  - Recommended Specialist: Orthopedic Specialist
+  - Clinical Mimics: Lumbar disc bulge, Ankylosing spondylitis, Postural strain
+
+Disease: Ankylosing spondylitis
+  - Recommended Specialist: Rheumatologist
+  - Clinical Mimics: Lumbar disc bulge, Rheumatoid arthritis, Sciatica
+
+Disease: Cauda equina syndrome
+  - Recommended Specialist: Spine Surgeon
+  - Clinical Mimics: Lumbar disc bulge, Epidural abscess, Sciatica
+
+Disease: Epidural abscess
+  - Recommended Specialist: Neurosurgeon
+  - Clinical Mimics: Subarachnoid hemorrhage, Meningococcemia, Cauda equina syndrome
+
+Disease: Muscle strain
+  - Recommended Specialist: General Physician
+  - Clinical Mimics: Postural strain, Lumbar disc bulge, Sciatica
+
+Disease: Postural strain
+  - Recommended Specialist: General Physician
+  - Clinical Mimics: Muscle strain, Tension headache, Lumbar disc bulge
+
+Disease: PCOS
+  - Recommended Specialist: Gynecologist
+  - Clinical Mimics: Endometriosis, Ovarian cyst, Uterine fibroids
+
+Disease: Endometriosis
+  - Recommended Specialist: Gynecologist
+  - Clinical Mimics: PCOS, Ovarian cyst, Pelvic inflammatory disease
+
+Disease: Ectopic pregnancy
+  - Recommended Specialist: Gynecologist
+  - Clinical Mimics: Ovarian cyst, Pelvic inflammatory disease, Acute appendicitis
+
+Disease: Ovarian cyst
+  - Recommended Specialist: Gynecologist
+  - Clinical Mimics: Ectopic pregnancy, Pelvic inflammatory disease, PCOS
+
+Disease: Uterine fibroids
+  - Recommended Specialist: Gynecologist
+  - Clinical Mimics: PCOS, Endometriosis, Pelvic inflammatory disease
+
+Disease: Pelvic inflammatory disease
+  - Recommended Specialist: Gynecologist
+  - Clinical Mimics: Ectopic pregnancy, Ovarian cyst, Acute appendicitis
+
+Disease: Urinary tract infection
+  - Recommended Specialist: Urologist
+  - Clinical Mimics: Bladder infection, Kidney stones, Benign prostatic hyperplasia
+
+Disease: Kidney stones
+  - Recommended Specialist: Urologist
+  - Clinical Mimics: Urinary tract infection, Bladder infection, Testicular torsion
+
+Disease: Benign prostatic hyperplasia
+  - Recommended Specialist: Urologist
+  - Clinical Mimics: Urinary tract infection, Bladder infection, Kidney stones
+
+Disease: Testicular torsion
+  - Recommended Specialist: Urologist
+  - Clinical Mimics: Urinary tract infection, Kidney stones
+
+Disease: Diabetes mellitus
+  - Recommended Specialist: Endocrinologist
+  - Clinical Mimics: Hypothyroidism, Hyperthyroidism
+
+Disease: Hypothyroidism
+  - Recommended Specialist: Endocrinologist
+  - Clinical Mimics: Diabetes mellitus, Hyperthyroidism
+
+Disease: Hyperthyroidism
+  - Recommended Specialist: Endocrinologist
+  - Clinical Mimics: Diabetes mellitus, Hypothyroidism, Migraine without aura
+
+Disease: Otitis media
+  - Recommended Specialist: ENT Specialist
+  - Clinical Mimics: Tonsillitis, Sinusitis
+
+Disease: Tonsillitis
+  - Recommended Specialist: ENT Specialist
+  - Clinical Mimics: Otitis media, Sinusitis, Common cold
+
+Disease: Acute glaucoma
+  - Recommended Specialist: Ophthalmologist
+  - Clinical Mimics: Retinal detachment, Optic neuritis, Migraine with aura
+
+Disease: Retinal detachment
+  - Recommended Specialist: Ophthalmologist
+  - Clinical Mimics: Acute glaucoma, Optic neuritis
+
+Disease: Optic neuritis
+  - Recommended Specialist: Ophthalmologist
+  - Clinical Mimics: Acute glaucoma, Retinal detachment, Migraine with aura

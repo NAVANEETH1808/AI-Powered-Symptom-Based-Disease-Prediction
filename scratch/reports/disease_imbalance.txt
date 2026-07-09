@@ -1,0 +1,3 @@
+Max disease count: 4500
+Min disease count: 125
+Imbalance ratio: 36.00

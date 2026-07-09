@@ -1,0 +1,265 @@
+/* GLOBAL STYLES */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #e3f2fd;
+    --text-color: #2c3e50;
+    --light-blue: #f0f7ff;
+    --white: #ffffff;
+    --gray: #95a5a6;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* HEADER SECTION */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1a365d;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--gray);
+    font-weight: 500;
+}
+
+/* GLASSMORPHISM CARD */
+.glass-morphism {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+.main-card {
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+.card-heading {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* FORM STYLES */
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: #4a5568;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 14px 14px 14px 45px;
+    border: 2px solid #edf2f7;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: var(--transition);
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1);
+}
+
+/* FLEX ROW FOR AGE & SEX */
+.flex-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.left-section, .right-section {
+    flex: 1;
+}
+
+/* SEX SELECTION (CUSTOM RADIOS) */
+.sex-selection {
+    display: flex;
+    gap: 10px;
+}
+
+.sex-option {
+    flex: 1;
+    cursor: pointer;
+}
+
+.sex-option input {
+    display: none;
+}
+
+.custom-radio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 5px;
+    background: #f8fafc;
+    border: 2px solid #edf2f7;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #718096;
+    transition: var(--transition);
+}
+
+.custom-radio i {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+.sex-option input:checked + .custom-radio {
+    background: var(--light-blue);
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+/* BUTTON STYLES */
+.btn-proceed {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: var(--transition);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.btn-proceed:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+.btn-proceed:active {
+    transform: translateY(0);
+}
+
+.btn-proceed i {
+    transition: transform 0.3s ease;
+}
+
+.btn-proceed:hover i {
+    transform: translateX(5px);
+}
+
+/* DISCLAIMER SECTION */
+.disclaimer {
+    text-align: center;
+}
+
+.disclaimer-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 25px;
+    font-size: 0.85rem;
+    color: #718096;
+}
+
+.disclaimer-icon {
+    font-size: 1.2rem;
+    color: #ecc94b;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+    .flex-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .main-card {
+        padding: 25px 20px;
+    }
+
+    .header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .sex-selection {
+        flex-wrap: wrap;
+    }
+}

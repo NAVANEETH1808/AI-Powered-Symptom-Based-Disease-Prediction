@@ -1,0 +1,23 @@
+{
+  "active_model": "ml_calibrated_sigmoid",
+  "models": {
+    "ml_calibrated_sigmoid": {
+      "file": "ml_calibrated_sigmoid.pkl",
+      "type": "sigmoid",
+      "accuracy": 0.92,
+      "brier_score": 0.14
+    },
+    "ml_calibrated_isotonic": {
+      "file": "ml_calibrated_isotonic.pkl",
+      "type": "isotonic",
+      "accuracy": 0.91,
+      "brier_score": 0.13
+    },
+    "ml_random_forest_v2": {
+      "file": "ml_random_forest_v2.pkl",
+      "type": "raw",
+      "accuracy": 0.88,
+      "brier_score": 0.22
+    }
+  }
+}

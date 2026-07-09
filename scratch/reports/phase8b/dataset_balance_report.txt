@@ -1,0 +1,41 @@
+======================================================================
+MEDICOVER DATASET BALANCE REPORT (Phase 8B)
+======================================================================
+
+Total clinical cases simulated   : 25600
+Total unique diseases model list : 64
+Target samples per disease class : 400
+
+-- CLASS IMBALANCE STATUS --
+Min samples per class            : 400
+Max samples per class            : 400
+Imbalance ratio                  : 1.00x (Perfect Balance)
+
+-- DISEASE FAMILY DISTRIBUTION --
+Organized by clinical family for Top-K diversity and specialist routing:
+  - Dermatological & Skin                    :  4000 cases (15.62%)
+  - Orthopedic — Spine & Back                :  3200 cases (12.50%)
+  - Gastrointestinal & Digestive             :  2800 cases (10.94%)
+  - Orthopedic — Knee & Lower Limb           :  2400 cases (9.38%)
+  - Gynecological & Women's Health           :  2400 cases (9.38%)
+  - Cardiac & Cardiovascular                 :  2000 cases (7.81%)
+  - Respiratory & Pulmonary                  :  2000 cases (7.81%)
+  - Neurological & Brain                     :  2000 cases (7.81%)
+  - Urological & Urinary Tract               :  1600 cases (6.25%)
+  - Endocrine & Metabolic                    :  1200 cases (4.69%)
+  - Ophthalmological & Eye                   :  1200 cases (4.69%)
+  - Ear, Nose & Throat (ENT)                 :   800 cases (3.12%)
+
+-- GENDER REPRESENTATION --
+Strict sex-stop constraints enforced:
+  - Female          : 15548 cases (60.73%)
+  - Male            : 10052 cases (39.27%)
+
+-- AGE GROUP REPRESENTATION --
+Believable patient lifecycle spread:
+  - Adult           : 14373 cases (56.14%)
+  - Elderly         :  7406 cases (28.93%)
+  - Child           :  3821 cases (14.93%)
+
+======================================================================
+Report compiled successfully. Enforces balanced training distributions.

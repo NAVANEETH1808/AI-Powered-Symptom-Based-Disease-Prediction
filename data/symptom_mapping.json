@@ -1,0 +1,233 @@
+{
+  "chest pain": {
+    "canonical": "chest pain",
+    "body_system": "cardiac",
+    "related_symptoms": [
+      "shortness of breath",
+      "sweating",
+      "palpitations"
+    ]
+  },
+  "palpitations": {
+    "canonical": "palpitations",
+    "body_system": "cardiac",
+    "related_symptoms": [
+      "chest pain",
+      "dizziness",
+      "shortness of breath"
+    ]
+  },
+  "shortness of breath": {
+    "canonical": "shortness of breath",
+    "body_system": "respiratory",
+    "related_symptoms": [
+      "chest pain",
+      "cough",
+      "wheezing"
+    ]
+  },
+  "cough": {
+    "canonical": "cough",
+    "body_system": "respiratory",
+    "related_symptoms": [
+      "shortness of breath",
+      "fever",
+      "sore throat"
+    ]
+  },
+  "wheezing": {
+    "canonical": "wheezing",
+    "body_system": "respiratory",
+    "related_symptoms": [
+      "shortness of breath",
+      "cough",
+      "chest pain"
+    ]
+  },
+  "runny nose": {
+    "canonical": "runny nose",
+    "body_system": "respiratory",
+    "related_symptoms": [
+      "sore throat",
+      "cough",
+      "fever"
+    ]
+  },
+  "headache": {
+    "canonical": "headache",
+    "body_system": "neurological",
+    "related_symptoms": [
+      "nausea",
+      "dizziness",
+      "blurred vision"
+    ]
+  },
+  "dizziness": {
+    "canonical": "dizziness",
+    "body_system": "neurological",
+    "related_symptoms": [
+      "headache",
+      "nausea",
+      "fatigue"
+    ]
+  },
+  "numbness": {
+    "canonical": "numbness",
+    "body_system": "neurological",
+    "related_symptoms": [
+      "dizziness",
+      "fatigue"
+    ]
+  },
+  "abdominal pain": {
+    "canonical": "abdominal pain",
+    "body_system": "gastrointestinal",
+    "related_symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ]
+  },
+  "nausea": {
+    "canonical": "nausea",
+    "body_system": "gastrointestinal",
+    "related_symptoms": [
+      "vomiting",
+      "abdominal pain",
+      "dizziness"
+    ]
+  },
+  "vomiting": {
+    "canonical": "vomiting",
+    "body_system": "gastrointestinal",
+    "related_symptoms": [
+      "nausea",
+      "abdominal pain",
+      "diarrhea"
+    ]
+  },
+  "diarrhea": {
+    "canonical": "diarrhea",
+    "body_system": "gastrointestinal",
+    "related_symptoms": [
+      "abdominal pain",
+      "nausea",
+      "vomiting"
+    ]
+  },
+  "rash": {
+    "canonical": "rash",
+    "body_system": "dermatological",
+    "related_symptoms": [
+      "itching",
+      "fever"
+    ]
+  },
+  "itching": {
+    "canonical": "itching",
+    "body_system": "dermatological",
+    "related_symptoms": [
+      "rash"
+    ]
+  },
+  "back pain": {
+    "canonical": "back pain",
+    "body_system": "orthopedic",
+    "related_symptoms": [
+      "numbness",
+      "fatigue"
+    ]
+  },
+  "knee pain": {
+    "canonical": "knee pain",
+    "body_system": "orthopedic",
+    "related_symptoms": [
+      "joint stiffness"
+    ]
+  },
+  "joint stiffness": {
+    "canonical": "joint stiffness",
+    "body_system": "orthopedic",
+    "related_symptoms": [
+      "knee pain",
+      "fatigue"
+    ]
+  },
+  "pelvic pain": {
+    "canonical": "pelvic pain",
+    "body_system": "gynecology",
+    "related_symptoms": [
+      "painful urination",
+      "menstrual irregularity"
+    ]
+  },
+  "menstrual irregularity": {
+    "canonical": "menstrual irregularity",
+    "body_system": "gynecology",
+    "related_symptoms": [
+      "pelvic pain",
+      "fatigue"
+    ]
+  },
+  "painful urination": {
+    "canonical": "painful urination",
+    "body_system": "urology",
+    "related_symptoms": [
+      "pelvic pain",
+      "fever"
+    ]
+  },
+  "sore throat": {
+    "canonical": "sore throat",
+    "body_system": "ent",
+    "related_symptoms": [
+      "cough",
+      "runny nose",
+      "fever"
+    ]
+  },
+  "ear pain": {
+    "canonical": "ear pain",
+    "body_system": "ent",
+    "related_symptoms": [
+      "sore throat",
+      "fever",
+      "dizziness"
+    ]
+  },
+  "blurred vision": {
+    "canonical": "blurred vision",
+    "body_system": "ophthalmology",
+    "related_symptoms": [
+      "eye pain",
+      "headache",
+      "dizziness"
+    ]
+  },
+  "eye pain": {
+    "canonical": "eye pain",
+    "body_system": "ophthalmology",
+    "related_symptoms": [
+      "blurred vision",
+      "headache"
+    ]
+  },
+  "fatigue": {
+    "canonical": "fatigue",
+    "body_system": "general",
+    "related_symptoms": [
+      "fever",
+      "headache",
+      "dizziness"
+    ]
+  },
+  "fever": {
+    "canonical": "fever",
+    "body_system": "general",
+    "related_symptoms": [
+      "sweating",
+      "fatigue",
+      "headache"
+    ]
+  }
+}

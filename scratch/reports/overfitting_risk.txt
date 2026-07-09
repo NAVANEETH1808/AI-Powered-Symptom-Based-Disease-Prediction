@@ -1,0 +1,59 @@
+Diseases with <=2 unique symptoms (potential overfit): 57
+Possible_Disease_Normalized
+ACL tear                      1
+Acute appendicitis            1
+Acute glaucoma                1
+Allergic reaction             1
+Allergic rhinitis             1
+Ankylosing spondylitis        1
+Appendicitis (early)          1
+Bursitis                      1
+Cauda equina syndrome         1
+Cholestasis                   1
+Chronic sinusitis             1
+Common cold                   1
+Contact dermatitis            1
+Costochondritis               1
+Diabetic retinopathy          1
+Diverticulitis                1
+Drug reaction                 1
+Dry skin                      1
+Eczema                        1
+Epidural abscess              1
+Gastritis                     1
+IT band syndrome              1
+Intestinal obstruction        1
+Lumbar disc bulge             1
+MUS pain                      1
+Meningococcemia               1
+Meniscus tear                 1
+Migraine with aura            1
+Migraine without aura         1
+Muscle strain                 1
+Musculoskeletal pain          1
+Myocardial infarction         1
+Optic neuritis                1
+Osteoarthritis                1
+Patellar dislocation          1
+Patellofemoral pain           1
+Polymorphic light eruption    1
+Postural strain               1
+Pruritus ani                  1
+Psoriasis                     1
+Pulmonary embolism            1
+Refractive error              1
+Retinal detachment            1
+Rheumatoid arthritis          1
+Ruptured appendix             1
+Scabies                       2
+Sciatica                      1
+Septic arthritis              1
+Sinusitis                     1
+Stable angina                 1
+Stevens-Johnson syndrome      1
+Subarachnoid hemorrhage       1
+Tension headache              1
+Unstable angina               1
+Urticaria                     2
+Vertebral fracture            1
+Viral exanthem                1

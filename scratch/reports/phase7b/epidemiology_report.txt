@@ -1,0 +1,29 @@
+================================================================================
+PHASE 7B CLINICAL REPORT: EPIDEMIOLOGY DATA & PROBABILITY ARCHITECTURE
+================================================================================
+
+1. EPIDEMIOLOGICAL PROFILES SUMMARY
+-----------------------------------
+Source Database: data/diseases/epidemiology_profiles.json
+Total Profiles Configured: 64
+
+Prevalence Distributions:
+  - Common Diseases   : 11 (e.g. Common cold, Tension headache, Osteoarthritis)
+  - Moderate Diseases : 24 (e.g. Stable angina, PCOS, Sinusitis)
+  - Rare Diseases     : 29 (e.g. Myocardial infarction, Cauda equina, Stroke)
+
+False-Positive Risk Distributions:
+  - Low FP Risk     : 32
+  - Medium FP Risk  : 24
+  - High FP Risk    : 8 (e.g. Myocardial infarction, Cauda equina, Ectopic pregnancy)
+
+2. DEMOGRAPHIC & RISK DISTRIBUTION MODELING
+---------------------------------------------
+Epidemiology profiles model medically plausible distributions instead of true statistics:
+  - Sex Spreads: Hard 1.0/0.0 limits for PCOS/Ovarian Cyst (female) and BPH/Testicular torsion (male).
+                 65%/35% male bias for Cardiac (MI, Angina) and 75%/25% female bias for Hypothyroidism/RA.
+  - Age Spreads: Geriatric bias for Osteoarthritis, BPH, Acute glaucoma (80% elderly).
+                 Pediatric bias for Common cold, Otitis media, Tonsillitis (60% child).
+  - Risk Factors: High correlation bounds, e.g., Smoking/HTN for MI (80%+ risk prevalence).
+
+[CONCLUSION] The epidemiological layer represents a heuristically realistic, calibrated database that serves as clinical ranking guidance without overclaiming absolute statistical precision.

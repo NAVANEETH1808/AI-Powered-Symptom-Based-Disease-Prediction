@@ -1,0 +1,67 @@
+Total rows: 27875
+Total columns: 62
+Columns: S_No, Main_Body_Part, Organ, Symptom, Exact_Location, Duration, Pain_Severity, Pain_Score, Frequency, Acute_Chronic, Time_Pattern, Red_Flag, Possible_Disease, Disease_Probability, ICD10_Code, Specialist, Emergency_Level, Age_Group, Is_Male, Is_Female, Associated_Symptoms, Confidence_Hint, Patient_History, Smoking_Status, Alcohol_Consumption, Family_History, Blood_Pressure, Heart_Rate, Oxygen_Saturation, Body_Temperature, Respiratory_Rate, Lab_Test_Recommended, ECG_Required, CT_Scan_Required, MRI_Required, Pregnancy_Status, Seasonal_Risk, Geographic_Risk, Symptom_Combination, Disease_Progression, Emergency_Triage_Action, Hospitalization_Needed, Ambulance_Required, NLP_Synonyms, Follow_Up_Advice, Treatment_Suggestion, Doctor_Validation_Status, Dataset_Source_Type, Clinical_Confidence_Score, Patient_Age, Chronic_Conditions, Lifestyle_Profile, Current_Medications, Insurance_Type, Environmental_Risk, ICU_Risk, AI_Reasoning_Summary, Gender, Region_Type, Patient_Natural_Input, Possible_Disease_Normalized, Symptom_Normalized
+
+Missing values per column:
+S_No                               0
+Main_Body_Part                     0
+Organ                              0
+Symptom                            0
+Exact_Location                     0
+Duration                           0
+Pain_Severity                      0
+Pain_Score                         0
+Frequency                          0
+Acute_Chronic                      0
+Time_Pattern                       0
+Red_Flag                           0
+Possible_Disease                   0
+Disease_Probability                0
+ICD10_Code                         0
+Specialist                         0
+Emergency_Level                    0
+Age_Group                          0
+Is_Male                            0
+Is_Female                          0
+Associated_Symptoms             1375
+Confidence_Hint                    0
+Patient_History                17250
+Smoking_Status                     0
+Alcohol_Consumption             8745
+Family_History                  8894
+Blood_Pressure                     0
+Heart_Rate                         0
+Oxygen_Saturation                  0
+Body_Temperature                   0
+Respiratory_Rate                   0
+Lab_Test_Recommended           17250
+ECG_Required                   27750
+CT_Scan_Required               20375
+MRI_Required                   27875
+Pregnancy_Status               27875
+Seasonal_Risk                  27875
+Geographic_Risk                27875
+Symptom_Combination                0
+Disease_Progression                0
+Emergency_Triage_Action            0
+Hospitalization_Needed             0
+Ambulance_Required                 0
+NLP_Synonyms                       0
+Follow_Up_Advice                   0
+Treatment_Suggestion               0
+Doctor_Validation_Status           0
+Dataset_Source_Type                0
+Clinical_Confidence_Score          0
+Patient_Age                        0
+Chronic_Conditions              4147
+Lifestyle_Profile                  0
+Current_Medications             9847
+Insurance_Type                     0
+Environmental_Risk                 0
+ICU_Risk                           0
+AI_Reasoning_Summary               0
+Gender                             0
+Region_Type                        0
+Patient_Natural_Input              0
+Possible_Disease_Normalized        0
+Symptom_Normalized                 0

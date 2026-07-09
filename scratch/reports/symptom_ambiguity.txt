@@ -1,0 +1,11 @@
+Ambiguous symptoms (count >1 disease): 9
+Symptom_Normalized
+abdominal pain    6
+back pain         8
+blurred vision    6
+chest pain        7
+headache          3
+itching           7
+knee pain         9
+rash              9
+runny nose        4

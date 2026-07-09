@@ -1,0 +1,33 @@
+================================================================================
+PHASE 6A: CHRONICITY AND DURATION PATTERN BREAKDOWN
+================================================================================
+
+Typical Duration Patterns:
+------------------------------
+  Acute: 41
+  Chronic: 12
+  Episodic: 5
+  Progressive: 6
+  Recurrent: 0
+
+Typical Frequency Patterns:
+------------------------------
+  Constant: 43
+  Intermittent: 15
+  Occasional: 0
+  Rare: 0
+  Recurrent: 6
+
+Diseases Grouped by Duration Pattern:
+----------------------------------------
+Duration: ACUTE (41 diseases)
+  - Myocardial infarction, Unstable angina, Pulmonary embolism, Costochondritis, Common cold, Sinusitis, Allergic reaction, Subarachnoid hemorrhage, Meningococcemia, Acute appendicitis, Appendicitis (early), Ruptured appendix, Gastritis, Intestinal obstruction, Diverticulitis, Contact dermatitis, Scabies, Urticaria, Stevens-Johnson syndrome, Viral exanthem, Drug reaction, Septic arthritis, Meniscus tear, ACL tear, Bursitis, Sciatica, Vertebral fracture, Cauda equina syndrome, Epidural abscess, Muscle strain, Ectopic pregnancy, Ovarian cyst, Pelvic inflammatory disease, Urinary tract infection, Kidney stones, Testicular torsion, Otitis media, Tonsillitis, Acute glaucoma, Retinal detachment, Optic neuritis
+
+Duration: CHRONIC (12 diseases)
+  - Allergic rhinitis, Chronic sinusitis, Eczema, Psoriasis, Dry skin, Rheumatoid arthritis, Lumbar disc bulge, Postural strain, PCOS, Endometriosis, Uterine fibroids, Diabetes mellitus
+
+Duration: EPISODIC (5 diseases)
+  - Stable angina, Migraine without aura, Migraine with aura, Tension headache, Polymorphic light eruption
+
+Duration: PROGRESSIVE (6 diseases)
+  - Cholestasis, Osteoarthritis, Ankylosing spondylitis, Benign prostatic hyperplasia, Hypothyroidism, Hyperthyroidism

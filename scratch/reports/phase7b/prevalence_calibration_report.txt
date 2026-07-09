@@ -1,0 +1,26 @@
+================================================================================
+PHASE 7B CLINICAL REPORT: PREVALENCE CALIBRATION & OVERRIDE ANALYSIS
+================================================================================
+
+1. PREVALENCE SCORING SYSTEM
+------------------------------
+Prevalence influences ranking modestly under weak evidence (Condition 1 & 4):
+  - Common Diseases   : +4.0 points boost (modest preference)
+  - Moderate Diseases : +1.0 points boost
+  - Rare Diseases     : -3.0 points suppression ( rarity penalty )
+This prevents rare conditions from dominating the differential list on isolated symptoms.
+
+2. EMERGENCY OVERRIDE & BYPASS AUDIT
+-----------------------------------
+Critical red-flag indicators automatically bypass rare-prevalence penalties (Condition 5):
+  - High-specificity red flags include: facial drooping, coughing blood, black stool, seizure, sudden weakness, severe chest pressure, sudden vision loss.
+  - Bypass rule: If any of these are matched, the -3.0 rarity penalty is completely bypassed and emergency boosts are applied.
+
+Case 2 Audit: Stroke Emergency (Rare prevalence, High-specificity Red Flags)
+  - Query           : 'headache. sudden facial drooping and slurred speech, very sudden unilateral weakness in my arm'
+  - Top Suggestion  : 'Subarachnoid hemorrhage'
+  - Conf. / Band    : 43.4% (Moderate Confidence)
+  - Rarity Suppress : Bypassed (Prevalence info: Prevalence: RARE (commonality weight: 0.08) [Prevalence boost: +0.0])
+  - Emergency Triage: True (Cardiologist/Neurologist routed: Neurosurgeon)
+
+[VERIFIED] Prevalence successfully influences weak evidence while critical red-flag emergencies maintain absolute, non-suppressed routing authority.

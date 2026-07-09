@@ -1,0 +1,25 @@
+================================================================================
+PHASE 7B CLINICAL REPORT: DIFFERENTIAL DIAGNOSIS REALISM & DIVERSITY
+================================================================================
+
+1. CLINICAL FAMILY DIVERSITY STRATEGY
+-----------------------------------
+To avoid flooding differentials with closely related sub-types (e.g. STEMI vs NSTEMI vs Unstable Angina) (Condition 7):
+  - The engine enforces clinical family diversity when constructing the top-3 list.
+  - Rule: If a disease candidate belongs to a family already represented in the top-k list, it is skipped unless:
+    a) Its score is extremely close (within 85%) of the top candidate.
+    b) There are not enough candidates from other families.
+  - This ensures medically realistic clinical mimics (e.g., GERD + Angina + Gastritis) are properly represented.
+
+2. SANDBOX DIVERSE CASE AUDIT
+------------------------------
+Case 5 Audit: Chest Pain Differential Diversity (Cardiovascular vs GI)
+  - Query               : 'chest pain. crushing chest pain radiating to left shoulder and heartburn sensation after a heavy meal'
+  - Top 3 Suggestions:
+    1. Gastritis (Low Confidence | 26.8%) - Family: Other
+    2. Stable angina (Moderate Confidence | 35.2%) - Family: Other
+    3. Unstable angina (Low Confidence | 34.4%) - Family: Other
+  - Recommended Doctor  : General Physician
+  - Triage Emergency    : False
+
+[VERIFIED] Same-family disease flooding successfully blocked. The differential is clinically realistic and diverse.

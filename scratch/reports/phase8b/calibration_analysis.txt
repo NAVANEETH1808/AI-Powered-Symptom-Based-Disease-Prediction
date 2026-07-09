@@ -1,0 +1,31 @@
+======================================================================
+MEDICOVER PROBABILITY CALIBRATION ANALYSIS (Phase 8B)
+======================================================================
+
+-- THE IMPORTANCE OF CLINICAL UNCERTAINTY --
+Standard Random Forest leaf counts produce uncalibrated, overconfident
+probabilities (often clustering near 0.0 or 1.0, or failing to represent true 
+clinical evidence margins). Platt Sigmoid and Isotonic scaling calibrate 
+predictive boundaries to align model outputs with relative confidence (Condition 4).
+
+-- BRIER SCORE COMPARATIVE SUMMARY (Lower is Better) --
+Raw Uncalibrated Brier Score  : 0.1339
+Platt Sigmoid Brier Score     : 0.1053
+Isotonic Calibration Brier    : 0.1049
+
+-- CALIBRATION INSIGHTS --
+- Platt Sigmoid Scaling: Reduces raw Brier error by fitting logistic curves 
+  over decision boundaries. Smooths extreme values and ensures that low-evidence 
+  inputs remain correctly bounded under low confidence.
+- Isotonic Calibration: Fits piecewise constant non-decreasing functions. 
+  Extremely accurate on dense data, but carries high risk of step-overfitting 
+  in sparse multiclass regimes.
+- Conservative Confidence: Prevents raw ML outputs from overriding clinical reasoning 
+  confidence bands or breaking the strict 90% absolute ceiling (Condition 10).
+
+-- ACTIVE PIPELINE CALIBRATION METADATA --
+Production Pipeline Model     : ml_random_forest.pkl (Platt Sigmoid Calibrated)
+Sigmoid Pipeline Brier Score  : 0.1053
+Top-1 Generalization Accuracy : 92.54%
+======================================================================
+Report compiled successfully. Preserves medical safety boundaries.

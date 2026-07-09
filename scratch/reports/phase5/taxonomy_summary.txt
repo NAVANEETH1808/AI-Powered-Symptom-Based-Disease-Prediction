@@ -1,0 +1,67 @@
+================================================================================
+MEDICOVER CLINICAL TAXONOMY SUMMARY REPORT
+================================================================================
+Report Version: 2.0.0
+Date: 2026-05-29
+Clinical Status: Production Ready, Expanded (Phase 5B Complete)
+
+--------------------------------------------------------------------------------
+1. CORE METRICS
+--------------------------------------------------------------------------------
+- Total Standardized Symptoms : 120
+- Total Standardized Body Systems : 12
+- Emergency Triage Indicators : 24 (20.0% of total symptoms)
+- Mapped Synonym Phrases       : 553 (Average 4.6 synonyms per symptom)
+
+--------------------------------------------------------------------------------
+2. BODY SYSTEM BREAKDOWN
+--------------------------------------------------------------------------------
+Below is the count of standardized symptoms defined within each physiological body system:
+
+- neurological           : 14 symptoms
+- gastrointestinal       : 13 symptoms
+- respiratory            : 12 symptoms
+- cardiac                : 10 symptoms
+- dermatological         : 10 symptoms
+- orthopedic             : 10 symptoms
+- gynecology             : 10 symptoms
+- urology                : 10 symptoms
+- general (constitutional) : 10 symptoms
+- ent                    : 8 symptoms
+- ophthalmology          : 7 symptoms
+- endocrine              : 6 symptoms
+
+--------------------------------------------------------------------------------
+3. EMERGENCY SYMPTOM COVERAGE
+--------------------------------------------------------------------------------
+The following 24 symptoms are configured as high-risk emergency markers that trigger
+immediate escalation:
+
+1. chest pain (cardiac)
+2. palpitations (cardiac)
+3. chest pressure (cardiac)
+4. shortness of breath (respiratory)
+5. wheezing (respiratory)
+6. coughing blood (respiratory)
+7. chest tightness (respiratory)
+8. stridor (respiratory)
+9. rapid breathing (respiratory)
+10. numbness (neurological)
+11. facial drooping (neurological)
+12. slurred speech (neurological)
+13. seizures (neurological)
+14. fainting (neurological)
+15. neck stiffness (neurological)
+16. confusion (neurological)
+17. sudden weakness (neurological)
+18. black stool (gastrointestinal)
+19. blood in stool (gastrointestinal)
+20. blood in urine (urology)
+21. inability to urinate (urology)
+22. testicular pain (urology)
+23. loss of vision (ophthalmology)
+24. severe dehydration (general)
+
+================================================================================
+END OF REPORT
+================================================================================

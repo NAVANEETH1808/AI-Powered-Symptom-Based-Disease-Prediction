@@ -1,0 +1,539 @@
+================================================================================
+PHASE 6A: EVIDENCE-ALIGNED RISK FACTOR MAPPING REPORT
+Total Unique Risk Factors Mapped: 178
+
+Risk Factor Frequency and Mapped Diseases:
+--------------------------------------------------
+Risk Factor: 'family history' (15 diseases)
+  Mapped to: Myocardial infarction, Allergic reaction, Migraine without aura, Migraine with aura, Acute appendicitis, Psoriasis, Polymorphic light eruption, Ankylosing spondylitis, Endometriosis, Uterine fibroids, Kidney stones, Benign prostatic hyperplasia, Diabetes mellitus, Hyperthyroidism, Retinal detachment
+
+Risk Factor: 'smoking' (10 diseases)
+  Mapped to: Myocardial infarction, Stable angina, Unstable angina, Pulmonary embolism, Sinusitis, Subarachnoid hemorrhage, Diverticulitis, Psoriasis, Rheumatoid arthritis, Lumbar disc bulge
+
+Risk Factor: 'obesity' (10 diseases)
+  Mapped to: Diverticulitis, Psoriasis, Osteoarthritis, Sciatica, Lumbar disc bulge, PCOS, Uterine fibroids, Kidney stones, Benign prostatic hyperplasia, Diabetes mellitus
+
+Risk Factor: 'diabetes mellitus' (7 diseases)
+  Mapped to: Myocardial infarction, Stable angina, Unstable angina, Septic arthritis, Sciatica, Epidural abscess, Benign prostatic hyperplasia
+
+Risk Factor: 'aging' (5 diseases)
+  Mapped to: Diverticulitis, Dry skin, Osteoarthritis, Lumbar disc bulge, Benign prostatic hyperplasia
+
+Risk Factor: 'female gender' (5 diseases)
+  Mapped to: Polymorphic light eruption, Rheumatoid arthritis, Hypothyroidism, Hyperthyroidism, Optic neuritis
+
+Risk Factor: 'hypertension' (4 diseases)
+  Mapped to: Myocardial infarction, Stable angina, Unstable angina, Subarachnoid hemorrhage
+
+Risk Factor: 'stress' (4 diseases)
+  Mapped to: Migraine without aura, Migraine with aura, Tension headache, Psoriasis
+
+Risk Factor: 'weakened immune system' (3 diseases)
+  Mapped to: Common cold, Stevens-Johnson syndrome, Urinary tract infection
+
+Risk Factor: 'poor posture' (3 diseases)
+  Mapped to: Tension headache, Lumbar disc bulge, Muscle strain
+
+Risk Factor: 'low fiber diet' (3 diseases)
+  Mapped to: Acute appendicitis, Appendicitis (early), Diverticulitis
+
+Risk Factor: 'older age' (3 diseases)
+  Mapped to: Drug reaction, Diabetes mellitus, Acute glaucoma
+
+Risk Factor: 'hyperlipidemia' (2 diseases)
+  Mapped to: Myocardial infarction, Stable angina
+
+Risk Factor: 'nasal polyps' (2 diseases)
+  Mapped to: Sinusitis, Chronic sinusitis
+
+Risk Factor: 'asthma' (2 diseases)
+  Mapped to: Chronic sinusitis, Eczema
+
+Risk Factor: 'food allergies' (2 diseases)
+  Mapped to: Allergic reaction, Urticaria
+
+Risk Factor: 'pregnancy' (2 diseases)
+  Mapped to: Cholestasis, Ovarian cyst
+
+Risk Factor: 'harsh soaps' (2 diseases)
+  Mapped to: Eczema, Dry skin
+
+Risk Factor: 'intravenous drug use' (2 diseases)
+  Mapped to: Septic arthritis, Epidural abscess
+
+Risk Factor: 'heavy lifting' (2 diseases)
+  Mapped to: Sciatica, Muscle strain
+
+Risk Factor: 'young adulthood' (2 diseases)
+  Mapped to: Ankylosing spondylitis, Optic neuritis
+
+Risk Factor: 'autoimmunity' (2 diseases)
+  Mapped to: Hypothyroidism, Optic neuritis
+
+Risk Factor: 'young age' (2 diseases)
+  Mapped to: Otitis media, Tonsillitis
+
+Risk Factor: 'coronary artery disease' (1 diseases)
+  Mapped to: Unstable angina
+
+Risk Factor: 'recent surgery' (1 diseases)
+  Mapped to: Pulmonary embolism
+
+Risk Factor: 'prolonged immobility' (1 diseases)
+  Mapped to: Pulmonary embolism
+
+Risk Factor: 'cancer' (1 diseases)
+  Mapped to: Pulmonary embolism
+
+Risk Factor: 'deep vein thrombosis' (1 diseases)
+  Mapped to: Pulmonary embolism
+
+Risk Factor: 'physical strain' (1 diseases)
+  Mapped to: Costochondritis
+
+Risk Factor: 'coughing fits' (1 diseases)
+  Mapped to: Costochondritis
+
+Risk Factor: 'minor trauma' (1 diseases)
+  Mapped to: Costochondritis
+
+Risk Factor: 'close contact with infected' (1 diseases)
+  Mapped to: Common cold
+
+Risk Factor: 'cold weather' (1 diseases)
+  Mapped to: Common cold
+
+Risk Factor: 'family history of allergies' (1 diseases)
+  Mapped to: Allergic rhinitis
+
+Risk Factor: 'exposure to pollen' (1 diseases)
+  Mapped to: Allergic rhinitis
+
+Risk Factor: 'dust mites' (1 diseases)
+  Mapped to: Allergic rhinitis
+
+Risk Factor: 'pet dander' (1 diseases)
+  Mapped to: Allergic rhinitis
+
+Risk Factor: 'recent common cold' (1 diseases)
+  Mapped to: Sinusitis
+
+Risk Factor: 'deviated septum' (1 diseases)
+  Mapped to: Sinusitis
+
+Risk Factor: 'chronic allergies' (1 diseases)
+  Mapped to: Chronic sinusitis
+
+Risk Factor: 'recurrent viral infections' (1 diseases)
+  Mapped to: Chronic sinusitis
+
+Risk Factor: 'insect stings' (1 diseases)
+  Mapped to: Allergic reaction
+
+Risk Factor: 'medication allergies' (1 diseases)
+  Mapped to: Allergic reaction
+
+Risk Factor: 'sleep deprivation' (1 diseases)
+  Mapped to: Migraine without aura
+
+Risk Factor: 'caffeine withdrawal' (1 diseases)
+  Mapped to: Migraine without aura
+
+Risk Factor: 'estrogen fluctuations' (1 diseases)
+  Mapped to: Migraine with aura
+
+Risk Factor: 'sleep pattern changes' (1 diseases)
+  Mapped to: Migraine with aura
+
+Risk Factor: 'eyestrain' (1 diseases)
+  Mapped to: Tension headache
+
+Risk Factor: 'jaw clenching' (1 diseases)
+  Mapped to: Tension headache
+
+Risk Factor: 'brain aneurysm' (1 diseases)
+  Mapped to: Subarachnoid hemorrhage
+
+Risk Factor: 'excessive alcohol use' (1 diseases)
+  Mapped to: Subarachnoid hemorrhage
+
+Risk Factor: 'cocaine use' (1 diseases)
+  Mapped to: Subarachnoid hemorrhage
+
+Risk Factor: 'crowded living conditions' (1 diseases)
+  Mapped to: Meningococcemia
+
+Risk Factor: 'complement deficiency' (1 diseases)
+  Mapped to: Meningococcemia
+
+Risk Factor: 'asplenia' (1 diseases)
+  Mapped to: Meningococcemia
+
+Risk Factor: 'travel to endemic zones' (1 diseases)
+  Mapped to: Meningococcemia
+
+Risk Factor: 'cystic fibrosis' (1 diseases)
+  Mapped to: Acute appendicitis
+
+Risk Factor: 'fecalith obstruction' (1 diseases)
+  Mapped to: Appendicitis (early)
+
+Risk Factor: 'delayed treatment of appendicitis' (1 diseases)
+  Mapped to: Ruptured appendix
+
+Risk Factor: 'extreme age (very young or elderly)' (1 diseases)
+  Mapped to: Ruptured appendix
+
+Risk Factor: 'nsaid overuse' (1 diseases)
+  Mapped to: Gastritis
+
+Risk Factor: 'h pylori infection' (1 diseases)
+  Mapped to: Gastritis
+
+Risk Factor: 'heavy alcohol use' (1 diseases)
+  Mapped to: Gastritis
+
+Risk Factor: 'extreme stress' (1 diseases)
+  Mapped to: Gastritis
+
+Risk Factor: 'previous abdominal surgery' (1 diseases)
+  Mapped to: Intestinal obstruction
+
+Risk Factor: 'crohn's disease' (1 diseases)
+  Mapped to: Intestinal obstruction
+
+Risk Factor: 'colon cancer' (1 diseases)
+  Mapped to: Intestinal obstruction
+
+Risk Factor: 'hernias' (1 diseases)
+  Mapped to: Intestinal obstruction
+
+Risk Factor: 'lack of exercise' (1 diseases)
+  Mapped to: Diverticulitis
+
+Risk Factor: 'gallstones' (1 diseases)
+  Mapped to: Cholestasis
+
+Risk Factor: 'liver tumors' (1 diseases)
+  Mapped to: Cholestasis
+
+Risk Factor: 'medication side effects' (1 diseases)
+  Mapped to: Cholestasis
+
+Risk Factor: 'occupational chemical exposure' (1 diseases)
+  Mapped to: Contact dermatitis
+
+Risk Factor: 'cosmetics' (1 diseases)
+  Mapped to: Contact dermatitis
+
+Risk Factor: 'poison ivy' (1 diseases)
+  Mapped to: Contact dermatitis
+
+Risk Factor: 'nickel jewelry' (1 diseases)
+  Mapped to: Contact dermatitis
+
+Risk Factor: 'family history of atopy' (1 diseases)
+  Mapped to: Eczema
+
+Risk Factor: 'allergic rhinitis' (1 diseases)
+  Mapped to: Eczema
+
+Risk Factor: 'strep infections' (1 diseases)
+  Mapped to: Psoriasis
+
+Risk Factor: 'crowded conditions' (1 diseases)
+  Mapped to: Scabies
+
+Risk Factor: 'nursing homes' (1 diseases)
+  Mapped to: Scabies
+
+Risk Factor: 'prisons' (1 diseases)
+  Mapped to: Scabies
+
+Risk Factor: 'direct skin contact' (1 diseases)
+  Mapped to: Scabies
+
+Risk Factor: 'insect bites' (1 diseases)
+  Mapped to: Urticaria
+
+Risk Factor: 'medications' (1 diseases)
+  Mapped to: Urticaria
+
+Risk Factor: 'extreme cold or heat' (1 diseases)
+  Mapped to: Urticaria
+
+Risk Factor: 'low humidity' (1 diseases)
+  Mapped to: Dry skin
+
+Risk Factor: 'frequent bathing' (1 diseases)
+  Mapped to: Dry skin
+
+Risk Factor: 'certain medications (sulfonamides, anticonvulsants)' (1 diseases)
+  Mapped to: Stevens-Johnson syndrome
+
+Risk Factor: 'mycoplasma infection' (1 diseases)
+  Mapped to: Stevens-Johnson syndrome
+
+Risk Factor: 'first spring sun exposure' (1 diseases)
+  Mapped to: Polymorphic light eruption
+
+Risk Factor: 'fair skin' (1 diseases)
+  Mapped to: Polymorphic light eruption
+
+Risk Factor: 'viral exposures' (1 diseases)
+  Mapped to: Viral exanthem
+
+Risk Factor: 'incomplete vaccinations' (1 diseases)
+  Mapped to: Viral exanthem
+
+Risk Factor: 'close contact settings' (1 diseases)
+  Mapped to: Viral exanthem
+
+Risk Factor: 'newly introduced medications' (1 diseases)
+  Mapped to: Drug reaction
+
+Risk Factor: 'history of drug allergies' (1 diseases)
+  Mapped to: Drug reaction
+
+Risk Factor: 'joint injury history' (1 diseases)
+  Mapped to: Osteoarthritis
+
+Risk Factor: 'repetitive strain' (1 diseases)
+  Mapped to: Osteoarthritis
+
+Risk Factor: 'family history of autoimmunity' (1 diseases)
+  Mapped to: Rheumatoid arthritis
+
+Risk Factor: 'middle age' (1 diseases)
+  Mapped to: Rheumatoid arthritis
+
+Risk Factor: 'joint surgery history' (1 diseases)
+  Mapped to: Septic arthritis
+
+Risk Factor: 'rheumatoid arthritis' (1 diseases)
+  Mapped to: Septic arthritis
+
+Risk Factor: 'sports twists' (1 diseases)
+  Mapped to: Meniscus tear
+
+Risk Factor: 'squatting' (1 diseases)
+  Mapped to: Meniscus tear
+
+Risk Factor: 'degenerative knees in older age' (1 diseases)
+  Mapped to: Meniscus tear
+
+Risk Factor: 'pivoting sports' (1 diseases)
+  Mapped to: ACL tear
+
+Risk Factor: 'sudden deceleration' (1 diseases)
+  Mapped to: ACL tear
+
+Risk Factor: 'female soccer/basketball players' (1 diseases)
+  Mapped to: ACL tear
+
+Risk Factor: 'prolonged kneeling' (1 diseases)
+  Mapped to: Bursitis
+
+Risk Factor: 'repetitive knee bending' (1 diseases)
+  Mapped to: Bursitis
+
+Risk Factor: 'direct blow to knee' (1 diseases)
+  Mapped to: Bursitis
+
+Risk Factor: 'sedentary lifestyle' (1 diseases)
+  Mapped to: Sciatica
+
+Risk Factor: 'lumbar disc herniation' (1 diseases)
+  Mapped to: Sciatica
+
+Risk Factor: 'heavy manual labor' (1 diseases)
+  Mapped to: Lumbar disc bulge
+
+Risk Factor: 'osteoporosis' (1 diseases)
+  Mapped to: Vertebral fracture
+
+Risk Factor: 'severe trauma' (1 diseases)
+  Mapped to: Vertebral fracture
+
+Risk Factor: 'long-term corticosteroid use' (1 diseases)
+  Mapped to: Vertebral fracture
+
+Risk Factor: 'elderly age' (1 diseases)
+  Mapped to: Vertebral fracture
+
+Risk Factor: 'hla-b27 genetic marker' (1 diseases)
+  Mapped to: Ankylosing spondylitis
+
+Risk Factor: 'male gender' (1 diseases)
+  Mapped to: Ankylosing spondylitis
+
+Risk Factor: 'severe lumbar disc herniation' (1 diseases)
+  Mapped to: Cauda equina syndrome
+
+Risk Factor: 'spinal stenosis' (1 diseases)
+  Mapped to: Cauda equina syndrome
+
+Risk Factor: 'spinal tumors' (1 diseases)
+  Mapped to: Cauda equina syndrome
+
+Risk Factor: 'trauma' (1 diseases)
+  Mapped to: Cauda equina syndrome
+
+Risk Factor: 'chronic kidney disease' (1 diseases)
+  Mapped to: Epidural abscess
+
+Risk Factor: 'recent spinal surgery' (1 diseases)
+  Mapped to: Epidural abscess
+
+Risk Factor: 'sudden twisting' (1 diseases)
+  Mapped to: Muscle strain
+
+Risk Factor: 'lack of core fitness' (1 diseases)
+  Mapped to: Muscle strain
+
+Risk Factor: 'desk jobs' (1 diseases)
+  Mapped to: Postural strain
+
+Risk Factor: 'sedentary habits' (1 diseases)
+  Mapped to: Postural strain
+
+Risk Factor: 'poor ergonomics' (1 diseases)
+  Mapped to: Postural strain
+
+Risk Factor: 'chronic stress' (1 diseases)
+  Mapped to: Postural strain
+
+Risk Factor: 'insulin resistance' (1 diseases)
+  Mapped to: PCOS
+
+Risk Factor: 'family history of pcos' (1 diseases)
+  Mapped to: PCOS
+
+Risk Factor: 'type 2 diabetes' (1 diseases)
+  Mapped to: PCOS
+
+Risk Factor: 'early menarche' (1 diseases)
+  Mapped to: Endometriosis
+
+Risk Factor: 'short menstrual cycles' (1 diseases)
+  Mapped to: Endometriosis
+
+Risk Factor: 'never giving birth' (1 diseases)
+  Mapped to: Endometriosis
+
+Risk Factor: 'previous ectopic pregnancy' (1 diseases)
+  Mapped to: Ectopic pregnancy
+
+Risk Factor: 'history of pelvic inflammatory disease' (1 diseases)
+  Mapped to: Ectopic pregnancy
+
+Risk Factor: 'tubal surgery' (1 diseases)
+  Mapped to: Ectopic pregnancy
+
+Risk Factor: ' smoking' (1 diseases)
+  Mapped to: Ectopic pregnancy
+
+Risk Factor: 'hormonal fluctuations' (1 diseases)
+  Mapped to: Ovarian cyst
+
+Risk Factor: 'endometriosis' (1 diseases)
+  Mapped to: Ovarian cyst
+
+Risk Factor: 'severe pelvic infections' (1 diseases)
+  Mapped to: Ovarian cyst
+
+Risk Factor: 'african ancestry' (1 diseases)
+  Mapped to: Uterine fibroids
+
+Risk Factor: 'nulliparity' (1 diseases)
+  Mapped to: Uterine fibroids
+
+Risk Factor: 'multiple sexual partners' (1 diseases)
+  Mapped to: Pelvic inflammatory disease
+
+Risk Factor: 'history of sexually transmitted infections' (1 diseases)
+  Mapped to: Pelvic inflammatory disease
+
+Risk Factor: 'recent iud insertion' (1 diseases)
+  Mapped to: Pelvic inflammatory disease
+
+Risk Factor: 'female anatomy' (1 diseases)
+  Mapped to: Urinary tract infection
+
+Risk Factor: 'sexual activity' (1 diseases)
+  Mapped to: Urinary tract infection
+
+Risk Factor: 'urinary catheters' (1 diseases)
+  Mapped to: Urinary tract infection
+
+Risk Factor: 'dehydration' (1 diseases)
+  Mapped to: Kidney stones
+
+Risk Factor: 'diet high in protein/sodium' (1 diseases)
+  Mapped to: Kidney stones
+
+Risk Factor: 'hyperparathyroidism' (1 diseases)
+  Mapped to: Kidney stones
+
+Risk Factor: 'bell clapper deformity' (1 diseases)
+  Mapped to: Testicular torsion
+
+Risk Factor: 'trauma during sleep' (1 diseases)
+  Mapped to: Testicular torsion
+
+Risk Factor: 'cold temperatures' (1 diseases)
+  Mapped to: Testicular torsion
+
+Risk Factor: 'lack of physical activity' (1 diseases)
+  Mapped to: Diabetes mellitus
+
+Risk Factor: 'gestational history' (1 diseases)
+  Mapped to: Diabetes mellitus
+
+Risk Factor: 'middle/older age' (1 diseases)
+  Mapped to: Hypothyroidism
+
+Risk Factor: 'family history of thyroid disorders' (1 diseases)
+  Mapped to: Hypothyroidism
+
+Risk Factor: 'graves' disease' (1 diseases)
+  Mapped to: Hyperthyroidism
+
+Risk Factor: 'recent pregnancy' (1 diseases)
+  Mapped to: Hyperthyroidism
+
+Risk Factor: 'bottle feeding lying down' (1 diseases)
+  Mapped to: Otitis media
+
+Risk Factor: 'exposure to secondhand smoke' (1 diseases)
+  Mapped to: Otitis media
+
+Risk Factor: 'daycare attendance' (1 diseases)
+  Mapped to: Otitis media
+
+Risk Factor: 'school settings' (1 diseases)
+  Mapped to: Tonsillitis
+
+Risk Factor: 'viral/bacterial exposure' (1 diseases)
+  Mapped to: Tonsillitis
+
+Risk Factor: 'hyperopia' (1 diseases)
+  Mapped to: Acute glaucoma
+
+Risk Factor: 'family history of glaucoma' (1 diseases)
+  Mapped to: Acute glaucoma
+
+Risk Factor: 'asian ancestry' (1 diseases)
+  Mapped to: Acute glaucoma
+
+Risk Factor: 'severe myopia' (1 diseases)
+  Mapped to: Retinal detachment
+
+Risk Factor: 'previous cataract surgery' (1 diseases)
+  Mapped to: Retinal detachment
+
+Risk Factor: 'eye trauma' (1 diseases)
+  Mapped to: Retinal detachment
+
+Risk Factor: 'multiple sclerosis risk' (1 diseases)
+  Mapped to: Optic neuritis

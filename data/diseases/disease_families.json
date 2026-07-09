@@ -1,0 +1,272 @@
+{
+  "_meta": {
+    "version": "2.0.0",
+    "description": "MEDICOVER Disease Family Groupings — organizes diseases by clinical family for routing, deduplication, and top-K diversity",
+    "total_families": 13,
+    "total_diseases": 82,
+    "status": "production_expansion",
+    "last_updated": "2026-05-29"
+  },
+  "families": {
+    "cardiac": {
+      "display_name": "Cardiac & Cardiovascular",
+      "primary_specialist": "Cardiologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["chest pain", "palpitations", "shortness of breath", "sweating", "chest pressure", "cold sweats"],
+      "diseases": [
+        "Myocardial infarction",
+        "Stable angina",
+        "Unstable angina",
+        "Pulmonary embolism",
+        "Costochondritis"
+      ]
+    },
+    "respiratory": {
+      "display_name": "Respiratory & Pulmonary",
+      "primary_specialist": "Pulmonologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["shortness of breath", "cough", "wheezing", "coughing blood", "chest tightness", "stridor"],
+      "diseases": [
+        "Common cold",
+        "Allergic rhinitis",
+        "Sinusitis",
+        "Chronic sinusitis",
+        "Allergic reaction"
+      ]
+    },
+    "neurological": {
+      "display_name": "Neurological & Brain",
+      "primary_specialist": "Neurologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["headache", "dizziness", "numbness", "facial drooping", "slurred speech", "seizures", "fainting", "neck stiffness", "confusion", "sudden weakness"],
+      "diseases": [
+        "Migraine without aura",
+        "Migraine with aura",
+        "Tension headache",
+        "Subarachnoid hemorrhage",
+        "Meningococcemia"
+      ]
+    },
+    "gastrointestinal": {
+      "display_name": "Gastrointestinal & Digestive",
+      "primary_specialist": "Gastroenterologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["abdominal pain", "nausea", "vomiting", "diarrhea", "black stool", "blood in stool", "yellow skin or eyes", "loss of appetite"],
+      "diseases": [
+        "Acute appendicitis",
+        "Appendicitis (early)",
+        "Ruptured appendix",
+        "Gastritis",
+        "Intestinal obstruction",
+        "Diverticulitis",
+        "Cholestasis"
+      ]
+    },
+    "dermatological": {
+      "display_name": "Dermatological & Skin",
+      "primary_specialist": "Dermatologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["rash", "itching", "dry skin", "hives", "blisters", "skin peeling", "redness of skin"],
+      "diseases": [
+        "Contact dermatitis",
+        "Eczema",
+        "Psoriasis",
+        "Scabies",
+        "Urticaria",
+        "Dry skin",
+        "Stevens-Johnson syndrome",
+        "Polymorphic light eruption",
+        "Viral exanthem",
+        "Drug reaction"
+      ]
+    },
+    "orthopedic_knee": {
+      "display_name": "Orthopedic — Knee & Lower Limb",
+      "primary_specialist": "Orthopedic Specialist",
+      "emergency_potential": false,
+      "common_symptom_clusters": ["knee pain", "joint stiffness", "joint swelling", "limited range of motion"],
+      "diseases": [
+        "Osteoarthritis",
+        "Rheumatoid arthritis",
+        "Septic arthritis",
+        "Meniscus tear",
+        "ACL tear",
+        "Patellar dislocation",
+        "Patellofemoral pain",
+        "IT band syndrome",
+        "Bursitis"
+      ]
+    },
+    "orthopedic_spine": {
+      "display_name": "Orthopedic — Spine & Back",
+      "primary_specialist": "Orthopedic Specialist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["back pain", "neck pain", "numbness", "generalized weakness", "limited range of motion"],
+      "diseases": [
+        "Sciatica",
+        "Lumbar disc bulge",
+        "Vertebral fracture",
+        "Ankylosing spondylitis",
+        "Cauda equina syndrome",
+        "Epidural abscess",
+        "Muscle strain",
+        "Musculoskeletal pain",
+        "Postural strain"
+      ]
+    },
+    "gynecology": {
+      "display_name": "Gynecological & Women's Health",
+      "primary_specialist": "Gynecologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["pelvic pain", "menstrual irregularity", "heavy menstrual bleeding", "missed period", "vaginal discharge", "painful intercourse", "vaginal itching", "severe menstrual cramps"],
+      "diseases": [
+        "PCOS",
+        "Endometriosis",
+        "Ectopic pregnancy",
+        "Ovarian cyst",
+        "Uterine fibroids",
+        "Pelvic inflammatory disease",
+        "Dysmenorrhea",
+        "Menorrhagia"
+      ]
+    },
+    "urology": {
+      "display_name": "Urological & Urinary Tract",
+      "primary_specialist": "Urologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["painful urination", "frequent urination", "blood in urine", "urinary urgency", "inability to urinate", "weak urine flow", "flank pain", "testicular pain"],
+      "diseases": [
+        "Urinary tract infection",
+        "Kidney stones",
+        "Benign prostatic hyperplasia",
+        "Bladder infection",
+        "Testicular torsion"
+      ]
+    },
+    "endocrine": {
+      "display_name": "Endocrine & Metabolic",
+      "primary_specialist": "Endocrinologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["weight changes", "excessive thirst", "excessive hunger", "heat intolerance", "cold intolerance", "fatigue"],
+      "diseases": [
+        "Diabetes mellitus",
+        "Hypothyroidism",
+        "Hyperthyroidism",
+        "Adrenal insufficiency"
+      ]
+    },
+    "ent": {
+      "display_name": "Ear, Nose & Throat (ENT)",
+      "primary_specialist": "ENT Specialist",
+      "emergency_potential": false,
+      "common_symptom_clusters": ["sore throat", "ear pain", "hearing loss", "ringing in ears", "nasal discharge", "hoarse voice", "sinus pressure", "difficulty speaking"],
+      "diseases": [
+        "Otitis media",
+        "Tonsillitis",
+        "Pharyngitis",
+        "Laryngitis"
+      ]
+    },
+    "ophthalmological": {
+      "display_name": "Ophthalmological & Eye",
+      "primary_specialist": "Ophthalmologist",
+      "emergency_potential": true,
+      "common_symptom_clusters": ["blurred vision", "eye pain", "red eyes", "double vision", "sensitivity to light", "loss of vision"],
+      "diseases": [
+        "Acute glaucoma",
+        "Retinal detachment",
+        "Diabetic retinopathy",
+        "Optic neuritis",
+        "Refractive error"
+      ]
+    },
+    "functional": {
+      "display_name": "Functional & Unexplained",
+      "primary_specialist": "General Physician",
+      "emergency_potential": false,
+      "common_symptom_clusters": ["fatigue", "body aches", "sleep disturbance", "generalized weakness"],
+      "diseases": [
+        "MUS pain"
+      ]
+    }
+  },
+  "disease_to_family_index": {
+    "Myocardial infarction": "cardiac",
+    "Stable angina": "cardiac",
+    "Unstable angina": "cardiac",
+    "Pulmonary embolism": "cardiac",
+    "Costochondritis": "cardiac",
+    "Common cold": "respiratory",
+    "Allergic rhinitis": "respiratory",
+    "Sinusitis": "respiratory",
+    "Chronic sinusitis": "respiratory",
+    "Allergic reaction": "respiratory",
+    "Migraine without aura": "neurological",
+    "Migraine with aura": "neurological",
+    "Tension headache": "neurological",
+    "Subarachnoid hemorrhage": "neurological",
+    "Meningococcemia": "neurological",
+    "Acute appendicitis": "gastrointestinal",
+    "Appendicitis (early)": "gastrointestinal",
+    "Ruptured appendix": "gastrointestinal",
+    "Gastritis": "gastrointestinal",
+    "Intestinal obstruction": "gastrointestinal",
+    "Diverticulitis": "gastrointestinal",
+    "Cholestasis": "gastrointestinal",
+    "Contact dermatitis": "dermatological",
+    "Eczema": "dermatological",
+    "Psoriasis": "dermatological",
+    "Scabies": "dermatological",
+    "Urticaria": "dermatological",
+    "Dry skin": "dermatological",
+    "Stevens-Johnson syndrome": "dermatological",
+    "Polymorphic light eruption": "dermatological",
+    "Viral exanthem": "dermatological",
+    "Drug reaction": "dermatological",
+    "Osteoarthritis": "orthopedic_knee",
+    "Rheumatoid arthritis": "orthopedic_knee",
+    "Septic arthritis": "orthopedic_knee",
+    "Meniscus tear": "orthopedic_knee",
+    "ACL tear": "orthopedic_knee",
+    "Patellar dislocation": "orthopedic_knee",
+    "Patellofemoral pain": "orthopedic_knee",
+    "IT band syndrome": "orthopedic_knee",
+    "Bursitis": "orthopedic_knee",
+    "Sciatica": "orthopedic_spine",
+    "Lumbar disc bulge": "orthopedic_spine",
+    "Vertebral fracture": "orthopedic_spine",
+    "Ankylosing spondylitis": "orthopedic_spine",
+    "Cauda equina syndrome": "orthopedic_spine",
+    "Epidural abscess": "orthopedic_spine",
+    "Muscle strain": "orthopedic_spine",
+    "Musculoskeletal pain": "orthopedic_spine",
+    "Postural strain": "orthopedic_spine",
+    "Acute glaucoma": "ophthalmological",
+    "Retinal detachment": "ophthalmological",
+    "Diabetic retinopathy": "ophthalmological",
+    "Optic neuritis": "ophthalmological",
+    "Refractive error": "ophthalmological",
+    "MUS pain": "functional",
+    "PCOS": "gynecology",
+    "Endometriosis": "gynecology",
+    "Ectopic pregnancy": "gynecology",
+    "Ovarian cyst": "gynecology",
+    "Uterine fibroids": "gynecology",
+    "Pelvic inflammatory disease": "gynecology",
+    "Dysmenorrhea": "gynecology",
+    "Menorrhagia": "gynecology",
+    "Urinary tract infection": "urology",
+    "Kidney stones": "urology",
+    "Benign prostatic hyperplasia": "urology",
+    "Bladder infection": "urology",
+    "Testicular torsion": "urology",
+    "Diabetes mellitus": "endocrine",
+    "Hypothyroidism": "endocrine",
+    "Hyperthyroidism": "endocrine",
+    "Adrenal insufficiency": "endocrine",
+    "Otitis media": "ent",
+    "Tonsillitis": "ent",
+    "Pharyngitis": "ent",
+    "Laryngitis": "ent"
+  }
+}

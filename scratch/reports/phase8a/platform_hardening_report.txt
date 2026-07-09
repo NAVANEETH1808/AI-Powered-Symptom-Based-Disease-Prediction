@@ -1,0 +1,27 @@
+================================================================================
+PHASE 8A QUALITY REPORT: CENTRALIZED CONFIGURATION & PLATFORM HARDENING
+================================================================================
+
+1. CENTRAL CONFIGURATION AUDIT
+------------------------------
+All variables, feature flags, and boundaries are centralized under config/settings.py (Condition 10):
+  - Environment           : production (forced Debug=False, Condition 12)
+  - Rate Limit Limit      : 60 requests per sliding window
+  - Rate Limit Window     : 60 seconds
+  - Max Content Length    : 1,048,576 bytes (1MB)
+  - Processing Timeout    : 3.0 seconds
+  - Feature Flags:
+      - USE_HYBRID_CALIBRATION_ENGINE : True (lazy model loaded)
+      - ENABLE_OLLAMA_UPSTREAM        : False (de-coupled to prevent timeouts)
+
+2. CLINICAL CALIBRATION CENTRALIZED VALUES (Condition 10)
+--------------------------------------------------
+  - Confidence Ceiling     : 90.0% (strict absolute ceiling, Condition 6)
+  - Single-Symptom Cap     : 65.0%
+  - Rarity Penalty         : -3.0 points
+  - False-Positive Penalty : -15.0 points
+  - Chronicity Mismatch    : -12.0 points (standard) / -5.0 points (emergency, Condition 3)
+  - Emergency Boost        : 12.0 points (clinical) / 8.0 points (blended)
+  - Hybrid Blend Ratio     : 65% Clinical / 35% ML
+
+[STATUS] PASSED. Platform constants successfully removed from app.py and consolidated.

@@ -1,0 +1,76 @@
+============================================================
+FEATURE SELECTION REPORT
+============================================================
+
+Original columns : 62
+Kept features    : 27
+Target label     : Possible_Disease_Normalized
+Dropped columns  : 34
+
+── KEPT FEATURES (training inputs) ──
+   1. Main_Body_Part                  nunique=    6   missing=0.0%
+   2. Organ                           nunique=    9   missing=0.0%
+   3. Symptom_Normalized              nunique=    9   missing=0.0%
+   4. Exact_Location                  nunique=   14   missing=0.0%
+   5. Duration                        nunique=    3   missing=0.0%
+   6. Pain_Severity                   nunique=    3   missing=0.0%
+   7. Pain_Score                      nunique=   10   missing=0.0%
+   8. Frequency                       nunique=    3   missing=0.0%
+   9. Acute_Chronic                   nunique=    3   missing=0.0%
+  10. Time_Pattern                    nunique=   18   missing=0.0%
+  11. Red_Flag                        nunique=    2   missing=0.0%
+  12. Age_Group                       nunique=    3   missing=0.0%
+  13. Patient_Age                     nunique=   90   missing=0.0%
+  14. Gender                          nunique=    2   missing=0.0%
+  15. Blood_Pressure                  nunique= 3316   missing=0.0%
+  16. Heart_Rate                      nunique=   78   missing=0.0%
+  17. Oxygen_Saturation               nunique=   15   missing=0.0%
+  18. Body_Temperature                nunique=   61   missing=0.0%
+  19. Respiratory_Rate                nunique=   23   missing=0.0%
+  20. Smoking_Status                  nunique=    3   missing=0.0%
+  21. Lifestyle_Profile               nunique=    5   missing=0.0%
+  22. Environmental_Risk              nunique=    5   missing=0.0%
+  23. Associated_Symptoms             nunique=   69   missing=4.93%
+  24. Chronic_Conditions              nunique=    6   missing=14.88%
+  25. Alcohol_Consumption             nunique=    2   missing=31.37%
+  26. Family_History                  nunique=    5   missing=31.91%
+  27. Current_Medications             nunique=    5   missing=35.33%
+
+── TARGET LABEL ──
+  Possible_Disease_Normalized   nunique=57
+
+── DROPPED COLUMNS ──
+  ✗ AI_Reasoning_Summary                 reason: constant value, label leakage
+  ✗ Ambulance_Required                   reason: likely leakage
+  ✗ CT_Scan_Required                     reason: 50‑80% missing, constant value
+  ✗ Clinical_Confidence_Score            reason: label leakage
+  ✗ Confidence_Hint                      reason: label leakage
+  ✗ Dataset_Source_Type                  reason: constant value, meta/ID
+  ✗ Disease_Probability                  reason: label leakage
+  ✗ Disease_Progression                  reason: likely leakage
+  ✗ Doctor_Validation_Status             reason: constant value, meta/ID
+  ✗ ECG_Required                         reason: ≥80% missing, constant value
+  ✗ Emergency_Level                      reason: likely leakage
+  ✗ Emergency_Triage_Action              reason: likely leakage
+  ✗ Follow_Up_Advice                     reason: constant value, label leakage
+  ✗ Geographic_Risk                      reason: 100% empty, constant value
+  ✗ Hospitalization_Needed               reason: likely leakage
+  ✗ ICD10_Code                           reason: label leakage
+  ✗ ICU_Risk                             reason: likely leakage
+  ✗ Insurance_Type                       reason: not in preferred set
+  ✗ Is_Female                            reason: redundant (Gender exists)
+  ✗ Is_Male                              reason: redundant (Gender exists)
+  ✗ Lab_Test_Recommended                 reason: 50‑80% missing, constant value
+  ✗ MRI_Required                         reason: 100% empty, constant value
+  ✗ NLP_Synonyms                         reason: label leakage
+  ✗ Patient_History                      reason: 50‑80% missing, constant value
+  ✗ Patient_Natural_Input                reason: likely leakage
+  ✗ Possible_Disease                     reason: label leakage
+  ✗ Pregnancy_Status                     reason: 100% empty, constant value
+  ✗ Region_Type                          reason: not in preferred set
+  ✗ S_No                                 reason: meta/ID
+  ✗ Seasonal_Risk                        reason: 100% empty, constant value
+  ✗ Specialist                           reason: label leakage
+  ✗ Symptom                              reason: redundant (Symptom_Normalized exists)
+  ✗ Symptom_Combination                  reason: likely leakage
+  ✗ Treatment_Suggestion                 reason: constant value, label leakage

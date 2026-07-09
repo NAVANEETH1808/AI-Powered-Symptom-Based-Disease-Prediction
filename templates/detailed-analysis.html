@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Detailed Symptom Analysis - AI Healthcare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/detailed-analysis.css') }}">
+</head>
+<body>
+
+    <div class="container animate-fade-in">
+        <!-- TOP SECTION -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-hand-holding-medical"></i>
+            </div>
+            <h1>AI Healthcare Symptom Checker</h1>
+            <div class="step-indicator">Step 5 — Detailed Symptom Analysis</div>
+        </header>
+
+        <!-- MAIN SECTION -->
+        <main class="analysis-section">
+            <!-- CURRENT SELECTION SUMMARY -->
+            <div class="selection-summary glass-morphism">
+                <div class="summary-item">
+                    <span class="label">Area:</span>
+                    <span id="summary-path" class="value">Loading...</span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">Initial Symptoms:</span>
+                    <div id="summary-symptoms" class="symptom-chips"></div>
+                </div>
+            </div>
+
+            <!-- SECTION 1: PRIMARY SYMPTOM -->
+            <section class="analysis-card glass-morphism">
+                <div class="section-header">
+                    <h2>Primary Symptom</h2>
+                    <p>Select the symptom causing the most discomfort</p>
+                </div>
+                <div id="primary-symptom-grid" class="selection-grid single-select">
+                    <!-- Dynamic -->
+                </div>
+            </section>
+
+            <!-- SECTION 2 & 3: AI ASSISTED SUGGESTIONS -->
+            <section class="analysis-card glass-morphism">
+                <div class="section-header">
+                    <h2>Secondary & Related Symptoms</h2>
+                    <p>AI Suggestion: Associated symptoms you might be experiencing</p>
+                </div>
+                <div id="ai-suggestions-grid" class="selection-grid multi-select">
+                    <!-- Dynamic based on primary symptom -->
+                </div>
+            </section>
+
+            <!-- SECTION 4: CUSTOM SYMPTOMS -->
+            <section class="analysis-card glass-morphism">
+                <div class="section-header">
+                    <h2>Add More Symptoms</h2>
+                    <p>Manually add any symptoms not listed above</p>
+                </div>
+                <div class="custom-input-group">
+                    <input type="text" id="custom-symptom-input" placeholder="e.g. Fatigue, Anxiety, Dizziness...">
+                    <button id="add-custom-btn" class="btn-add"><i class="fas fa-plus"></i> Add</button>
+                </div>
+                <div id="custom-chips-container" class="symptom-chips mt-3">
+                    <!-- Added chips go here -->
+                </div>
+            </section>
+
+            <!-- SECTION 5: SEVERITY -->
+            <section class="analysis-card glass-morphism">
+                <div class="section-header">
+                    <h2>Severity Level</h2>
+                    <p>How severe is the primary symptom?</p>
+                </div>
+                <div class="severity-scale">
+                    <div class="severity-option" data-level="mild" style="--accent: #4caf50;">
+                        <span class="dot"></span> Mild
+                    </div>
+                    <div class="severity-option" data-level="moderate" style="--accent: #ff9800;">
+                        <span class="dot"></span> Moderate
+                    </div>
+                    <div class="severity-option" data-level="severe" style="--accent: #f44336;">
+                        <span class="dot"></span> Severe
+                    </div>
+                    <div class="severity-option" data-level="unbearable" style="--accent: #b71c1c;">
+                        <span class="dot"></span> Unbearable
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6, 7, 8: ATTRIBUTES -->
+            <div class="grid-columns">
+                <section class="analysis-card glass-morphism">
+                    <h3>Pain Frequency</h3>
+                    <select id="frequency" class="modern-select">
+                        <option value="">Select Frequency</option>
+                        <option>Constant</option>
+                        <option>Comes and goes</option>
+                        <option>Frequently</option>
+                        <option>Rarely</option>
+                        <option>Only during movement</option>
+                        <option>Night-time only</option>
+                        <option>Morning only</option>
+                    </select>
+                </section>
+
+                <section class="analysis-card glass-morphism">
+                    <h3>Duration</h3>
+                    <select id="duration" class="modern-select">
+                        <option value="">Select Duration</option>
+                        <option>Few hours</option>
+                        <option>1 day</option>
+                        <option>Few days</option>
+                        <option>1 week</option>
+                        <option>Few weeks</option>
+                        <option>Months</option>
+                    </select>
+                </section>
+            </div>
+
+            <section class="analysis-card glass-morphism">
+                <div class="section-header">
+                    <h2>Pain Type</h2>
+                    <p>Choose the sensation that best describes the pain</p>
+                </div>
+                <div class="chip-grid" id="pain-type-grid">
+                    <div class="chip" data-value="Sharp">Sharp</div>
+                    <div class="chip" data-value="Burning">Burning</div>
+                    <div class="chip" data-value="Stabbing">Stabbing</div>
+                    <div class="chip" data-value="Cramping">Cramping</div>
+                    <div class="chip" data-value="Dull">Dull</div>
+                    <div class="chip" data-value="Pressure">Pressure</div>
+                    <div class="chip" data-value="Throbbing">Throbbing</div>
+                    <div class="chip" data-value="Tingling">Tingling</div>
+                    <div class="chip" data-value="Electric shock">Electric shock</div>
+                </div>
+            </section>
+
+            <!-- SECTION 9 & 10: LIFESTYLE & CONDITIONS -->
+            <div class="grid-columns">
+                <section class="analysis-card glass-morphism">
+                    <h3>Habits & Lifestyle</h3>
+                    <div class="multi-chip-grid" id="lifestyle-grid">
+                        <div class="chip" data-value="Smoking">Smoking</div>
+                        <div class="chip" data-value="Alcohol">Alcohol</div>
+                        <div class="chip" data-value="Poor sleep">Poor sleep</div>
+                        <div class="chip" data-value="Stress">Stress</div>
+                        <div class="chip" data-value="Junk food">Junk food</div>
+                    </div>
+                </section>
+
+                <section class="analysis-card glass-morphism">
+                    <h3>Medical Conditions</h3>
+                    <div class="multi-chip-grid" id="conditions-grid">
+                        <div class="chip" data-value="Diabetes">Diabetes</div>
+                        <div class="chip" data-value="Blood Pressure">Blood Pressure</div>
+                        <div class="chip" data-value="Asthma">Asthma</div>
+                        <div class="chip" data-value="Heart Disease">Heart Disease</div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- SECTION 11: ADDITIONAL NOTE -->
+            <section class="analysis-card glass-morphism">
+                <h3>Additional Information</h3>
+                <textarea id="additional-notes" class="modern-textarea" placeholder="Describe anything else about your symptoms..."></textarea>
+            </section>
+
+            <!-- BOTTOM SECTION -->
+            <div class="action-footer">
+                <button id="analyze-btn" class="continue-btn btn-ai">
+                    Analyze Symptoms with AI <i class="fas fa-microchip"></i>
+                </button>
+            </div>
+
+            <div class="info-card glass-morphism">
+                <i class="fas fa-shield-halved secure-icon"></i>
+                <span>Secure Professional AI Assessment</span>
+            </div>
+
+            <div class="disclaimer-box">
+                <p>Disclaimer: This is an AI-assisted tool for informational purposes. If you are experiencing a medical emergency, please call 911 or your local emergency services immediately.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script Integration -->
+    <script src="{{ url_for('static', filename='js/symptoms-data.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/detailed-analysis.js') }}"></script>
+</body>
+</html>

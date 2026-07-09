@@ -1,0 +1,804 @@
+{
+  "_meta": {
+    "version": "2.0.0",
+    "description": "MEDICOVER Expanded Symptom Synonym Dictionary — maps patient language to standardized symptom names",
+    "status": "production_expansion",
+    "last_updated": "2026-05-29"
+  },
+  "synonyms": {
+    "chest pain": [
+      "chest ache",
+      "chest hurts",
+      "pain in chest",
+      "chest discomfort",
+      "sternum pain",
+      "chest pressure",
+      "chest tightness",
+      "tight chest"
+    ],
+    "palpitations": [
+      "heart racing",
+      "heart pounding",
+      "rapid heartbeat",
+      "heart skipping",
+      "fluttering in chest",
+      "heart flutter",
+      "irregular heartbeat"
+    ],
+    "shortness of breath": [
+      "breathlessness",
+      "difficulty breathing",
+      "breathing problem",
+      "can not breathe",
+      "unable to breathe",
+      "dyspnea",
+      "gasping",
+      "out of breath",
+      "hard to breathe",
+      "winded"
+    ],
+    "cough": [
+      "coughing",
+      "persistent cough",
+      "dry cough",
+      "wet cough",
+      "hacking cough",
+      "barking cough"
+    ],
+    "wheezing": [
+      "whistling breath",
+      "noisy breathing",
+      "whistling when breathing",
+      "breathing sounds",
+      "wheeze"
+    ],
+    "runny nose": [
+      "nasal discharge",
+      "nose running",
+      "dripping nose",
+      "stuffy nose",
+      "congestion",
+      "blocked nose",
+      "nasal congestion",
+      "nose congestion"
+    ],
+    "headache": [
+      "head pain",
+      "head ache",
+      "head hurts",
+      "throbbing head",
+      "pounding head",
+      "splitting headache",
+      "pain in head",
+      "temple pain",
+      "pressure in head"
+    ],
+    "dizziness": [
+      "dizzy",
+      "light headed",
+      "lightheaded",
+      "feeling faint",
+      "room spinning",
+      "vertigo",
+      "unsteady",
+      "giddiness"
+    ],
+    "numbness": [
+      "tingling",
+      "pins and needles",
+      "loss of sensation",
+      "numb feeling",
+      "can not feel",
+      "tingling sensation",
+      "dead feeling"
+    ],
+    "abdominal pain": [
+      "stomach pain",
+      "tummy ache",
+      "belly pain",
+      "stomach cramps",
+      "abdomen hurts",
+      "stomach ache",
+      "belly ache",
+      "gut pain",
+      "abdominal cramps",
+      "tummy pain"
+    ],
+    "nausea": [
+      "feeling sick",
+      "queasy",
+      "want to vomit",
+      "nauseous",
+      "sick feeling",
+      "upset stomach",
+      "feeling nauseous",
+      "sick to stomach"
+    ],
+    "vomiting": [
+      "throwing up",
+      "being sick",
+      "puking",
+      "emesis",
+      "retching"
+    ],
+    "diarrhea": [
+      "loose stools",
+      "watery stools",
+      "frequent bowel movements",
+      "runny stomach",
+      "the runs",
+      "loose motions",
+      "diarhea"
+    ],
+    "rash": [
+      "skin rash",
+      "skin outbreak",
+      "red spots",
+      "skin breakout",
+      "skin eruption",
+      "spots on skin",
+      "bumps on skin"
+    ],
+    "itching": [
+      "itchy skin",
+      "skin itching",
+      "pruritus",
+      "scratching",
+      "itchy",
+      "itch",
+      "skin irritation"
+    ],
+    "back pain": [
+      "backache",
+      "spine pain",
+      "lumbar pain",
+      "lower back pain",
+      "upper back pain",
+      "back ache",
+      "back hurts",
+      "spinal pain",
+      "pain in back"
+    ],
+    "knee pain": [
+      "knee ache",
+      "knee hurts",
+      "pain in knee",
+      "sore knee",
+      "knee soreness",
+      "patella pain",
+      "kneecap pain"
+    ],
+    "joint stiffness": [
+      "stiff joints",
+      "joints feel stiff",
+      "morning stiffness",
+      "stiffness in joints",
+      "joint rigidity",
+      "joints not moving"
+    ],
+    "pelvic pain": [
+      "pain in pelvis",
+      "lower belly pain",
+      "pain below belly button",
+      "groin pain",
+      "pelvic discomfort",
+      "lower abdomen pain"
+    ],
+    "menstrual irregularity": [
+      "irregular periods",
+      "missed period",
+      "late period",
+      "heavy periods",
+      "period problems",
+      "abnormal bleeding",
+      "spotting",
+      "menstrual cramps"
+    ],
+    "painful urination": [
+      "burning when peeing",
+      "pain when urinating",
+      "dysuria",
+      "burning urination",
+      "stinging urination",
+      "hurts to pee"
+    ],
+    "sore throat": [
+      "throat pain",
+      "painful throat",
+      "scratchy throat",
+      "throat hurts",
+      "strep throat",
+      "difficulty swallowing",
+      "pain when swallowing"
+    ],
+    "ear pain": [
+      "earache",
+      "ear ache",
+      "pain in ear",
+      "ear hurts",
+      "otalgia"
+    ],
+    "blurred vision": [
+      "blurry vision",
+      "blurry eyes",
+      "fuzzy vision",
+      "vision blurry",
+      "can not see clearly",
+      "cloudy vision",
+      "hazy vision"
+    ],
+    "eye pain": [
+      "eyes hurt",
+      "pain in eye",
+      "sore eyes",
+      "eye ache",
+      "flank pain",
+      "ocular pain",
+      "eye discomfort"
+    ],
+    "fatigue": [
+      "tiredness",
+      "exhaustion",
+      "feeling tired",
+      "no energy",
+      "lethargy",
+      "worn out",
+      "drained",
+      "feeling weak",
+      "low energy"
+    ],
+    "fever": [
+      "high temperature",
+      "feverish",
+      "running a fever",
+      "elevated temperature",
+      "burning up",
+      "hot to touch",
+      "temperature"
+    ],
+    "sweating": [
+      "perspiring",
+      "excessive sweating",
+      "cold sweat",
+      "profuse sweating",
+      "night sweats",
+      "breaking out in sweat"
+    ],
+    "weight changes": [
+      "weight gain",
+      "weight loss",
+      "unexplained weight loss",
+      "unexplained weight gain",
+      "gaining weight",
+      "losing weight"
+    ],
+    "excessive thirst": [
+      "always thirsty",
+      "polydipsia",
+      "constant thirst",
+      "drinking a lot of water",
+      "very thirsty",
+      "unquenchable thirst"
+    ],
+    "swelling of ankles": [
+      "ankle swelling",
+      "swollen ankles",
+      "puffy ankles",
+      "fluid in ankles",
+      "swollen feet",
+      "edema"
+    ],
+    "cold sweats": [
+      "clammy skin",
+      "clammy hands",
+      "cold sweat",
+      "clammy forehead",
+      "breaking out in a cold sweat"
+    ],
+    "chest pressure": [
+      "weight on chest",
+      "chest squeezing",
+      "heavy chest",
+      "elephant sitting on chest",
+      "tight chest pressure"
+    ],
+    "heart skipping beats": [
+      "fluttering heart",
+      "skipped heart beats",
+      "missed heart beats",
+      "heart skipped a beat",
+      "irregular pulse feel"
+    ],
+    "lightheadedness on standing": [
+      "dizzy when getting up",
+      "dizzy when standing up",
+      "feeling faint when getting up",
+      "lightheaded standing up"
+    ],
+    "claudication": [
+      "leg pain when walking",
+      "calf cramps when walking",
+      "leg cramping while walking",
+      "limping due to leg pain"
+    ],
+    "slow heart rate": [
+      "bradycardia",
+      "low heart rate",
+      "slow pulse",
+      "low pulse rate"
+    ],
+    "rapid heart rate": [
+      "tachycardia",
+      "fast heart rate",
+      "fast pulse",
+      "racing pulse",
+      "high heart rate"
+    ],
+    "coughing blood": [
+      "coughing up blood",
+      "spitting blood",
+      "blood in sputum",
+      "blood in mucus",
+      "hemoptysis"
+    ],
+    "snoring": [
+      "loud snoring",
+      "snoring in sleep",
+      "sleep snoring",
+      "heavy breathing in sleep"
+    ],
+    "chest tightness": [
+      "chest squeezing",
+      "constricted chest",
+      "chest tight",
+      "chest feels tight",
+      "cannot expand chest"
+    ],
+    "stridor": [
+      "high pitched breathing",
+      "whistling throat sound",
+      "noisy airway",
+      "stridor sound"
+    ],
+    "sneezing": [
+      "sneeze",
+      "constant sneezing",
+      "sneezing fits",
+      "sneezes"
+    ],
+    "nasal congestion": [
+      "blocked nose",
+      "stuffy nose",
+      "stuffed up nose",
+      "nasal blockage",
+      "stuffy sinuses"
+    ],
+    "rapid breathing": [
+      "breathing fast",
+      "hyperventilating",
+      "hyperventilation",
+      "gasping for air fast",
+      "tachypnea"
+    ],
+    "hoarseness": [
+      "raspy voice",
+      "croaky voice",
+      "lost my voice",
+      "rough voice",
+      "losing voice"
+    ],
+    "facial drooping": [
+      "face drooping",
+      "drooping face on one side",
+      "bell's palsy look",
+      "face sagging",
+      "uneven smile"
+    ],
+    "slurred speech": [
+      "slurring words",
+      "slurred words",
+      "cannot speak clearly",
+      "mumbled speech",
+      "difficulty speaking clearly"
+    ],
+    "seizures": [
+      "seizure",
+      "convulsions",
+      "shaking fit",
+      "epileptic fit",
+      "having a seizure",
+      "uncontrolled shaking"
+    ],
+    "fainting": [
+      "passed out",
+      "passing out",
+      "syncope",
+      "blacked out",
+      "lost consciousness",
+      "losing consciousness"
+    ],
+    "neck stiffness": [
+      "stiff neck",
+      "nuchal rigidity",
+      "neck won't bend",
+      "cannot bend neck forward",
+      "rigid neck"
+    ],
+    "confusion": [
+      "confused",
+      "disoriented",
+      "muddled thinking",
+      "mental confusion",
+      "foggy head",
+      "do not know where I am"
+    ],
+    "sudden weakness": [
+      "loss of strength",
+      "limbs feel heavy",
+      "cannot move arm or leg",
+      "sudden numbness and weakness"
+    ],
+    "memory loss": [
+      "forgetfulness",
+      "amnesia",
+      "losing memory",
+      "cannot remember",
+      "short term memory loss"
+    ],
+    "tremor": [
+      "shaking hands",
+      "hand tremor",
+      "shakes",
+      "shaky fingers",
+      "trembling"
+    ],
+    "loss of balance": [
+      "unsteady on feet",
+      "off balance",
+      "wobbling",
+      "cannot walk straight",
+      "falling over"
+    ],
+    "tingling sensation": [
+      "tingling",
+      "pins and needles",
+      "paresthesia",
+      "prickling sensation",
+      "tingly feeling"
+    ],
+    "black stool": [
+      "dark stool",
+      "tarry stool",
+      "melena",
+      "black poop",
+      "dark black poop"
+    ],
+    "constipation": [
+      "cannot poop",
+      "hard stool",
+      "difficulty passing stool",
+      "infrequent bowel movements"
+    ],
+    "bloating": [
+      "bloated stomach",
+      "swollen belly",
+      "gas bloating",
+      "full stomach feeling"
+    ],
+    "heartburn": [
+      "acid reflux",
+      "gerd",
+      "burning in chest after eating",
+      "indigestion burning"
+    ],
+    "difficulty swallowing": [
+      "dysphagia",
+      "trouble swallowing",
+      "hard to swallow",
+      "food gets stuck"
+    ],
+    "blood in stool": [
+      "bloody stool",
+      "rectal bleeding",
+      "blood in poop",
+      "red blood in toilet"
+    ],
+    "yellow skin or eyes": [
+      "jaundice",
+      "yellow skin",
+      "yellowing of eyes",
+      "icterus"
+    ],
+    "loss of appetite": [
+      "not wanting to eat",
+      "poor appetite",
+      "anorexia",
+      "no hunger"
+    ],
+    "indigestion": [
+      "dyspepsia",
+      "upset stomach after eating",
+      "stomach discomfort"
+    ],
+    "dry skin": [
+      "rough skin",
+      "flaky skin",
+      "xerosis",
+      "dry patches"
+    ],
+    "hives": [
+      "urticaria",
+      "allergic welts",
+      "itchy bumps",
+      "wheals"
+    ],
+    "blisters": [
+      "fluid filled bumps",
+      "blistering skin",
+      "vesicles"
+    ],
+    "skin peeling": [
+      "peeling skin",
+      "desquamation",
+      "shedding skin"
+    ],
+    "bruising": [
+      "bruises",
+      "ecchymosis",
+      "black and blue marks",
+      "easy bruising"
+    ],
+    "hair loss": [
+      "alopecia",
+      "shedding hair",
+      "balding",
+      "hair thinning"
+    ],
+    "nail changes": [
+      "brittle nails",
+      "nail discoloration",
+      "ridged nails"
+    ],
+    "redness of skin": [
+      "erythema",
+      "red skin",
+      "flushed skin"
+    ],
+    "shoulder pain": [
+      "sore shoulder",
+      "shoulder hurts",
+      "frozen shoulder"
+    ],
+    "hip pain": [
+      "pain in hip",
+      "hip ache",
+      "hip joint pain"
+    ],
+    "muscle aches": [
+      "body aches",
+      "myalgia",
+      "sore muscles",
+      "aching muscles"
+    ],
+    "neck pain": [
+      "sore neck",
+      "neck hurts",
+      "neck ache"
+    ],
+    "joint swelling": [
+      "swollen joints",
+      "fluid in joints",
+      "puffy joints"
+    ],
+    "muscle weakness": [
+      "weak muscles",
+      "loss of muscle strength",
+      "limp muscles"
+    ],
+    "limited range of motion": [
+      "stiff joints",
+      "reduced movement",
+      "cannot bend joint"
+    ],
+    "heavy menstrual bleeding": [
+      "heavy periods",
+      "menorrhagia",
+      "flooding period",
+      "large blood clots in period"
+    ],
+    "missed period": [
+      "late period",
+      "amenorrhea",
+      "no period",
+      "skipped period"
+    ],
+    "vaginal discharge": [
+      "leukorrhea",
+      "discharge from vagina",
+      "abnormal discharge"
+    ],
+    "painful intercourse": [
+      "pain during sex",
+      "dyspareunia",
+      "hurts during intercourse"
+    ],
+    "vaginal itching": [
+      "itchy vagina",
+      "vaginal irritation",
+      "vulvar itching"
+    ],
+    "hot flashes": [
+      "night sweats",
+      "sudden hot feeling",
+      "flushing"
+    ],
+    "breast tenderness": [
+      "sore breasts",
+      "breast pain",
+      "mastalgia"
+    ],
+    "severe menstrual cramps": [
+      "dysmenorrhea",
+      "bad period pain",
+      "painful menstruation"
+    ],
+    "frequent urination": [
+      "urinating a lot",
+      "peeing often",
+      "nocturia",
+      "frequent peeing"
+    ],
+    "blood in urine": [
+      "hematuria",
+      "pink urine",
+      "red urine",
+      "blood in pee"
+    ],
+    "urinary urgency": [
+      "cannot hold urine",
+      "must pee immediately",
+      "bladder urgency"
+    ],
+    "inability to urinate": [
+      "urinary retention",
+      "cannot pass urine",
+      "unable to pee"
+    ],
+    "weak urine flow": [
+      "dribbling urine",
+      "slow stream",
+      "hesitancy in urination"
+    ],
+    "flank pain": [
+      "kidney pain",
+      "side pain",
+      "lower back side pain"
+    ],
+    "testicular pain": [
+      "scrotal pain",
+      "pain in testicles",
+      "hurts in testicles"
+    ],
+    "bedwetting": [
+      "enuresis",
+      "peeing the bed",
+      "nocturnal enuresis"
+    ],
+    "cloudy urine": [
+      "turbid urine",
+      "smelly urine",
+      "hazy urine"
+    ],
+    "hearing loss": [
+      "deafness",
+      "hard of hearing",
+      "reduced hearing"
+    ],
+    "ringing in ears": [
+      "tinnitus",
+      "buzzing in ears",
+      "noise in ears"
+    ],
+    "nasal discharge": [
+      "nose running",
+      "runny nose",
+      "nose discharge",
+      "nasal fluid"
+    ],
+    "hoarse voice": [
+      "croaky voice",
+      "hoarse",
+      "lost voice"
+    ],
+    "sinus pressure": [
+      "facial pressure",
+      "pressure behind eyes",
+      "sinus ache"
+    ],
+    "difficulty speaking": [
+      "dysphasia",
+      "struggle to speak",
+      "trouble talking"
+    ],
+    "red eyes": [
+      "bloodshot eyes",
+      "pink eye",
+      "conjunctival injection"
+    ],
+    "double vision": [
+      "diplopia",
+      "seeing double",
+      "shadowy vision"
+    ],
+    "sensitivity to light": [
+      "photophobia",
+      "eyes hurt in light",
+      "glare sensitivity"
+    ],
+    "dry eyes": [
+      "gritty eyes",
+      "burning eyes",
+      "lack of tears"
+    ],
+    "loss of vision": [
+      "blindness",
+      "sudden vision loss",
+      "blind spot",
+      "cannot see"
+    ],
+    "excessive hunger": [
+      "polyphagia",
+      "always hungry",
+      "increased appetite"
+    ],
+    "heat intolerance": [
+      "cannot tolerate heat",
+      "feeling hot all the time",
+      "sensitive to heat"
+    ],
+    "cold intolerance": [
+      "cannot tolerate cold",
+      "feeling cold all the time",
+      "sensitive to cold"
+    ],
+    "frequent infections": [
+      "getting sick easily",
+      "recurrent infections",
+      "immune system weak"
+    ],
+    "severe dehydration": [
+      "extreme thirst",
+      "very dry mouth",
+      "no urine output",
+      "sunken eyes"
+    ],
+    "chills": [
+      "shivering",
+      "feeling cold",
+      "rigors"
+    ],
+    "unexplained weight loss": [
+      "losing weight without trying",
+      "sudden drop in weight"
+    ],
+    "night sweats": [
+      "drenched in sweat at night",
+      "sleeping sweats"
+    ],
+    "generalized weakness": [
+      "feeling weak all over",
+      "asthenia",
+      "lack of strength"
+    ],
+    "body aches": [
+      "general body pain",
+      "aching all over",
+      "somatic pain"
+    ],
+    "sleep disturbance": [
+      "insomnia",
+      "cannot sleep",
+      "waking up at night"
+    ]
+  }
+}

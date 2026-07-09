@@ -1,0 +1,28 @@
+================================================================================
+PHASE 7B CLINICAL REPORT: TEMPORAL REASONING & CHRONICITY MISMATCH
+================================================================================
+
+1. TEMPORAL DURATION CLASSIFICATIONS
+-----------------------------------
+The engine maps reported duration to standard typical profiles:
+  - Acute      : <1 day, 1-3 days, hours, sudden onset
+  - Chronic    : months, years, long term, persistent
+  - Episodic   : intermittent, comes and goes, recurrent attacks
+  - Progressive: gradual worsening, slowly getting worse
+
+2. CHRONICITY MISMATCH PENALTY DECOUPLING
+----------------------------------------
+Acute diseases (like Vertebral Fracture, MI, Stroke) can occasionally present subacutely.
+Therefore, temporal mismatch must NOT completely eliminate the disease (Condition 3):
+  - Standard mismatch penalty: reduces raw score by -12.0 points (reduces confidence to Low/Moderate).
+  - Subacute/Emergency exception: penalty is reduced to only -5.0 points if high-specificity red flags are active.
+
+Case 4 Audit: Chronic Back Pain vs Acute Vertebral Fracture
+  - Query               : 'back pain. dull lower back pain for the past six months, getting slowly worse, no sudden falls, numbness in my legs and limited range of motion'
+  - Target Match        : Vertebral fracture
+  - Calibrated Conf     : 57.6% (Moderate Confidence)
+  - Penalty applied     : Chronicity mismatch penalty applied (-12.0)
+  - Top Suggestion      : 'Vertebral fracture' (57.6%)
+  - Specialist routed   : Orthopedic Specialist
+
+[VERIFIED] Temporal reasoning successfully penalizes but preserves atypical subacute presentations of acute emergencies.

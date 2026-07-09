@@ -1,0 +1,182 @@
+================================================================================
+PHASE 6A: CLINICAL EMERGENCY LEVEL AND TRIAGE REPORT
+================================================================================
+
+Emergency Level Distribution:
+------------------------------
+  Critical: 16
+  High: 9
+  Moderate: 16
+  Low: 23
+
+Total Unique Red Flags Across Profiles: 41
+Common Red Flag Symptom Frequencies:
+----------------------------------------
+  - 'fever': 14 occurrences
+  - 'confusion': 13 occurrences
+  - 'severe dehydration': 12 occurrences
+  - 'fainting': 11 occurrences
+  - 'neck stiffness': 9 occurrences
+  - 'sudden weakness': 8 occurrences
+  - 'black stool': 8 occurrences
+  - 'inability to urinate': 8 occurrences
+  - 'numbness': 8 occurrences
+  - 'shortness of breath': 6 occurrences
+  - 'seizures': 6 occurrences
+  - 'blood in stool': 6 occurrences
+  - 'slurred speech': 5 occurrences
+  - 'chest pressure': 4 occurrences
+  - 'wheezing': 4 occurrences
+  - 'vomiting': 4 occurrences
+  - 'joint swelling': 4 occurrences
+  - 'loss of vision': 4 occurrences
+  - 'blurred vision': 3 occurrences
+  - 'stridor': 3 occurrences
+  - 'facial drooping': 3 occurrences
+  - 'blisters': 3 occurrences
+  - 'limited range of motion': 3 occurrences
+  - 'difficulty swallowing': 3 occurrences
+  - 'blood in urine': 3 occurrences
+  - 'cold sweats': 2 occurrences
+  - 'double vision': 2 occurrences
+  - 'skin peeling': 2 occurrences
+  - 'muscle weakness': 2 occurrences
+  - 'eye pain': 2 occurrences
+  - 'pelvic pain': 2 occurrences
+  - 'rapid breathing': 1 occurrences
+  - 'coughing blood': 1 occurrences
+  - 'weight changes': 1 occurrences
+  - 'chills': 1 occurrences
+  - 'severe menstrual cramps': 1 occurrences
+  - 'shoulder pain': 1 occurrences
+  - 'heavy menstrual bleeding': 1 occurrences
+  - 'testicular pain': 1 occurrences
+  - 'generalized weakness': 1 occurrences
+  - 'rapid heart rate': 1 occurrences
+
+High-Risk / Critical Emergency Disease Profiles (25 total):
+------------------------------------------------------------
+Disease: Myocardial infarction [Level: CRITICAL]
+  Specialist: Cardiologist
+  Primary Symptoms: chest pain, shortness of breath, chest pressure
+  Red Flags: chest pressure, cold sweats, fainting, sudden weakness, confusion
+
+Disease: Pulmonary embolism [Level: CRITICAL]
+  Specialist: Pulmonologist
+  Primary Symptoms: shortness of breath, chest pain, rapid breathing
+  Red Flags: coughing blood, fainting, severe dehydration, confusion
+
+Disease: Allergic reaction [Level: CRITICAL]
+  Specialist: Allergist
+  Primary Symptoms: hives, itching, rash
+  Red Flags: shortness of breath, wheezing, stridor, fainting, sudden weakness
+
+Disease: Subarachnoid hemorrhage [Level: CRITICAL]
+  Specialist: Neurosurgeon
+  Primary Symptoms: headache, neck stiffness, vomiting
+  Red Flags: neck stiffness, confusion, seizures, fainting, facial drooping, slurred speech
+
+Disease: Meningococcemia [Level: CRITICAL]
+  Specialist: Infectious Disease Specialist
+  Primary Symptoms: fever, rash, neck stiffness
+  Red Flags: neck stiffness, confusion, seizures, fainting, black stool
+
+Disease: Acute appendicitis [Level: CRITICAL]
+  Specialist: General Surgeon
+  Primary Symptoms: abdominal pain, nausea, vomiting
+  Red Flags: black stool, blood in stool, fever, severe dehydration
+
+Disease: Ruptured appendix [Level: CRITICAL]
+  Specialist: General Surgeon
+  Primary Symptoms: abdominal pain, fever, vomiting
+  Red Flags: black stool, blood in stool, severe dehydration, confusion
+
+Disease: Intestinal obstruction [Level: CRITICAL]
+  Specialist: General Surgeon
+  Primary Symptoms: abdominal pain, vomiting, constipation
+  Red Flags: black stool, blood in stool, inability to urinate, severe dehydration
+
+Disease: Stevens-Johnson syndrome [Level: CRITICAL]
+  Specialist: Dermatologist
+  Primary Symptoms: fever, blisters, rash
+  Red Flags: blisters, skin peeling, severe dehydration, difficulty swallowing, loss of vision
+
+Disease: Septic arthritis [Level: CRITICAL]
+  Specialist: Orthopedic Specialist
+  Primary Symptoms: knee pain, joint swelling, fever
+  Red Flags: fever, chills, severe dehydration, confusion
+
+Disease: Cauda equina syndrome [Level: CRITICAL]
+  Specialist: Spine Surgeon
+  Primary Symptoms: back pain, numbness, inability to urinate
+  Red Flags: numbness, inability to urinate, sudden weakness, slurred speech
+
+Disease: Epidural abscess [Level: CRITICAL]
+  Specialist: Neurosurgeon
+  Primary Symptoms: back pain, fever, numbness
+  Red Flags: neck stiffness, sudden weakness, confusion, fever
+
+Disease: Ectopic pregnancy [Level: CRITICAL]
+  Specialist: Gynecologist
+  Primary Symptoms: pelvic pain, missed period
+  Red Flags: fainting, sudden weakness, severe dehydration, shoulder pain
+
+Disease: Testicular torsion [Level: CRITICAL]
+  Specialist: Urologist
+  Primary Symptoms: testicular pain, nausea, vomiting
+  Red Flags: testicular pain, vomiting
+
+Disease: Acute glaucoma [Level: CRITICAL]
+  Specialist: Ophthalmologist
+  Primary Symptoms: eye pain, blurred vision, red eyes
+  Red Flags: loss of vision, eye pain
+
+Disease: Retinal detachment [Level: CRITICAL]
+  Specialist: Ophthalmologist
+  Primary Symptoms: loss of vision, blurred vision
+  Red Flags: loss of vision
+
+Disease: Unstable angina [Level: HIGH]
+  Specialist: Cardiologist
+  Primary Symptoms: chest pain, chest pressure, shortness of breath
+  Red Flags: chest pressure, fainting, cold sweats
+
+Disease: Appendicitis (early) [Level: HIGH]
+  Specialist: General Surgeon
+  Primary Symptoms: abdominal pain, loss of appetite
+  Red Flags: vomiting, fever, black stool
+
+Disease: Diverticulitis [Level: HIGH]
+  Specialist: Gastroenterologist
+  Primary Symptoms: abdominal pain, fever
+  Red Flags: blood in stool, black stool, severe dehydration
+
+Disease: Drug reaction [Level: HIGH]
+  Specialist: Dermatologist
+  Primary Symptoms: rash, itching
+  Red Flags: blisters, skin peeling, difficulty swallowing, shortness of breath, fainting
+
+Disease: Vertebral fracture [Level: HIGH]
+  Specialist: Orthopedic Specialist
+  Primary Symptoms: back pain, limited range of motion
+  Red Flags: sudden weakness, numbness, inability to urinate
+
+Disease: Pelvic inflammatory disease [Level: HIGH]
+  Specialist: Gynecologist
+  Primary Symptoms: pelvic pain, fever, vaginal discharge
+  Red Flags: fever, vomiting, severe dehydration
+
+Disease: Kidney stones [Level: HIGH]
+  Specialist: Urologist
+  Primary Symptoms: flank pain, painful urination, blood in urine
+  Red Flags: blood in urine, fever, inability to urinate, severe dehydration
+
+Disease: Diabetes mellitus [Level: HIGH]
+  Specialist: Endocrinologist
+  Primary Symptoms: excessive thirst, excessive hunger, frequent urination
+  Red Flags: confusion, severe dehydration, numbness
+
+Disease: Optic neuritis [Level: HIGH]
+  Specialist: Ophthalmologist
+  Primary Symptoms: eye pain, loss of vision, blurred vision
+  Red Flags: loss of vision

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Body Part - AI Healthcare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for UI elements -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bodyparts.css') }}">
+</head>
+<body>
+
+    <div class="container animate-fade-in">
+        <!-- TOP SECTION -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-hand-holding-medical"></i>
+            </div>
+            <h1>AI Healthcare Symptom Checker</h1>
+            <div class="step-indicator">Step 2 — Select Body Part</div>
+        </header>
+
+        <!-- MAIN SECTION -->
+        <main class="selection-section">
+            <div class="selection-header">
+                <h2 class="main-heading">Select Body Part</h2>
+                <p class="subtitle">Choose the body part where you are experiencing symptoms</p>
+            </div>
+
+            <!-- BODY PART GRID (2 Rows, 5 Columns) -->
+            <div class="body-parts-grid">
+                <!-- 1. Head -->
+                <div class="part-card glass-morphism" data-part="head">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/HEAD.png') }}" alt="Head">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Head</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 2. Neck -->
+                <div class="part-card glass-morphism" data-part="neck">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/NECK.png') }}" alt="Neck">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Neck</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 3. Chest -->
+                <div class="part-card glass-morphism" data-part="chest">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/CHEST.png') }}" alt="Chest">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Chest</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 4. Arms -->
+                <div class="part-card glass-morphism" data-part="arms">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/ARM.png') }}" alt="Arms">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Arms</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 5. Abdomen -->
+                <div class="part-card glass-morphism" data-part="abdomen">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/ABDOMEN.png') }}" alt="Abdomen">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Abdomen</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 6. Pelvis -->
+                <div class="part-card glass-morphism" data-part="pelvis">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/PELVIS.png') }}" alt="Pelvis">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Pelvis</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 7. Back -->
+                <div class="part-card glass-morphism" data-part="back">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/BACK.png') }}" alt="Back">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Back</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 8. Buttocks -->
+                <div class="part-card glass-morphism" data-part="buttocks">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/BUTTOCK.png') }}" alt="Buttocks">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Buttocks</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 9. Legs -->
+                <div class="part-card glass-morphism" data-part="legs">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/LEGS.png') }}" alt="Legs">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">Legs</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 10. General Body -->
+                <div class="part-card glass-morphism" data-part="general body">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/GENERAL_BODY.png') }}" alt="General Body">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">General Body</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 11. General Health -->
+                <div class="part-card glass-morphism" data-part="general health problems">
+                    <div class="image-container">
+                        <img src="{{ url_for('static', filename='images/GENERAL.jpg') }}" alt="General Health">
+                    </div>
+                    <div class="card-footer">
+                        <span class="part-name">General Health Problems</span>
+                        <i class="fas fa-arrow-right-long arrow-icon"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECURE INFO CARD -->
+            <div class="info-card glass-morphism">
+                <i class="fas fa-shield-halved secure-icon"></i>
+                <span>Your data is secure and confidential</span>
+            </div>
+
+            <!-- DISCLAIMER SECTION -->
+            <div class="disclaimer-box">
+                <p><strong>Disclaimer:</strong> This tool provides symptom guidance only and is not a substitute for professional medical advice.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/bodyparts.js') }}"></script>
+</body>
+</html>

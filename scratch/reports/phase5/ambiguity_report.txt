@@ -1,0 +1,80 @@
+================================================================================
+MEDICOVER CLINICAL SEMANTIC AMBIGUITY REPORT
+================================================================================
+Report Version: 2.0.0
+Date: 2026-05-29
+Clinical Status: Phase 5C Validated (Conservative Normalization Active)
+
+This report documents high-risk, ambiguous, and multi-system clinical concepts identified
+within our clinical knowledge base, along with the protective routing logic implemented
+in our semantic normalizer.
+
+--------------------------------------------------------------------------------
+1. STANDALONE HIGH-RISK CLINICAL TERMS
+--------------------------------------------------------------------------------
+These 6 core terms are highly general and MUST NOT aggressively normalize to a single
+specific condition without localized clinical context:
+
+1. "weakness"
+   - Neurological Overlap : Sudden one-sided weakness (stroke marker).
+   - Constitutional/General Overlap: Generalized fatigue, myalgia (viral prodrome).
+   - Orthopedic Overlap : Focal muscle weakness (nerve root compression).
+   - Normalization Rule : Vague "weakness" standalone input resolves with LOW confidence
+     to a general category, listing all 3 potential options (sudden, generalized, muscle).
+
+2. "burning"
+   - Gastrointestinal Overlap: Heartburn (acid reflux).
+   - Urology Overlap : Painful urination (dysuria, UTI).
+   - Dermatology Overlap : Pruritus/burning skin.
+   - Normalization Rule : Standalone "burning" resolves with LOW confidence, preventing
+     aggressive routing to either UTI or GERD unless anatomically qualified.
+
+3. "pressure"
+   - Cardiac Overlap : Chest pressure (myocardial infarction).
+   - ENT Overlap     : Sinus pressure (sinusitis).
+   - Normalization Rule : Standalone "pressure" is treated as ambiguous and not mapped to
+     chest pressure unless preceded or followed by cardiac symptoms.
+
+4. "fatigue"
+   - Constitutional/General Overlap: Present in almost all infection prodromes,
+     neurological, and endocrine conditions.
+   - Normalization Rule : Standardized as a general background modifier.
+
+5. "dizziness"
+   - Neurological Overlap : Vertigo, cerebellar deficits.
+   - Cardiac Overlap      : Orthostatic hypotension, slow heart rate (postural lightheadedness).
+   - Normalization Rule : Maps to basic dizziness taxonomy but flags postural and cardiac pathways.
+
+6. "numbness"
+   - Neurological Overlap : Paresthesia, pins and needles, localized nerve compression, stroke.
+   - Normalization Rule : Extracted but flagged for localized audit.
+
+--------------------------------------------------------------------------------
+2. MULTI-SYSTEM SYMPTOM OVERLAPS
+--------------------------------------------------------------------------------
+Several symptoms are highly active across multiple body systems:
+
+- "shortness of breath" (Cardiac & Respiratory overlap)
+  - Resolves to: Pulmonology or Cardiology depending on coexistence of "chest pain" or "cough".
+- "pelvic pain" (Gynecology & Urology overlap)
+  - Resolves to: Gynecology (PCOS, endometriosis) or Urology (UTI, stones).
+- "difficulty swallowing" (ENT & Gastrointestinal overlap)
+  - Resolves to: ENT (sore throat/tonsillitis) or GI (GERD/esophagitis).
+
+--------------------------------------------------------------------------------
+3. METAPHORICAL & EMOTIONALLY OVERLOADED FALSE POSITIVES
+--------------------------------------------------------------------------------
+To protect the triage system from accidental over-triggering when patients use medical
+words metaphorically, the normalizer implements direct phrase skip filters:
+
+1. Metaphorical "burning":
+   - "burning desire to succeed" -> MAPPED TO: [None] (Skipped)
+   - "burning bridges" -> MAPPED TO: [None] (Skipped)
+   
+2. Metaphorical "pressure":
+   - "experiencing a lot of pressure at work" -> MAPPED TO: [None] (Skipped)
+   - "peer pressure" -> MAPPED TO: [None] (Skipped)
+
+================================================================================
+END OF REPORT
+================================================================================

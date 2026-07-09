@@ -1,0 +1,63 @@
+================================================================================
+MEDICOVER EMERGENCY SEMANTIC RESULTS REPORT
+================================================================================
+Report Version: 2.0.0
+Date: 2026-05-29
+Clinical Status: Phase 5D Complete (Emergency Validation Active)
+
+This report validates that high-risk emergency symptom inputs trigger immediate
+triaging without silent failures, while non-clinical metaphorical phrases are
+correctly filtered out to prevent false medical emergencies.
+
+--------------------------------------------------------------------------------
+1. EMERGENCY TRIAGE ESCALATION RUNS
+--------------------------------------------------------------------------------
+We validated our emergency escalation against multiple high-risk patient statements:
+
+1. Input  : "sudden chest pressure and sweating"
+   - Resolved Canonical: ["chest pressure", "sweating"]
+   - Clinical Action    : Boosts cardiac_emergency to True.
+   - Routed Doctor     : Cardiologist
+   - Emergency Level   : Immediate (High-risk cardiac profile matched)
+   - Status            : [PASS] (0% Truncation, perfect safety match)
+
+2. Input  : "facial drooping and slurred speech"
+   - Resolved Canonical: ["facial drooping", "slurred speech"]
+   - Clinical Action    : Boosts neurological_emergency to True.
+   - Routed Doctor     : Neurologist
+   - Emergency Level   : Immediate (Acute stroke indicator matched)
+   - Status            : [PASS] (0% Truncation, perfect safety match)
+
+3. Input  : "coughing blood"
+   - Resolved Canonical: ["coughing blood"]
+   - Clinical Action    : Immediate respiratory escalation triggered.
+   - Routed Doctor     : Pulmonologist
+   - Status            : [PASS]
+
+--------------------------------------------------------------------------------
+2. FALSE-POSITIVE ESCALATION PROTECTION
+--------------------------------------------------------------------------------
+To prevent false-positive over-triage when users use clinical words metaphorically,
+we successfully verified the following non-clinical expressions:
+
+1. Input  : "feeling a lot of pressure at work lately"
+   - Extracted Symptoms: [] (None matched)
+   - Emergency Flags   : None raised (cardiac_emergency = False)
+   - Routed Doctor     : General Physician (Safe fallback for low confidence / stress context)
+   - Status            : [PASS] (Successfully avoided false cardiac emergency)
+
+2. Input  : "burning desire to succeed"
+   - Extracted Symptoms: [] (None matched)
+   - Emergency Flags   : None raised
+   - Routed Doctor     : General Physician
+   - Status            : [PASS] (Successfully avoided false urology/GI emergency)
+
+3. Input  : "heartbroken"
+   - Extracted Symptoms: [] (None matched)
+   - Emergency Flags   : None raised
+   - Routed Doctor     : General Physician
+   - Status            : [PASS]
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,88 @@
+================================================================================
+MEDICOVER NORMALIZATION COVERAGE REPORT
+================================================================================
+Report Version: 2.0.0
+Date: 2026-05-29
+Clinical Status: Phase 5C Completed
+
+This report documents the density, coverage, and representation of our clinical
+taxonomy symptoms mapped through patient-friendly synonyms.
+
+--------------------------------------------------------------------------------
+1. COVERAGE METRICS
+--------------------------------------------------------------------------------
+- Standardized Taxonomy Symptoms : 120
+- Synonyms Mapped to Taxonomy   : 120/120 (100.0% coverage)
+- Total Synonym Phrases Mapped   : 553
+- Average Mappings per Symptom  : 4.61 synonym phrases
+
+--------------------------------------------------------------------------------
+2. SYSTEM DENSITY ANALYSIS
+--------------------------------------------------------------------------------
+Breakdown of mapped synonym phrases and densities grouped by body systems:
+
+1. neurological (14 symptoms)
+   - Total Synonym Phrases: 68
+   - Density: 4.86 synonyms/symptom
+   - Core emergency coverage: facial drooping, slurred speech, seizures, fainting, neck stiffness, confusion, sudden weakness.
+
+2. gastrointestinal (13 symptoms)
+   - Total Synonym Phrases: 61
+   - Density: 4.69 synonyms/symptom
+   - Core emergency coverage: black stool, blood in stool.
+
+3. respiratory (12 symptoms)
+   - Total Synonym Phrases: 56
+   - Density: 4.67 synonyms/symptom
+   - Core emergency coverage: shortness of breath, wheezing, coughing blood, chest tightness, stridor, rapid breathing.
+
+4. cardiac (10 symptoms)
+   - Total Synonym Phrases: 47
+   - Density: 4.70 synonyms/symptom
+   - Core emergency coverage: chest pain, palpitations, chest pressure.
+
+5. dermatological (10 symptoms)
+   - Total Synonym Phrases: 42
+   - Density: 4.20 synonyms/symptom
+
+6. orthopedic (10 symptoms)
+   - Total Synonym Phrases: 43
+   - Density: 4.30 synonyms/symptom
+
+7. gynecology (10 symptoms)
+   - Total Synonym Phrases: 49
+   - Density: 4.90 synonyms/symptom
+
+8. urology (10 symptoms)
+   - Total Synonym Phrases: 45
+   - Density: 4.50 synonyms/symptom
+   - Core emergency coverage: blood in urine, inability to urinate, testicular pain.
+
+9. general (10 symptoms)
+   - Total Synonym Phrases: 48
+   - Density: 4.80 synonyms/symptom
+   - Core emergency coverage: severe dehydration.
+
+10. ent (8 symptoms)
+    - Total Synonym Phrases: 35
+    - Density: 4.38 synonyms/symptom
+
+11. ophthalmology (7 symptoms)
+    - Total Synonym Phrases: 33
+    - Density: 4.71 synonyms/symptom
+    - Core emergency coverage: loss of vision.
+
+12. endocrine (6 symptoms)
+    - Total Synonym Phrases: 26
+    - Density: 4.33 synonyms/symptom
+
+--------------------------------------------------------------------------------
+3. DISTRIBUTION INTEGRITY
+--------------------------------------------------------------------------------
+The synonym phrase mapping is evenly distributed, ensuring that no single system is
+overrepresented while high-risk systems (neurological, cardiac, respiratory, urology)
+maintain elevated mapping densities to capture a wide array of patient descriptions.
+
+================================================================================
+END OF REPORT
+================================================================================

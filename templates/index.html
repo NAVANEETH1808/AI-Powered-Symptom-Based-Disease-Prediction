@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Healthcare Symptom Checker</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container animate-fade-in">
+        <!-- TOP SECTION -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-hand-holding-medical"></i>
+            </div>
+            <h1>AI Healthcare Symptom Checker</h1>
+            <p class="subtitle">Smart AI-powered preliminary symptom analysis system</p>
+        </header>
+
+        <!-- MAIN CARD SECTION -->
+        <main class="main-card glass-morphism">
+            <h2 class="card-heading">Patient Basic Details</h2>
+            
+            <form id="patientForm">
+                <!-- PATIENT NAME -->
+                <div class="input-group">
+                    <label for="patientName">Patient Name</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user-tag input-icon"></i>
+                        <input type="text" id="patientName" placeholder="Enter patient name" required>
+                    </div>
+                </div>
+
+                <!-- AGE AND SEX SECTION -->
+                <div class="flex-row">
+                    <!-- LEFT SECTION: AGE -->
+                    <div class="input-group left-section">
+                        <label for="age">Age</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-calendar-alt input-icon"></i>
+                            <input type="number" id="age" placeholder="Enter age" min="0" max="120" required>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT SECTION: GENDER -->
+                    <div class="input-group right-section">
+                        <label>Gender</label>
+                        <div class="sex-selection">
+                            <label class="sex-option">
+                                <input type="radio" name="sex" value="Male" required>
+                                <span class="custom-radio">
+                                    <i class="fas fa-mars"></i>
+                                    Male
+                                </span>
+                            </label>
+                            <label class="sex-option">
+                                <input type="radio" name="sex" value="Female">
+                                <span class="custom-radio">
+                                    <i class="fas fa-venus"></i>
+                                    Female
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROCEED BUTTON -->
+                <button type="submit" class="btn-proceed" id="proceedBtn">
+                    Proceed to Symptom Checker
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+        </main>
+
+        <!-- DISCLAIMER SECTION -->
+        <footer class="disclaimer">
+            <div class="disclaimer-content glass-morphism">
+                <i class="fas fa-circle-exclamation disclaimer-icon"></i>
+                <p><strong>Disclaimer:</strong> This tool provides symptom guidance only and is not a substitute for professional medical advice.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

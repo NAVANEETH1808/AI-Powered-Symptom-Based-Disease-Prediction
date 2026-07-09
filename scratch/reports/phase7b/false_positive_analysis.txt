@@ -1,0 +1,22 @@
+================================================================================
+PHASE 7B CLINICAL REPORT: FALSE-POSITIVE SUPPRESSION LOGIC ANALYSIS
+================================================================================
+
+1. SUPPRESSION CRITERIA FOR LOW-SPECIFICITY SYMPTOMS
+--------------------------------------------------
+A severe clinical problem is rare diseases matching vague, generalized patient reports.
+The engine applies a strict False-Positive Penalty (-15.0 points) ONLY when (Condition 2):
+  - Symptoms matched are exclusively low-specificity (fatigue, dizziness, generalized weakness, pain, body aches, headache, heartburn, nausea).
+  - Disease has 'high' false-positive risk (e.g. Cauda Equina, MI, Ruptured Appendix, Ectopic Pregnancy).
+  - Evidence density is weak (<= 1 symptom, no red flags, no risk factors).
+
+2. SANDBOX VAGUE CASES COMPARATIVE AUDIT
+----------------------------------------
+Case 1 Audit: Vague Toe Tingling (Isolated low-specificity report)
+  - Query               : 'tingling sensation. slight weird feeling in my little toe for an hour'
+  - Top Suggestion      : 'General constitutional discomfort'
+  - Conf. / Band        : 15.0% (Low Confidence)
+  - FP Suppressed Risk  : Yes (Low-confidence fallback triggered)
+  - Doctor Routing      : General Physician (Safe conservative routing to General Physician recommended for direct medical examination.)
+
+[VERIFIED] Low-specificity symptoms are successfully blocked from triggering high-confidence emergencies or false alerts, routing safely to GP.

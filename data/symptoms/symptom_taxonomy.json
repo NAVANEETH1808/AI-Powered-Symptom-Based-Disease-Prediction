@@ -1,0 +1,1092 @@
+{
+  "_meta": {
+    "version": "2.0.0",
+    "description": "MEDICOVER Expanded Symptom Taxonomy — structured medical symptom definitions",
+    "total_symptoms": 120,
+    "body_systems": 12,
+    "status": "production_expansion",
+    "last_updated": "2026-05-29"
+  },
+  "symptoms": [
+    {
+      "id": "sym_001",
+      "name": "chest pain",
+      "body_system": "cardiac",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["shortness of breath", "sweating", "nausea", "dizziness", "chest pressure"]
+    },
+    {
+      "id": "sym_002",
+      "name": "palpitations",
+      "body_system": "cardiac",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["chest pain", "dizziness", "shortness of breath", "fatigue", "rapid heart rate"]
+    },
+    {
+      "id": "sym_003",
+      "name": "shortness of breath",
+      "body_system": "respiratory",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["chest pain", "cough", "wheezing", "fatigue", "rapid breathing"]
+    },
+    {
+      "id": "sym_004",
+      "name": "cough",
+      "body_system": "respiratory",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["shortness of breath", "fever", "sore throat", "runny nose", "coughing blood"]
+    },
+    {
+      "id": "sym_005",
+      "name": "wheezing",
+      "body_system": "respiratory",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["shortness of breath", "cough", "chest tightness"]
+    },
+    {
+      "id": "sym_006",
+      "name": "runny nose",
+      "body_system": "respiratory",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["sneezing", "nasal congestion", "sore throat", "cough"]
+    },
+    {
+      "id": "sym_007",
+      "name": "headache",
+      "body_system": "neurological",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["nausea", "dizziness", "blurred vision", "sensitivity to light"]
+    },
+    {
+      "id": "sym_008",
+      "name": "dizziness",
+      "body_system": "neurological",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["headache", "nausea", "blurred vision", "fainting"]
+    },
+    {
+      "id": "sym_009",
+      "name": "numbness",
+      "body_system": "neurological",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["tingling sensation", "sudden weakness", "dizziness", "slurred speech"]
+    },
+    {
+      "id": "sym_010",
+      "name": "abdominal pain",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["nausea", "vomiting", "diarrhea", "bloating", "fever", "black stool", "blood in stool"]
+    },
+    {
+      "id": "sym_011",
+      "name": "nausea",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["vomiting", "abdominal pain", "dizziness", "headache"]
+    },
+    {
+      "id": "sym_012",
+      "name": "vomiting",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["nausea", "abdominal pain", "fever", "diarrhea"]
+    },
+    {
+      "id": "sym_013",
+      "name": "diarrhea",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["abdominal pain", "nausea", "fever", "severe dehydration"]
+    },
+    {
+      "id": "sym_014",
+      "name": "rash",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["itching", "redness of skin", "hives", "fever"]
+    },
+    {
+      "id": "sym_015",
+      "name": "itching",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["rash", "redness of skin", "dry skin", "hives"]
+    },
+    {
+      "id": "sym_016",
+      "name": "back pain",
+      "body_system": "orthopedic",
+      "body_part": "Back",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["joint stiffness", "numbness", "neck pain", "limited range of motion"]
+    },
+    {
+      "id": "sym_017",
+      "name": "knee pain",
+      "body_system": "orthopedic",
+      "body_part": "Legs",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["joint swelling", "joint stiffness", "limited range of motion"]
+    },
+    {
+      "id": "sym_018",
+      "name": "joint stiffness",
+      "body_system": "orthopedic",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["knee pain", "joint swelling", "limited range of motion"]
+    },
+    {
+      "id": "sym_019",
+      "name": "pelvic pain",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["bloating", "menstrual irregularity", "vaginal discharge", "severe menstrual cramps"]
+    },
+    {
+      "id": "sym_020",
+      "name": "menstrual irregularity",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["pelvic pain", "bloating", "fatigue", "missed period", "heavy menstrual bleeding"]
+    },
+    {
+      "id": "sym_021",
+      "name": "painful urination",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["frequent urination", "blood in urine", "fever", "urinary urgency"]
+    },
+    {
+      "id": "sym_022",
+      "name": "sore throat",
+      "body_system": "ent",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fever", "cough", "runny nose", "difficulty swallowing"]
+    },
+    {
+      "id": "sym_023",
+      "name": "ear pain",
+      "body_system": "ent",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["hearing loss", "fever", "ringing in ears", "dizziness"]
+    },
+    {
+      "id": "sym_024",
+      "name": "blurred vision",
+      "body_system": "ophthalmology",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["eye pain", "headache", "double vision", "sensitivity to light", "loss of vision"]
+    },
+    {
+      "id": "sym_025",
+      "name": "eye pain",
+      "body_system": "ophthalmology",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["blurred vision", "red eyes", "sensitivity to light", "loss of vision"]
+    },
+    {
+      "id": "sym_026",
+      "name": "fatigue",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["generalized weakness", "dizziness", "headache", "weight changes", "sleep disturbance"]
+    },
+    {
+      "id": "sym_027",
+      "name": "fever",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["chills", "sweating", "headache", "fatigue", "body aches"]
+    },
+    {
+      "id": "sym_028",
+      "name": "sweating",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fever", "chest pain", "dizziness", "nausea", "night sweats"]
+    },
+    {
+      "id": "sym_029",
+      "name": "weight changes",
+      "body_system": "endocrine",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fatigue", "excessive thirst", "frequent urination", "excessive hunger"]
+    },
+    {
+      "id": "sym_030",
+      "name": "excessive thirst",
+      "body_system": "endocrine",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["frequent urination", "weight changes", "fatigue", "blurred vision", "excessive hunger"]
+    },
+    {
+      "id": "sym_031",
+      "name": "swelling of ankles",
+      "body_system": "cardiac",
+      "body_part": "Legs",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["shortness of breath", "fatigue", "palpitations"]
+    },
+    {
+      "id": "sym_032",
+      "name": "cold sweats",
+      "body_system": "cardiac",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["chest pain", "dizziness", "sweating"]
+    },
+    {
+      "id": "sym_033",
+      "name": "chest pressure",
+      "body_system": "cardiac",
+      "body_part": "Chest",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["chest pain", "shortness of breath", "sweating", "cold sweats"]
+    },
+    {
+      "id": "sym_034",
+      "name": "heart skipping beats",
+      "body_system": "cardiac",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["palpitations", "dizziness", "chest pain"]
+    },
+    {
+      "id": "sym_035",
+      "name": "lightheadedness on standing",
+      "body_system": "cardiac",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["dizziness", "fainting", "generalized weakness"]
+    },
+    {
+      "id": "sym_036",
+      "name": "claudication",
+      "body_system": "cardiac",
+      "body_part": "Legs",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["muscle aches", "limited range of motion", "numbness"]
+    },
+    {
+      "id": "sym_037",
+      "name": "slow heart rate",
+      "body_system": "cardiac",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["dizziness", "fatigue", "fainting", "lightheadedness on standing"]
+    },
+    {
+      "id": "sym_038",
+      "name": "rapid heart rate",
+      "body_system": "cardiac",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["palpitations", "shortness of breath", "dizziness", "chest pressure"]
+    },
+    {
+      "id": "sym_039",
+      "name": "coughing blood",
+      "body_system": "respiratory",
+      "body_part": "Chest",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["cough", "shortness of breath", "chest pain", "fever"]
+    },
+    {
+      "id": "sym_040",
+      "name": "snoring",
+      "body_system": "respiratory",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fatigue", "sleep disturbance", "cough"]
+    },
+    {
+      "id": "sym_041",
+      "name": "chest tightness",
+      "body_system": "respiratory",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["shortness of breath", "wheezing", "cough", "chest pain"]
+    },
+    {
+      "id": "sym_042",
+      "name": "stridor",
+      "body_system": "respiratory",
+      "body_part": "Neck",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["shortness of breath", "cough", "difficulty swallowing"]
+    },
+    {
+      "id": "sym_043",
+      "name": "sneezing",
+      "body_system": "respiratory",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["runny nose", "nasal congestion", "itching"]
+    },
+    {
+      "id": "sym_044",
+      "name": "nasal congestion",
+      "body_system": "respiratory",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["runny nose", "sneezing", "sinus pressure"]
+    },
+    {
+      "id": "sym_045",
+      "name": "rapid breathing",
+      "body_system": "respiratory",
+      "body_part": "Chest",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["shortness of breath", "wheezing", "chest pain", "fever"]
+    },
+    {
+      "id": "sym_046",
+      "name": "hoarseness",
+      "body_system": "respiratory",
+      "body_part": "Neck",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["sore throat", "cough", "hoarse voice"]
+    },
+    {
+      "id": "sym_047",
+      "name": "facial drooping",
+      "body_system": "neurological",
+      "body_part": "Head",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["slurred speech", "sudden weakness", "numbness", "difficulty speaking"]
+    },
+    {
+      "id": "sym_048",
+      "name": "slurred speech",
+      "body_system": "neurological",
+      "body_part": "Head",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["facial drooping", "sudden weakness", "numbness", "confusion", "difficulty speaking"]
+    },
+    {
+      "id": "sym_049",
+      "name": "seizures",
+      "body_system": "neurological",
+      "body_part": "General Body",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["confusion", "fainting", "headache", "dizziness"]
+    },
+    {
+      "id": "sym_050",
+      "name": "fainting",
+      "body_system": "neurological",
+      "body_part": "General Body",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["dizziness", "confusion", "seizures", "lightheadedness on standing"]
+    },
+    {
+      "id": "sym_051",
+      "name": "neck stiffness",
+      "body_system": "neurological",
+      "body_part": "Neck",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["fever", "headache", "confusion", "nausea"]
+    },
+    {
+      "id": "sym_052",
+      "name": "confusion",
+      "body_system": "neurological",
+      "body_part": "Head",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["fainting", "seizures", "headache", "slurred speech"]
+    },
+    {
+      "id": "sym_053",
+      "name": "sudden weakness",
+      "body_system": "neurological",
+      "body_part": "General Body",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["numbness", "facial drooping", "slurred speech", "dizziness"]
+    },
+    {
+      "id": "sym_054",
+      "name": "memory loss",
+      "body_system": "neurological",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["confusion", "fatigue", "sleep disturbance"]
+    },
+    {
+      "id": "sym_055",
+      "name": "tremor",
+      "body_system": "neurological",
+      "body_part": "Arms",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["muscle weakness", "joint stiffness", "generalized weakness"]
+    },
+    {
+      "id": "sym_056",
+      "name": "loss of balance",
+      "body_system": "neurological",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["dizziness", "tremor", "numbness", "blurred vision"]
+    },
+    {
+      "id": "sym_057",
+      "name": "tingling sensation",
+      "body_system": "neurological",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["numbness", "muscle weakness", "dizziness"]
+    },
+    {
+      "id": "sym_058",
+      "name": "black stool",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["abdominal pain", "nausea", "dizziness", "blood in stool", "fatigue"]
+    },
+    {
+      "id": "sym_059",
+      "name": "constipation",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["abdominal pain", "bloating", "indigestion"]
+    },
+    {
+      "id": "sym_060",
+      "name": "bloating",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["abdominal pain", "constipation", "nausea", "indigestion"]
+    },
+    {
+      "id": "sym_061",
+      "name": "heartburn",
+      "body_system": "gastrointestinal",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["indigestion", "abdominal pain", "nausea", "difficulty swallowing"]
+    },
+    {
+      "id": "sym_062",
+      "name": "difficulty swallowing",
+      "body_system": "gastrointestinal",
+      "body_part": "Neck",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["sore throat", "heartburn", "indigestion"]
+    },
+    {
+      "id": "sym_063",
+      "name": "blood in stool",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["abdominal pain", "black stool", "diarrhea", "dizziness", "fatigue"]
+    },
+    {
+      "id": "sym_064",
+      "name": "yellow skin or eyes",
+      "body_system": "gastrointestinal",
+      "body_part": "General Body",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["abdominal pain", "nausea", "vomiting", "loss of appetite"]
+    },
+    {
+      "id": "sym_065",
+      "name": "loss of appetite",
+      "body_system": "gastrointestinal",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["nausea", "abdominal pain", "fatigue", "yellow skin or eyes", "unexplained weight loss"]
+    },
+    {
+      "id": "sym_066",
+      "name": "indigestion",
+      "body_system": "gastrointestinal",
+      "body_part": "Abdomen",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["abdominal pain", "heartburn", "bloating", "nausea"]
+    },
+    {
+      "id": "sym_067",
+      "name": "dry skin",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["itching", "rash", "skin peeling"]
+    },
+    {
+      "id": "sym_068",
+      "name": "hives",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["itching", "rash", "redness of skin"]
+    },
+    {
+      "id": "sym_069",
+      "name": "blisters",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["itching", "rash", "skin peeling", "painful urination"]
+    },
+    {
+      "id": "sym_070",
+      "name": "skin peeling",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["itching", "dry skin", "blisters"]
+    },
+    {
+      "id": "sym_071",
+      "name": "bruising",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fever", "fatigue", "body aches"]
+    },
+    {
+      "id": "sym_072",
+      "name": "hair loss",
+      "body_system": "dermatological",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["itching", "weight changes", "fatigue"]
+    },
+    {
+      "id": "sym_073",
+      "name": "nail changes",
+      "body_system": "dermatological",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["dry skin", "fatigue", "weight changes"]
+    },
+    {
+      "id": "sym_074",
+      "name": "redness of skin",
+      "body_system": "dermatological",
+      "body_part": "Skin",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["rash", "itching", "hives"]
+    },
+    {
+      "id": "sym_075",
+      "name": "shoulder pain",
+      "body_system": "orthopedic",
+      "body_part": "Arms",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["joint stiffness", "limited range of motion", "neck pain"]
+    },
+    {
+      "id": "sym_076",
+      "name": "hip pain",
+      "body_system": "orthopedic",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["knee pain", "joint stiffness", "limited range of motion"]
+    },
+    {
+      "id": "sym_077",
+      "name": "muscle aches",
+      "body_system": "orthopedic",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["joint stiffness", "fever", "fatigue", "body aches"]
+    },
+    {
+      "id": "sym_078",
+      "name": "neck pain",
+      "body_system": "orthopedic",
+      "body_part": "Neck",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["headache", "shoulder pain", "neck stiffness", "back pain"]
+    },
+    {
+      "id": "sym_079",
+      "name": "joint swelling",
+      "body_system": "orthopedic",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["joint stiffness", "knee pain", "limited range of motion"]
+    },
+    {
+      "id": "sym_080",
+      "name": "muscle weakness",
+      "body_system": "orthopedic",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["muscle aches", "fatigue", "generalized weakness"]
+    },
+    {
+      "id": "sym_081",
+      "name": "limited range of motion",
+      "body_system": "orthopedic",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["joint stiffness", "joint swelling", "knee pain", "back pain"]
+    },
+    {
+      "id": "sym_082",
+      "name": "heavy menstrual bleeding",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["pelvic pain", "menstrual irregularity", "fatigue", "severe menstrual cramps"]
+    },
+    {
+      "id": "sym_083",
+      "name": "missed period",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["menstrual irregularity", "pelvic pain", "weight changes"]
+    },
+    {
+      "id": "sym_084",
+      "name": "vaginal discharge",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["pelvic pain", "vaginal itching", "painful urination"]
+    },
+    {
+      "id": "sym_085",
+      "name": "painful intercourse",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["pelvic pain", "vaginal itching", "vaginal discharge"]
+    },
+    {
+      "id": "sym_086",
+      "name": "vaginal itching",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["vaginal discharge", "painful intercourse", "painful urination"]
+    },
+    {
+      "id": "sym_087",
+      "name": "hot flashes",
+      "body_system": "gynecology",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["night sweats", "sweating", "sleep disturbance", "fatigue"]
+    },
+    {
+      "id": "sym_088",
+      "name": "breast tenderness",
+      "body_system": "gynecology",
+      "body_part": "Chest",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["menstrual irregularity", "pelvic pain"]
+    },
+    {
+      "id": "sym_089",
+      "name": "severe menstrual cramps",
+      "body_system": "gynecology",
+      "body_part": "Pelvis",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["pelvic pain", "heavy menstrual bleeding", "nausea", "back pain"]
+    },
+    {
+      "id": "sym_090",
+      "name": "frequent urination",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["painful urination", "blood in urine", "urinary urgency", "excessive thirst"]
+    },
+    {
+      "id": "sym_091",
+      "name": "blood in urine",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["painful urination", "frequent urination", "flank pain", "fever"]
+    },
+    {
+      "id": "sym_092",
+      "name": "urinary urgency",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["painful urination", "frequent urination", "blood in urine"]
+    },
+    {
+      "id": "sym_093",
+      "name": "inability to urinate",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["pelvic pain", "bloating", "frequent urination"]
+    },
+    {
+      "id": "sym_094",
+      "name": "weak urine flow",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["frequent urination", "painful urination", "inability to urinate"]
+    },
+    {
+      "id": "sym_095",
+      "name": "flank pain",
+      "body_system": "urology",
+      "body_part": "Back",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["blood in urine", "fever", "painful urination", "nausea"]
+    },
+    {
+      "id": "sym_096",
+      "name": "testicular pain",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["pelvic pain", "nausea", "frequent urination"]
+    },
+    {
+      "id": "sym_097",
+      "name": "bedwetting",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["frequent urination", "sleep disturbance"]
+    },
+    {
+      "id": "sym_098",
+      "name": "cloudy urine",
+      "body_system": "urology",
+      "body_part": "Pelvis",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["painful urination", "frequent urination", "fever"]
+    },
+    {
+      "id": "sym_099",
+      "name": "hearing loss",
+      "body_system": "ent",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["ear pain", "ringing in ears", "dizziness"]
+    },
+    {
+      "id": "sym_100",
+      "name": "ringing in ears",
+      "body_system": "ent",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["hearing loss", "ear pain", "dizziness"]
+    },
+    {
+      "id": "sym_101",
+      "name": "nasal discharge",
+      "body_system": "ent",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["runny nose", "sneezing", "nasal congestion"]
+    },
+    {
+      "id": "sym_102",
+      "name": "hoarse voice",
+      "body_system": "ent",
+      "body_part": "Neck",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["hoarseness", "sore throat", "cough"]
+    },
+    {
+      "id": "sym_103",
+      "name": "sinus pressure",
+      "body_system": "ent",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["nasal congestion", "runny nose", "headache"]
+    },
+    {
+      "id": "sym_104",
+      "name": "difficulty speaking",
+      "body_system": "ent",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["sore throat", "slurred speech", "hoarse voice"]
+    },
+    {
+      "id": "sym_105",
+      "name": "red eyes",
+      "body_system": "ophthalmology",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["eye pain", "blurred vision", "sensitivity to light"]
+    },
+    {
+      "id": "sym_106",
+      "name": "double vision",
+      "body_system": "ophthalmology",
+      "body_part": "Head",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["blurred vision", "headache", "dizziness"]
+    },
+    {
+      "id": "sym_107",
+      "name": "sensitivity to light",
+      "body_system": "ophthalmology",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["eye pain", "blurred vision", "headache", "red eyes"]
+    },
+    {
+      "id": "sym_108",
+      "name": "dry eyes",
+      "body_system": "ophthalmology",
+      "body_part": "Head",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["itching", "red eyes", "blurred vision"]
+    },
+    {
+      "id": "sym_109",
+      "name": "loss of vision",
+      "body_system": "ophthalmology",
+      "body_part": "Head",
+      "severity_range": ["severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["eye pain", "blurred vision", "double vision", "headache"]
+    },
+    {
+      "id": "sym_110",
+      "name": "excessive hunger",
+      "body_system": "endocrine",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["excessive thirst", "frequent urination", "weight changes"]
+    },
+    {
+      "id": "sym_111",
+      "name": "heat intolerance",
+      "body_system": "endocrine",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["sweating", "palpitations", "weight changes"]
+    },
+    {
+      "id": "sym_112",
+      "name": "cold intolerance",
+      "body_system": "endocrine",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fatigue", "dry skin", "weight changes"]
+    },
+    {
+      "id": "sym_113",
+      "name": "frequent infections",
+      "body_system": "endocrine",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fatigue", "fever", "excessive thirst"]
+    },
+    {
+      "id": "sym_114",
+      "name": "severe dehydration",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["moderate", "severe"],
+      "is_emergency_indicator": true,
+      "related_symptoms": ["excessive thirst", "dizziness", "frequent urination", "dry skin"]
+    },
+    {
+      "id": "sym_115",
+      "name": "chills",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fever", "sweating", "body aches"]
+    },
+    {
+      "id": "sym_116",
+      "name": "unexplained weight loss",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fatigue", "loss of appetite", "excessive thirst", "frequent urination"]
+    },
+    {
+      "id": "sym_117",
+      "name": "night sweats",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["sweating", "fever", "fatigue", "unexplained weight loss"]
+    },
+    {
+      "id": "sym_118",
+      "name": "generalized weakness",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate", "severe"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fatigue", "dizziness", "muscle weakness"]
+    },
+    {
+      "id": "sym_119",
+      "name": "body aches",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fever", "chills", "fatigue", "muscle aches"]
+    },
+    {
+      "id": "sym_120",
+      "name": "sleep disturbance",
+      "body_system": "general",
+      "body_part": "General Body",
+      "severity_range": ["mild", "moderate"],
+      "is_emergency_indicator": false,
+      "related_symptoms": ["fatigue", "generalized weakness", "hot flashes"]
+    }
+  ]
+}
